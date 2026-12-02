@@ -1,0 +1,16 @@
+name: maclabels
+on:
+  workflow_dispatch:
+jobs:
+  m15:
+    runs-on: macos-15
+    steps:
+      - run: sw_vers
+  mlatest:
+    runs-on: macos-latest
+    steps:
+      - run: sw_vers
+  m12:
+    runs-on: macos-12
+    steps:
+      - run: sw_vers
