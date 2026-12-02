@@ -1,0 +1,20 @@
+name: labels
+on:
+  workflow_dispatch:
+jobs:
+  ubi:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ubuntu
+  mac:
+    runs-on: macos-14
+    steps:
+      - run: sw_vers
+  mac13:
+    runs-on: macos-13
+    steps:
+      - run: sw_vers
+  win:
+    runs-on: windows-latest
+    steps:
+      - run: echo win
