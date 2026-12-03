@@ -15,6 +15,7 @@
 | macOS 11+（Apple 芯片） | [`BA-Motion-Swap.v1.1.1-mac-arm64.zip`]({BASE}BA-Motion-Swap.v1.1.1-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
 | macOS 11+（Intel） | [`BA-Motion-Swap.v1.1.1-mac-x64.zip`]({BASE}BA-Motion-Swap.v1.1.1-mac-x64.zip) | 同上 |
 | Android 7.0+ | [`BA-Motion-Swap.v1.1.0.apk`]({BASE}BA-Motion-Swap.v1.1.0.apk) | 竖屏；模型存 `Android/data/com.baviewer.app/files/models` |
+| **全平台（可选）** | [`models.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip) | 全量模型离线包 **1.5 GB**，解压出的 `models` 文件夹放到程序同级即可，断网也能用（解压后 2,769 MB） |
 
 > GitHub 会把上传文件里的空格换成点（`BA-Motion-Swap v1.1.1.exe` → `BA-Motion-Swap.v1.1.1.exe`），下载后可以自己改名，不影响使用。
 
