@@ -1,5 +1,8 @@
 # 蔚蓝档案 模型查看器 · 本地离线版
 
+**语言 / Language:** 中文（当前） · [English](#english-version)
+
+
 把 [kotonbu.github.io/ba-motion-swap](https://kotonbu.github.io/ba-motion-swap/) 搬到本地的小工具：
 自带浏览器内核，双击就能跑，**断网也能用**，支持模型按需下载、动作互换、GIF/WebP/WebM 导出。
 
@@ -67,3 +70,78 @@ ios/             iOS 工程（Swift + WKWebView，需 macOS + Xcode 编译）
 - 仅供个人学习、技术研究与欣赏，**禁止出售、出租、捆绑牟利或二次收费**。
 - 导出内容的版权责任由发布者承担；程序按「现状」提供，不提供任何担保。
 - 若权利方有异议，请提 Issue，会立即停止分发并删除相关内容。
+
+---
+
+## English version
+
+# Blue Archive Model Viewer — Offline Local Build
+
+A local port of [kotonbu.github.io/ba-motion-swap](https://kotonbu.github.io/ba-motion-swap/):
+it ships its own browser engine, so you just double-click and it runs — **no internet required**.
+On-demand model downloads, motion swapping between characters, and PNG / APNG / GIF / WebP / WebM export.
+
+The interface is available in **中文① / 中文② / 日本語 / 한국어 / EN**.
+
+---
+
+### Download
+
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 x64 | [`BA-Motion-Swap.v1.1.1.exe`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.1.exe) | Single file, double-click to run; first launch unpacks the engine (2–5 s) |
+| macOS 11+ (Apple silicon) | [`BA-Motion-Swap.v1.1.1-mac-arm64.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.1-mac-arm64.zip) | Unzip, then double-click `首次启动.command` once |
+| macOS 11+ (Intel) | [`BA-Motion-Swap.v1.1.1-mac-x64.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.1-mac-x64.zip) | Same as above |
+| Android 7.0+ | [`BA-Motion-Swap.v1.1.0.apk`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.0.apk) | Portrait only; models live in `Android/data/com.baviewer.app/files/models` |
+| **Any platform (optional)** | [`models.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip) | Full offline model pack, **1.5 GB**; unzip and put the `models` folder next to the app (2,769 MB unpacked) |
+
+> GitHub replaces spaces in uploaded file names with dots (`BA-Motion-Swap v1.1.1.exe` → `BA-Motion-Swap.v1.1.1.exe`). Rename it after downloading if you like — it does not affect anything.
+
+**Models are not bundled.** The first time you pick a character the app downloads that character's `.glb` and caches it on disk, so downloading just the app is enough.
+Grab `models.zip` only if you want everything up front, want to hand the app to someone else, or need to run fully offline.
+
+---
+
+### Features
+
+- **320 student models** (including every swimsuit, band, dress and other variants) plus furniture interactions, victory poses and extra animation sets
+- **Motion swapping** — play character A's animation on character B, with control over which render pass and accessories come from which character
+- **Model library** — download on demand, download everything at once, delete in bulk, open the folder
+- **Camera controls follow 3D/DCC conventions** — left-drag pans, **middle-drag (press the wheel) orbits**, wheel zooms
+- **Export** — PNG / APNG / GIF / WebP / WebM with configurable frame rate, size, transparent background and ground shadow
+- Five interface languages, light/dark theme, full keyboard shortcuts
+
+---
+
+### Platform notes
+
+**Windows** — if SmartScreen blocks the first run, click "More info → Run anyway" (the binary is not code-signed).
+
+**macOS** — the app is not notarised, so the first launch must go through `首次启动.command`, which applies an ad-hoc signature and opens the app. After that you can double-click the app normally.
+If macOS says the developer cannot be verified, right-click the app → Open, or run `xattr -cr BA-Motion-Swap.app`.
+
+**Android** — requires system WebView based on Chrome 89 or newer. Exports go to the system gallery (`Pictures/蔚蓝档案模型查看器/`).
+
+---
+
+### Build from source
+
+```
+build/           Windows: Stub.cs (self-extracting launcher) + build.py (single-file exe)
+build/web/       Web front-end (index.html / app.js / i18n-zh.js / i18n-langs.js ...)
+mac/             macOS: build_mac.py (patches the official Electron bundle, keeps symlinks)
+android/         Android: plain aapt2 + javac + d8 + apksigner, no Gradle
+ios/             iOS project (Swift + WKWebView; needs macOS + Xcode to build)
+```
+
+The web layer has almost no dependencies: `three@0.182.0` and `gifenc` are vendored, and nothing is fetched at runtime.
+
+---
+
+### Disclaimer
+
+- This is a **third-party fan tool**, unrelated to any official entity beyond the original site's author; it is not affiliated with, endorsed by, or licensed by NEXON / Yostar / *Blue Archive*.
+- All models, animations and textures remain the property of their respective rights holders. This project only repackages publicly available assets — **it does not crack or bypass any paid or licensed content**.
+- For personal study, technical research and appreciation only. **Selling, renting, bundling for profit or charging for it is not allowed.**
+- You are responsible for the copyright implications of anything you export; the software is provided "as is", without warranty of any kind.
+- If a rights holder objects, open an issue and the distribution will be taken down immediately.
