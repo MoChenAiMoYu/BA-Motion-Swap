@@ -15,8 +15,8 @@
 | 平台 | 文件 | 说明 |
 |---|---|---|
 | Windows 10/11 x64 | [BA-Motion-Swap.v1.2.0.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0.exe) |
-| macOS 11+（Apple 芯片） | [`BA-Motion-Swap.v1.1.1-mac-arm64.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.1-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
-| macOS 11+（Intel） | [`BA-Motion-Swap.v1.1.1-mac-x64.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.1-mac-x64.zip) | 同上 |
+| macOS 11+（Apple 芯片） | [BA-Motion-Swap.v1.2.0-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
+| macOS 11+（Intel） | [BA-Motion-Swap.v1.2.0-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0-mac-x64.zip) | 同上 |
 | Android 7.0+ | [BA-Motion-Swap.v1.2.0.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0.apk) |
 | **全平台（可选）** | [`models.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip) | 全量模型离线包 **1.5 GB**，解压出的 `models` 文件夹放到程序同级即可，断网也能用（解压后 2,769 MB） |
 
