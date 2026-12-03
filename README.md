@@ -11,10 +11,10 @@
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Windows 10/11 x64 | [`BA-Motion-Swap.v1.1.1.exe`]({BASE}BA-Motion-Swap.v1.1.1.exe) | 单文件，双击即用；首次启动会释放内核（2~5 秒） |
-| macOS 11+（Apple 芯片） | [`BA-Motion-Swap.v1.1.1-mac-arm64.zip`]({BASE}BA-Motion-Swap.v1.1.1-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
-| macOS 11+（Intel） | [`BA-Motion-Swap.v1.1.1-mac-x64.zip`]({BASE}BA-Motion-Swap.v1.1.1-mac-x64.zip) | 同上 |
-| Android 7.0+ | [`BA-Motion-Swap.v1.1.0.apk`]({BASE}BA-Motion-Swap.v1.1.0.apk) | 竖屏；模型存 `Android/data/com.baviewer.app/files/models` |
+| Windows 10/11 x64 | [`BA-Motion-Swap.v1.1.1.exe`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.1.exe) | 单文件，双击即用；首次启动会释放内核（2~5 秒） |
+| macOS 11+（Apple 芯片） | [`BA-Motion-Swap.v1.1.1-mac-arm64.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.1-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
+| macOS 11+（Intel） | [`BA-Motion-Swap.v1.1.1-mac-x64.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.1-mac-x64.zip) | 同上 |
+| Android 7.0+ | [`BA-Motion-Swap.v1.1.0.apk`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/BA-Motion-Swap.v1.1.0.apk) | 竖屏；模型存 `Android/data/com.baviewer.app/files/models` |
 | **全平台（可选）** | [`models.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip) | 全量模型离线包 **1.5 GB**，解压出的 `models` 文件夹放到程序同级即可，断网也能用（解压后 2,769 MB） |
 
 > GitHub 会把上传文件里的空格换成点（`BA-Motion-Swap v1.1.1.exe` → `BA-Motion-Swap.v1.1.1.exe`），下载后可以自己改名，不影响使用。
@@ -22,7 +22,7 @@
 **模型数据不随程序分发**：第一次点某个角色时程序会自动下载它的 `.glb`（约 2 GB 全量），存到本地后秒开。
 想一次性拿到全部模型（比如给别人拷）可以下这个离线包：
 
-- [`models.zip`]({BASE}models.zip)（约 1.5 GB）— 解压出的 `models` 文件夹放到 exe 同级目录即可
+- [`models.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip)（约 1.5 GB）— 解压出的 `models` 文件夹放到 exe 同级目录即可
 
 ---
 
