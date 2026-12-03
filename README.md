@@ -19,10 +19,8 @@
 
 > GitHub 会把上传文件里的空格换成点（`BA-Motion-Swap v1.1.1.exe` → `BA-Motion-Swap.v1.1.1.exe`），下载后可以自己改名，不影响使用。
 
-**模型数据不随程序分发**：第一次点某个角色时程序会自动下载它的 `.glb`（约 2 GB 全量），存到本地后秒开。
-想一次性拿到全部模型（比如给别人拷）可以下这个离线包：
-
-- [`models.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip)（约 1.5 GB）— 解压出的 `models` 文件夹放到 exe 同级目录即可
+**模型数据不随程序分发**：第一次点某个角色时程序会自动下载它的 .glb，存到本地后秒开 —— 只下程序也能直接用。
+想一次拿全 / 拷给别人 / 完全离线时，再拿表格里那个 models.zip。
 
 ---
 
