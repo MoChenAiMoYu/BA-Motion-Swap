@@ -14,10 +14,10 @@
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Windows 10/11 x64 | [BA-Motion-Swap.v1.2.0.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0.exe) |
-| macOS 11+（Apple 芯片） | [BA-Motion-Swap.v1.2.0-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
-| macOS 11+（Intel） | [BA-Motion-Swap.v1.2.0-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0-mac-x64.zip) | 同上 |
-| Android 7.0+ | [BA-Motion-Swap.v1.2.0.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0.apk) |
+| Windows 10/11 x64 | [BA-Motion-Swap.v1.2.1.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.1/BA-Motion-Swap.v1.2.1.exe) |
+| macOS 11+（Apple 芯片） | [BA-Motion-Swap.v1.2.1-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.1/BA-Motion-Swap.v1.2.1-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
+| macOS 11+（Intel） | [BA-Motion-Swap.v1.2.1-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.1/BA-Motion-Swap.v1.2.1-mac-x64.zip) | 同上 |
+| Android 7.0+ | [BA-Motion-Swap.v1.2.1.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.1/BA-Motion-Swap.v1.2.1.apk) |
 | **全平台（可选）** | [`models.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip) | 全量模型离线包 **1.5 GB**，解压出的 `models` 文件夹放到程序同级即可，断网也能用（解压后 2,769 MB） |
 
 > GitHub 会把上传文件里的空格换成点（`BA-Motion-Swap v1.1.1.exe` → `BA-Motion-Swap.v1.1.1.exe`），下载后可以自己改名，不影响使用。
@@ -89,10 +89,10 @@ The interface is available in **中文① / 中文② / 日本語 / 한국어 / 
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 x64 | [BA-Motion-Swap.v1.2.0.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0.exe) |
-| macOS 11+ (Apple silicon) | [BA-Motion-Swap.v1.2.0-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0-mac-arm64.zip) |
-| macOS 11+ (Intel) | [BA-Motion-Swap.v1.2.0-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0-mac-x64.zip) |
-| Android 7.0+ | [BA-Motion-Swap.v1.2.0.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.0/BA-Motion-Swap.v1.2.0.apk) |
+| Windows 10/11 x64 | [BA-Motion-Swap.v1.2.1.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.1/BA-Motion-Swap.v1.2.1.exe) |
+| macOS 11+ (Apple silicon) | [BA-Motion-Swap.v1.2.1-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.1/BA-Motion-Swap.v1.2.1-mac-arm64.zip) |
+| macOS 11+ (Intel) | [BA-Motion-Swap.v1.2.1-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.1/BA-Motion-Swap.v1.2.1-mac-x64.zip) |
+| Android 7.0+ | [BA-Motion-Swap.v1.2.1.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.1/BA-Motion-Swap.v1.2.1.apk) |
 | **Any platform (optional)** | [`models.zip`](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip) | Full offline model pack, **1.5 GB**; unzip and put the `models` folder next to the app (2,769 MB unpacked) |
 
 > GitHub replaces spaces in uploaded file names with dots (`BA-Motion-Swap v1.1.1.exe` → `BA-Motion-Swap.v1.1.1.exe`). Rename it after downloading if you like — it does not affect anything.
