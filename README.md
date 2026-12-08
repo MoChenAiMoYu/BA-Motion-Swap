@@ -21,10 +21,10 @@
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Windows 10/11 x64 | [BA-Motion-Swap.v1.2.4.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.4/BA-Motion-Swap.v1.2.4.exe) | 双击即用，无需安装 |
-| macOS 11+（Apple 芯片） | [BA-Motion-Swap.v1.2.4-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.4/BA-Motion-Swap.v1.2.4-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
-| macOS 11+（Intel） | [BA-Motion-Swap.v1.2.4-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.4/BA-Motion-Swap.v1.2.4-mac-x64.zip) | 同上 |
-| Android 7.0+ | [BA-Motion-Swap.v1.2.4.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.4/BA-Motion-Swap.v1.2.4.apk) | 直接安装 |
+| Windows 10/11 x64 | [BA-Motion-Swap.v1.2.6.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.6/BA-Motion-Swap.v1.2.6.exe) | 双击即用，无需安装 |
+| macOS 11+（Apple 芯片） | [BA-Motion-Swap.v1.2.6-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.6/BA-Motion-Swap.v1.2.6-mac-arm64.zip) | 解压后先双击 `首次启动.command` |
+| macOS 11+（Intel） | [BA-Motion-Swap.v1.2.6-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.6/BA-Motion-Swap.v1.2.6-mac-x64.zip) | 同上 |
+| Android 7.0+ | [BA-Motion-Swap.v1.2.6.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.6/BA-Motion-Swap.v1.2.6.apk) | 直接安装 |
 | **全平台（可选）** | [models.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip) | 全量离线模型包 **1.5 GB**，解压后 2,769 MB |
 
 ## 注意事项
@@ -35,7 +35,7 @@
 4. **Windows**：首次运行若被 SmartScreen 拦，点「更多信息 → 仍要运行」（未购买数字签名，属正常现象）。
 5. **macOS**：未做苹果签名，第一次必须先双击 `首次启动.command`（会做一次 ad-hoc 重签并打开），之后可正常双击。若提示「无法验证开发者」，右键 App → 打开，或终端执行 `xattr -cr BA-Motion-Swap.app`。
 6. **Android**：需要系统 WebView 为 Chrome 89 以上；导出的图片 / 视频保存在相册 `Pictures/蔚蓝档案模型查看器/`。
-7. **文件名**：GitHub 会把上传文件里的空格替换成点（`BA-Motion-Swap v1.2.4.exe` → `BA-Motion-Swap.v1.2.4.exe`），下载后改名不影响使用。
+7. **文件名**：GitHub 会把上传文件里的空格替换成点（`BA-Motion-Swap v1.2.6.exe` → `BA-Motion-Swap.v1.2.6.exe`），下载后改名不影响使用。
 
 ### 免责声明
 
@@ -68,10 +68,10 @@ Main features:
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 x64 | [BA-Motion-Swap.v1.2.4.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.4/BA-Motion-Swap.v1.2.4.exe) | Double-click, no installation |
-| macOS 11+ (Apple silicon) | [BA-Motion-Swap.v1.2.4-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.4/BA-Motion-Swap.v1.2.4-mac-arm64.zip) | Run `首次启动.command` once after unzipping |
-| macOS 11+ (Intel) | [BA-Motion-Swap.v1.2.4-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.4/BA-Motion-Swap.v1.2.4-mac-x64.zip) | Same as above |
-| Android 7.0+ | [BA-Motion-Swap.v1.2.4.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.4/BA-Motion-Swap.v1.2.4.apk) | Install directly |
+| Windows 10/11 x64 | [BA-Motion-Swap.v1.2.6.exe](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.6/BA-Motion-Swap.v1.2.6.exe) | Double-click, no installation |
+| macOS 11+ (Apple silicon) | [BA-Motion-Swap.v1.2.6-mac-arm64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.6/BA-Motion-Swap.v1.2.6-mac-arm64.zip) | Run `首次启动.command` once after unzipping |
+| macOS 11+ (Intel) | [BA-Motion-Swap.v1.2.6-mac-x64.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.6/BA-Motion-Swap.v1.2.6-mac-x64.zip) | Same as above |
+| Android 7.0+ | [BA-Motion-Swap.v1.2.6.apk](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.2.6/BA-Motion-Swap.v1.2.6.apk) | Install directly |
 | **Any platform (optional)** | [models.zip](https://github.com/MoChenAiMoYu/BA-Motion-Swap/releases/download/v1.1.1/models.zip) | Full offline model pack, **1.5 GB** (2,769 MB unpacked) |
 
 ### Notes
@@ -82,7 +82,7 @@ Main features:
 4. **Windows** — if SmartScreen blocks the first run, click "More info → Run anyway" (the binary is not code-signed, which is normal).
 5. **macOS** — the app is not notarised, so the first launch must go through `首次启动.command`, which applies an ad-hoc signature and opens the app. After that, double-click works normally. If macOS says the developer cannot be verified, right-click the app → Open, or run `xattr -cr BA-Motion-Swap.app`.
 6. **Android** — requires system WebView based on Chrome 89 or newer; exported images/videos are saved to `Pictures/蔚蓝档案模型查看器/` in the gallery.
-7. **File names** — GitHub replaces spaces in uploaded file names with dots (`BA-Motion-Swap v1.2.4.exe` → `BA-Motion-Swap.v1.2.4.exe`); renaming after download changes nothing.
+7. **File names** — GitHub replaces spaces in uploaded file names with dots (`BA-Motion-Swap v1.2.6.exe` → `BA-Motion-Swap.v1.2.6.exe`); renaming after download changes nothing.
 
 ### Disclaimer
 
