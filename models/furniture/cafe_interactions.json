@@ -2725,6 +2725,18 @@
         "my_wildhunt_01_peroro_01_01",
         "my_wildhunt_01_peroro_01_Idle"
       ]
+    },
+    "my_event098_blanketset": {
+      "glb": "furniture/my_event098_blanketset.glb",
+      "rootNode": "my_event098_blanketset",
+      "bytes": 661604,
+      "meshes": 2,
+      "materials": 1,
+      "textures": 1,
+      "animations": [
+        "my_event098_blanketset_Idle",
+        "my_event098_blanketset_01"
+      ]
     }
   },
   "studentMotions": {
@@ -3800,7 +3812,7 @@
       ]
     },
     "ch0263": {
-      "studentGlb": "Shiroko\uff0aTerror.glb",
+      "studentGlb": "Shiroko＊Terror.glb",
       "motionGlb": "furniture/motions/ch0263.glb",
       "bytes": 5141300,
       "clips": [
@@ -4714,6 +4726,14 @@
         "Zunko_my_halloween_01_p_table_02_02",
         "Zunko_my_halloween_01_p_table_02_01",
         "Zunko_my_halloween_01_p_table_02_03"
+      ]
+    },
+    "ch0327": {
+      "studentGlb": "Shimiko (Magical).glb",
+      "motionGlb": "furniture/motions/ch0327.glb",
+      "bytes": 1779884,
+      "clips": [
+        "CH0327_Cafe_my_event098_blanketset_01"
       ]
     }
   },
@@ -17641,7 +17661,7 @@
         {
           "trackName": "10100",
           "studentCode": "ch0263",
-          "studentGlb": "Shiroko\uff0aTerror.glb",
+          "studentGlb": "Shiroko＊Terror.glb",
           "motionGlb": "furniture/motions/ch0263.glb",
           "anchor": {
             "position": [
@@ -55946,6 +55966,127 @@
               "stringParam": "",
               "intParam": 604,
               "floatParam": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my_event098_blanketset__RequiredTrack_10155",
+      "furnitureId": "my_event098_blanketset",
+      "furnitureGlb": "furniture/my_event098_blanketset.glb",
+      "groupTrack": "RequiredTrack_10155",
+      "duration": 19.233333,
+      "loop": true,
+      "multiStudent": false,
+      "furnitureTracks": [
+        {
+          "rootNode": "my_event098_blanketset",
+          "trackName": "my_event098_blanketset_01",
+          "segments": [
+            {
+              "clip": "my_event098_blanketset_01",
+              "start": 0.0,
+              "duration": 19.233333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ]
+        }
+      ],
+      "studentSlots": [
+        {
+          "trackName": "10155",
+          "studentCode": "ch0327",
+          "studentGlb": "Shimiko (Magical).glb",
+          "motionGlb": "furniture/motions/ch0327.glb",
+          "anchor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "segments": [
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "start": 0.0,
+              "duration": 19.233333,
+              "clipIn": 0.0,
+              "timeScale": 1.0
+            }
+          ],
+          "events": [
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 0.0,
+              "fn": "SetMouthTile",
+              "intParam": 704
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 1.7,
+              "fn": "SetMouthTile",
+              "intParam": 705
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 5.3333,
+              "fn": "SetMouthTile",
+              "intParam": 402
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 7.2,
+              "fn": "SetMouthTile",
+              "intParam": 3
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 8.7,
+              "fn": "SetMouthTile",
+              "intParam": 707
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 10.5667,
+              "fn": "SetMouthTile",
+              "intParam": 102
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 14.4,
+              "fn": "SetMouthTile",
+              "intParam": 604
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 14.6,
+              "fn": "SetMouthTile",
+              "intParam": 205
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 16.7667,
+              "fn": "SetMouthTile",
+              "intParam": 604
+            },
+            {
+              "clip": "CH0327_Cafe_my_event098_blanketset_01",
+              "time": 18.8667,
+              "fn": "SetMouthTile",
+              "intParam": 704
             }
           ]
         }

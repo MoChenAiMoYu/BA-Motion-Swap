@@ -1,0 +1,4076 @@
+{
+ "version": 1,
+ "source": "https://huggingface.co/datasets/8Cx4SQBvJJYvLt/kivotos-studio-data/resolve/main/jp-ex",
+ "files": [
+  {
+   "file": "10000-6b47ead7657b.glb.gz",
+   "size": 521320,
+   "clips": [
+    {
+     "name": "JP aru_original_ex1_cutin",
+     "duration": 3.167
+    },
+    {
+     "name": "JP Aru_Original_Exs",
+     "duration": 4.333
+    }
+   ]
+  },
+  {
+   "file": "10001-fda36a6881cd.glb.gz",
+   "size": 985324,
+   "clips": [
+    {
+     "name": "JP eimi_original_ex1_cutin",
+     "duration": 3.0
+    },
+    {
+     "name": "JP Eimi_Original_Exs",
+     "duration": 5.667
+    }
+   ]
+  },
+  {
+   "file": "10002-bee6ab9c918b.glb.gz",
+   "size": 643117,
+   "clips": [
+    {
+     "name": "JP haruna_original_ex1_cutin",
+     "duration": 3.333
+    },
+    {
+     "name": "JP Haruna_Original_Exs",
+     "duration": 3.9
+    }
+   ]
+  },
+  {
+   "file": "10003-ac2838bca5b9.glb.gz",
+   "size": 808393,
+   "clips": [
+    {
+     "name": "JP hihumi_original_ex1_cutin",
+     "duration": 3.333
+    },
+    {
+     "name": "JP Hihumi_Original_Exs",
+     "duration": 6.333
+    }
+   ]
+  },
+  {
+   "file": "10004-662e92aa26b1.glb.gz",
+   "size": 769593,
+   "clips": [
+    {
+     "name": "JP hina_original_ex1_cutin",
+     "duration": 3.5
+    },
+    {
+     "name": "JP Hina_Original_Exs",
+     "duration": 5.733
+    }
+   ]
+  },
+  {
+   "file": "10005-201f52523f4b.glb.gz",
+   "size": 725447,
+   "clips": [
+    {
+     "name": "JP hoshino_original_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP Hoshino_Original_Exs",
+     "duration": 7.633
+    }
+   ]
+  },
+  {
+   "file": "10006-7f1980cdab11.glb.gz",
+   "size": 936101,
+   "clips": [
+    {
+     "name": "JP iori_original_ex1_cutin",
+     "duration": 4.167
+    },
+    {
+     "name": "JP Iori_Original_Exs",
+     "duration": 7.333
+    }
+   ]
+  },
+  {
+   "file": "10007-ae2dbc979c50.glb.gz",
+   "size": 718857,
+   "clips": [
+    {
+     "name": "JP maki_original_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP Maki_Original_Exs",
+     "duration": 3.6
+    }
+   ]
+  },
+  {
+   "file": "10008-df867ec15576.glb.gz",
+   "size": 745600,
+   "clips": [
+    {
+     "name": "JP neru_original_ex1_cutin",
+     "duration": 3.467
+    },
+    {
+     "name": "JP Neru_Original_Exs",
+     "duration": 4.933
+    }
+   ]
+  },
+  {
+   "file": "10009-cb64d17bbb4d.glb.gz",
+   "size": 653908,
+   "clips": [
+    {
+     "name": "JP izumi_original_ex1_cutin",
+     "duration": 2.1
+    },
+    {
+     "name": "JP Izumi_Original_Exs",
+     "duration": 5.733
+    }
+   ]
+  },
+  {
+   "file": "10010-e65d32619359.glb.gz",
+   "size": 535039,
+   "clips": [
+    {
+     "name": "JP shiroko_original_ex1_cutin",
+     "duration": 2.9
+    },
+    {
+     "name": "JP Shiroko_Original_Exs",
+     "duration": 4.167
+    }
+   ]
+  },
+  {
+   "file": "10011-dc0b8bf2a4b5.glb.gz",
+   "size": 527964,
+   "clips": [
+    {
+     "name": "JP shun_original_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP Shun_Original_Exs",
+     "duration": 2.0
+    }
+   ]
+  },
+  {
+   "file": "10012-b9e6be01f048.glb.gz",
+   "size": 657758,
+   "clips": [
+    {
+     "name": "JP sumire_original_ex1_cutin",
+     "duration": 4.2
+    },
+    {
+     "name": "JP Sumire_Original_Exs",
+     "duration": 3.8
+    }
+   ]
+  },
+  {
+   "file": "10013-dbcdfdc6206c.glb.gz",
+   "size": 710050,
+   "clips": [
+    {
+     "name": "JP tsurugi_original_ex1_cutin",
+     "duration": 4.133
+    },
+    {
+     "name": "JP Tsurugi_Original_Exs",
+     "duration": 3.0
+    }
+   ]
+  },
+  {
+   "file": "10014-8f25b464652e.glb.gz",
+   "size": 1093745,
+   "clips": [
+    {
+     "name": "JP izuna_original_ex1_cutin",
+     "duration": 4.467
+    },
+    {
+     "name": "JP Izuna_Original_Exs",
+     "duration": 4.333
+    }
+   ]
+  },
+  {
+   "file": "10015-d6c1edab08e2.glb.gz",
+   "size": 960096,
+   "clips": [
+    {
+     "name": "JP aris_original_ex1_cutin",
+     "duration": 4.333
+    },
+    {
+     "name": "JP Aris_Original_Exs",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "10016-3baa47c23b55.glb.gz",
+   "size": 745830,
+   "clips": [
+    {
+     "name": "JP midori_original_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP fx_midori_original_exs_cutin_momoi",
+     "duration": 4.0
+    },
+    {
+     "name": "JP Midori_Original_Exs",
+     "duration": 3.333
+    }
+   ]
+  },
+  {
+   "file": "10017-32e30d5ddc68.glb.gz",
+   "size": 881851,
+   "clips": [
+    {
+     "name": "JP cherino_original_ex1_cutin",
+     "duration": 4.167
+    },
+    {
+     "name": "JP Cherino_Original_Exs",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "file": "10018-963909997293.glb.gz",
+   "size": 599158,
+   "clips": [
+    {
+     "name": "JP yuzu_original_ex1_cutin",
+     "duration": 3.633
+    },
+    {
+     "name": "JP Yuzu_Original_Exs",
+     "duration": 2.4
+    }
+   ]
+  },
+  {
+   "file": "10019-e852f799a233.glb.gz",
+   "size": 880990,
+   "clips": [
+    {
+     "name": "JP azusa_original_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP Azusa_Original_Exs",
+     "duration": 3.633
+    }
+   ]
+  },
+  {
+   "file": "10020-975fa2d7df31.glb.gz",
+   "size": 613498,
+   "clips": [
+    {
+     "name": "JP koharu_original_ex1_cutin",
+     "duration": 3.833
+    },
+    {
+     "name": "JP Koharu_Original_Exs",
+     "duration": 2.767
+    }
+   ]
+  },
+  {
+   "file": "10021-0544b496214b.glb.gz",
+   "size": 893821,
+   "clips": [
+    {
+     "name": "JP azusa_swimsuit_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP Azusa_Swimsuit_Exs",
+     "duration": 3.8
+    }
+   ]
+  },
+  {
+   "file": "10022-e9cfb638b3a1.glb.gz",
+   "size": 942163,
+   "clips": [
+    {
+     "name": "JP ch0063_ex1_cutin",
+     "duration": 4.333
+    },
+    {
+     "name": "JP CH0063_Exs",
+     "duration": 5.633
+    }
+   ]
+  },
+  {
+   "file": "10023-da5a2a4e71c5.glb.gz",
+   "size": 946594,
+   "clips": [
+    {
+     "name": "JP ch0064_ex1_cutin",
+     "duration": 4.5
+    },
+    {
+     "name": "JP ch0064_ex1_cutin_water_flow",
+     "duration": 4.5
+    },
+    {
+     "name": "JP CH0064_Exs",
+     "duration": 3.333
+    }
+   ]
+  },
+  {
+   "file": "10024-d1d874993a0a.glb.gz",
+   "size": 535043,
+   "clips": [
+    {
+     "name": "JP shiroko_ridingsuit_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP Shiroko_RidingSuit_Exs",
+     "duration": 2.967
+    }
+   ]
+  },
+  {
+   "file": "10025-7dabe3bf15f8.glb.gz",
+   "size": 623734,
+   "clips": [
+    {
+     "name": "JP ch0066_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP CH0066_Exs",
+     "duration": 3.6
+    }
+   ]
+  },
+  {
+   "file": "10026-981abd908cd1.glb.gz",
+   "size": 867517,
+   "clips": [
+    {
+     "name": "JP ch0101_ex1_cutin",
+     "duration": 4.5
+    },
+    {
+     "name": "JP CH0101_Exs",
+     "duration": 5.2
+    }
+   ]
+  },
+  {
+   "file": "10027-d620693a299f.glb.gz",
+   "size": 691736,
+   "clips": [
+    {
+     "name": "JP ch0100_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP CH0100_Exs",
+     "duration": 3.433
+    }
+   ]
+  },
+  {
+   "file": "10028-5680f6698bf3.glb.gz",
+   "size": 568316,
+   "clips": [
+    {
+     "name": "JP ch0098_ex1_cutin",
+     "duration": 4.5
+    },
+    {
+     "name": "JP CH0098_Exs",
+     "duration": 2.867
+    }
+   ]
+  },
+  {
+   "file": "10029-b33a191f21b7.glb.gz",
+   "size": 781601,
+   "clips": [
+    {
+     "name": "JP ch0155_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP CH0155_Exs",
+     "duration": 2.667
+    }
+   ]
+  },
+  {
+   "file": "10030-d25aa5c61e96.glb.gz",
+   "size": 488981,
+   "clips": [
+    {
+     "name": "JP ch0163_ex1_cutin",
+     "duration": 5.167
+    },
+    {
+     "name": "JP CH0163_Exs",
+     "duration": 2.0
+    }
+   ]
+  },
+  {
+   "file": "10031-4a63bbbe43f2.glb.gz",
+   "size": 679685,
+   "clips": [
+    {
+     "name": "JP aru_newyear_ex1_cutin",
+     "duration": 4.3
+    },
+    {
+     "name": "JP Aru_Newyear_Exs",
+     "duration": 3.933
+    }
+   ]
+  },
+  {
+   "file": "10032-47a86e52d46e.glb.gz",
+   "size": 949279,
+   "clips": [
+    {
+     "name": "JP mutsuki_newyear_ex1_cutin",
+     "duration": 4.467
+    },
+    {
+     "name": "JP Mutsuki_Newyear_Exs",
+     "duration": 4.667
+    }
+   ]
+  },
+  {
+   "file": "10033-fdb7f2b89520.glb.gz",
+   "size": 812843,
+   "clips": [
+    {
+     "name": "JP wakamo_original_ex1_cutin",
+     "duration": 3.667
+    },
+    {
+     "name": "JP Wakamo_Original_Exs",
+     "duration": 6.8
+    }
+   ]
+  },
+  {
+   "file": "10034-c0e5ce8df36a.glb.gz",
+   "size": 703803,
+   "clips": [
+    {
+     "name": "JP mimori_original_ex1_cutin",
+     "duration": 3.867
+    },
+    {
+     "name": "JP Mimori_Original_Exs",
+     "duration": 2.967
+    }
+   ]
+  },
+  {
+   "file": "10035-92b091cccd3c.glb.gz",
+   "size": 933571,
+   "clips": [
+    {
+     "name": "JP ch0169_ex1_cutin",
+     "duration": 4.333
+    },
+    {
+     "name": "JP CH0169_Exs",
+     "duration": 4.1
+    }
+   ]
+  },
+  {
+   "file": "10036-62df93ffef20.glb.gz",
+   "size": 917387,
+   "clips": [
+    {
+     "name": "JP hinata_original_ex1_cutin",
+     "duration": 4.667
+    },
+    {
+     "name": "JP Hinata_Original_Exs",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "file": "10037-33778bb39c2b.glb.gz",
+   "size": 1229984,
+   "clips": [
+    {
+     "name": "JP marina_original_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP marina_original_ex1_cutin_royalguard",
+     "duration": 2.8
+    },
+    {
+     "name": "JP Marina_Original_Exs",
+     "duration": 8.833
+    }
+   ]
+  },
+  {
+   "file": "10038-aa65dc1e99cf.glb.gz",
+   "size": 477593,
+   "clips": [
+    {
+     "name": "JP miyako_original_ex1_cutin",
+     "duration": 4.333
+    },
+    {
+     "name": "JP Miyako_Original_Exs",
+     "duration": 1.367
+    }
+   ]
+  },
+  {
+   "file": "10039-d0f875a7e2a8.glb.gz",
+   "size": 625032,
+   "clips": [
+    {
+     "name": "JP ch0145_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP CH0145_Exs",
+     "duration": 2.267
+    }
+   ]
+  },
+  {
+   "file": "10040-a22e4ec3fa73.glb.gz",
+   "size": 678927,
+   "clips": [
+    {
+     "name": "JP ch0114_ex1_cutin",
+     "duration": 4.2
+    },
+    {
+     "name": "JP CH0114_Exs",
+     "duration": 1.9
+    }
+   ]
+  },
+  {
+   "file": "10041-cf6a2ce03b18.glb.gz",
+   "size": 566154,
+   "clips": [
+    {
+     "name": "JP misaki_original_ex1_cutin",
+     "duration": 5.067
+    },
+    {
+     "name": "JP fx_misaki_original_cutin_extimeline",
+     "duration": 5.067
+    },
+    {
+     "name": "JP Misaki_Original_Exs",
+     "duration": 4.867
+    }
+   ]
+  },
+  {
+   "file": "10042-a0f89dbb51a5.glb.gz",
+   "size": 640366,
+   "clips": [
+    {
+     "name": "JP atsuko_original_ex1_cutin",
+     "duration": 5.067
+    },
+    {
+     "name": "JP Atsuko_Original_Exs",
+     "duration": 4.533
+    }
+   ]
+  },
+  {
+   "file": "10043-d3c40c05104f.glb.gz",
+   "size": 1627111,
+   "clips": [
+    {
+     "name": "JP ch0175_ex1_cutin",
+     "duration": 5.233
+    },
+    {
+     "name": "JP ch0175_ex1_cutin_sukeban",
+     "duration": 5.233
+    },
+    {
+     "name": "JP CH0175_Exs",
+     "duration": 5.333
+    }
+   ]
+  },
+  {
+   "file": "10044-c82acffe5320.glb.gz",
+   "size": 1139215,
+   "clips": [
+    {
+     "name": "JP ch0092_ex1_cutin",
+     "duration": 4.667
+    },
+    {
+     "name": "JP CH0092_Exs",
+     "duration": 5.567
+    }
+   ]
+  },
+  {
+   "file": "10045-c6c5ac34167b.glb.gz",
+   "size": 847016,
+   "clips": [
+    {
+     "name": "JP hoshino_swimsuit_ex1_cutin",
+     "duration": 5.133
+    },
+    {
+     "name": "JP Hoshino_Swimsuit_Exs",
+     "duration": 2.333
+    }
+   ]
+  },
+  {
+   "file": "10046-b7fd51d55ccc.glb.gz",
+   "size": 753373,
+   "clips": [
+    {
+     "name": "JP ch0179_ex1_cutin",
+     "duration": 5.567
+    },
+    {
+     "name": "JP CH0179_Exs",
+     "duration": 2.233
+    }
+   ]
+  },
+  {
+   "file": "10047-532db4ea91b6.glb.gz",
+   "size": 1330006,
+   "clips": [
+    {
+     "name": "JP ch0178_ex1_cutin",
+     "duration": 5.333
+    },
+    {
+     "name": "JP CH0178_Exs",
+     "duration": 4.933
+    }
+   ]
+  },
+  {
+   "file": "10048-f504798e4e3b.glb.gz",
+   "size": 853413,
+   "clips": [
+    {
+     "name": "JP saori_original_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP Saori_Original_Exs",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "10049-a6077490909a.glb.gz",
+   "size": 1262418,
+   "clips": [
+    {
+     "name": "JP kazusa_original_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP Kazusa_Original_Exs",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "file": "10050-0b244077310f.glb.gz",
+   "size": 1011655,
+   "clips": [
+    {
+     "name": "JP ch0137_ex1_cutin",
+     "duration": 5.367
+    },
+    {
+     "name": "JP CH0137_Exs",
+     "duration": 4.233
+    }
+   ]
+  },
+  {
+   "file": "10051-7c85a82ebb1a.glb.gz",
+   "size": 974084,
+   "clips": [
+    {
+     "name": "JP ch0182_ex1_cutin",
+     "duration": 5.333
+    },
+    {
+     "name": "JP CH0182_Exs",
+     "duration": 3.433
+    }
+   ]
+  },
+  {
+   "file": "10052-212dc5fe360b.glb.gz",
+   "size": 803150,
+   "clips": [
+    {
+     "name": "JP ch0095_ex1_cutin",
+     "duration": 4.3
+    },
+    {
+     "name": "JP CH0095_Exs",
+     "duration": 3.2
+    }
+   ]
+  },
+  {
+   "file": "10053-58fec57a0aad.glb.gz",
+   "size": 660264,
+   "clips": [
+    {
+     "name": "JP ch0184_ex1_cutin",
+     "duration": 4.833
+    },
+    {
+     "name": "JP CH0184_Exs",
+     "duration": 2.467
+    }
+   ]
+  },
+  {
+   "file": "10054-986b8a969c44.glb.gz",
+   "size": 933682,
+   "clips": [
+    {
+     "name": "JP ch0186_ex1_cutin",
+     "duration": 5.667
+    },
+    {
+     "name": "JP CH0186_Exs",
+     "duration": 3.167
+    }
+   ]
+  },
+  {
+   "file": "10055-f4224584d851.glb.gz",
+   "size": 813337,
+   "clips": [
+    {
+     "name": "JP shigure_original_cutin",
+     "duration": 4.5
+    },
+    {
+     "name": "JP Shigure_Original_Exs",
+     "duration": 2.667
+    }
+   ]
+  },
+  {
+   "file": "10056-0ec22a35a1a5.glb.gz",
+   "size": 852495,
+   "clips": [
+    {
+     "name": "JP ch0194_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP CH0194_Exs",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "file": "10057-3d47f2b3e6cb.glb.gz",
+   "size": 987829,
+   "clips": [
+    {
+     "name": "JP ch0191_cutin",
+     "duration": 5.633
+    },
+    {
+     "name": "JP CH0191_Exs",
+     "duration": 4.1
+    }
+   ]
+  },
+  {
+   "file": "10058-f20ed5c2e1da.glb.gz",
+   "size": 885111,
+   "clips": [
+    {
+     "name": "JP ch0152_exs_cutin",
+     "duration": 5.833
+    },
+    {
+     "name": "JP CH0152_Exs",
+     "duration": 2.233
+    }
+   ]
+  },
+  {
+   "file": "10059-f5d50f51f41e.glb.gz",
+   "size": 1302618,
+   "clips": [
+    {
+     "name": "JP ch0069_exs_cutin",
+     "duration": 5.633
+    },
+    {
+     "name": "JP ch0069_exs_cutin_mesh",
+     "duration": 5.633
+    },
+    {
+     "name": "JP CH0069_Exs",
+     "duration": 5.9
+    }
+   ]
+  },
+  {
+   "file": "10060-d136638b3c4b.glb.gz",
+   "size": 959571,
+   "clips": [
+    {
+     "name": "JP ch0088_ex1_cutin",
+     "duration": 5.933
+    },
+    {
+     "name": "JP CH0088_Exs",
+     "duration": 4.533
+    }
+   ]
+  },
+  {
+   "file": "10061-cda6cb34c3f6.glb.gz",
+   "size": 1204653,
+   "clips": [
+    {
+     "name": "JP sakurako_original_ex1_cutin",
+     "duration": 6.5
+    },
+    {
+     "name": "JP Sakurako_Original_Exs",
+     "duration": 6.067
+    }
+   ]
+  },
+  {
+   "file": "10062-ff1ddb8e5202.glb.gz",
+   "size": 2860416,
+   "clips": [
+    {
+     "name": "JP ch0187_ex1_cutin",
+     "duration": 8.0
+    },
+    {
+     "name": "JP ch0187_ex2_cutin",
+     "duration": 6.667
+    },
+    {
+     "name": "JP CH0187_Exs01",
+     "duration": 3.333
+    },
+    {
+     "name": "JP CH0187_Exs02",
+     "duration": 5.533
+    }
+   ]
+  },
+  {
+   "file": "10063-c2108d92775a.glb.gz",
+   "size": 820465,
+   "clips": [
+    {
+     "name": "JP ch0198_cutin",
+     "duration": 6.4
+    },
+    {
+     "name": "JP CH0198_Exs",
+     "duration": 3.0
+    }
+   ]
+  },
+  {
+   "file": "10064-404ed10debbb.glb.gz",
+   "size": 816129,
+   "clips": [
+    {
+     "name": "JP ch0086_cutin",
+     "duration": 6.0
+    },
+    {
+     "name": "JP CH0086_Exs",
+     "duration": 3.5
+    }
+   ]
+  },
+  {
+   "file": "10065-adea7f4914a7.glb.gz",
+   "size": 1129919,
+   "clips": [
+    {
+     "name": "JP ch0107_ex01_cutin",
+     "duration": 5.5
+    },
+    {
+     "name": "JP CH0107_Exs_01",
+     "duration": 4.7
+    }
+   ]
+  },
+  {
+   "file": "10066-f33ca26293b1.glb.gz",
+   "size": 1307583,
+   "clips": [
+    {
+     "name": "JP ch0200_exs_cutin",
+     "duration": 6.667
+    },
+    {
+     "name": "JP CH0200_Exs",
+     "duration": 3.933
+    }
+   ]
+  },
+  {
+   "file": "10067-a402733f359f.glb.gz",
+   "size": 1288376,
+   "clips": [
+    {
+     "name": "JP ch0211_ex1_cutin",
+     "duration": 9.333
+    },
+    {
+     "name": "JP CH0211_Exs",
+     "duration": 3.833
+    }
+   ]
+  },
+  {
+   "file": "10068-4a892ea9ff16.glb.gz",
+   "size": 1293384,
+   "clips": [
+    {
+     "name": "JP ch0167_cutin",
+     "duration": 6.033
+    },
+    {
+     "name": "JP ch0167_cutin_sukeban",
+     "duration": 6.033
+    },
+    {
+     "name": "JP CH0167_Exs",
+     "duration": 4.933
+    }
+   ]
+  },
+  {
+   "file": "10069-a4c0911c869e.glb.gz",
+   "size": 901477,
+   "clips": [
+    {
+     "name": "JP ch0135_ex01_cutin",
+     "duration": 7.0
+    },
+    {
+     "name": "JP CH0135_Exs",
+     "duration": 2.567
+    }
+   ]
+  },
+  {
+   "file": "10070-929413a6ca4e.glb.gz",
+   "size": 780744,
+   "clips": [
+    {
+     "name": "JP ch0138_ex1_cutin",
+     "duration": 7.167
+    },
+    {
+     "name": "JP ch0138_ex1_cutin_01",
+     "duration": 7.167
+    },
+    {
+     "name": "JP CH0138_Exs",
+     "duration": 3.667
+    }
+   ]
+  },
+  {
+   "file": "10071-5c8d815a57bc.glb.gz",
+   "size": 721029,
+   "clips": [
+    {
+     "name": "JP ch0215_ex1_cutin",
+     "duration": 5.967
+    },
+    {
+     "name": "JP fx_ch0215_ex1_cutin_water_flow_ani",
+     "duration": 5.967
+    },
+    {
+     "name": "JP CH0215_Exs",
+     "duration": 3.467
+    }
+   ]
+  },
+  {
+   "file": "10072-c0823fbdbbba.glb.gz",
+   "size": 1235411,
+   "clips": [
+    {
+     "name": "JP ch0217_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0217_cutin_mesh",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0217_Exs",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "10073-3644c5ae935c.glb.gz",
+   "size": 1235733,
+   "clips": [
+    {
+     "name": "JP ch0204_exs_cutin",
+     "duration": 8.967
+    },
+    {
+     "name": "JP CH0204_Exs",
+     "duration": 4.267
+    }
+   ]
+  },
+  {
+   "file": "10074-89710a1d2d52.glb.gz",
+   "size": 1252631,
+   "clips": [
+    {
+     "name": "JP ch0209_ex1_cutin",
+     "duration": 6.5
+    },
+    {
+     "name": "JP fx_ch0209_ex1_cutin_water_flow_ani",
+     "duration": 6.5
+    },
+    {
+     "name": "JP CH0209_Exs",
+     "duration": 3.833
+    }
+   ]
+  },
+  {
+   "file": "10075-bc232da0dd0d.glb.gz",
+   "size": 1520374,
+   "clips": [
+    {
+     "name": "JP ch0124_ex01_cutin",
+     "duration": 10.767
+    },
+    {
+     "name": "JP CH0124_Exs",
+     "duration": 5.1
+    }
+   ]
+  },
+  {
+   "file": "10076-b5216d13fcb9.glb.gz",
+   "size": 1181013,
+   "clips": [
+    {
+     "name": "JP ch0185_ex_cutin",
+     "duration": 6.767
+    },
+    {
+     "name": "JP CH0185_Exs",
+     "duration": 5.933
+    }
+   ]
+  },
+  {
+   "file": "10077-57bf0872eb11.glb.gz",
+   "size": 1855795,
+   "clips": [
+    {
+     "name": "JP ch0071_ex1_cutin",
+     "duration": 9.2
+    },
+    {
+     "name": "JP ch0071_ex1_cutin_extra",
+     "duration": 9.233
+    },
+    {
+     "name": "JP CH0071_Exs",
+     "duration": 6.5
+    }
+   ]
+  },
+  {
+   "file": "10078-c75356bd286b.glb.gz",
+   "size": 1375496,
+   "clips": [
+    {
+     "name": "JP ch0089_cutin",
+     "duration": 8.667
+    },
+    {
+     "name": "JP CH0089_Exs",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "10079-7cc298bc02b5.glb.gz",
+   "size": 1162732,
+   "clips": [
+    {
+     "name": "JP ch9998_ex1_cutin",
+     "duration": 7.0
+    },
+    {
+     "name": "JP CH9998_Exs",
+     "duration": 4.933
+    }
+   ]
+  },
+  {
+   "file": "10080-081ea899825c.glb.gz",
+   "size": 1307111,
+   "clips": [
+    {
+     "name": "JP ch9997_ex1_cutin",
+     "duration": 6.833
+    },
+    {
+     "name": "JP ch9997_ex1_cutin_extra_anim",
+     "duration": 1.767
+    },
+    {
+     "name": "JP ch9997_ex1_cutin_extra_last_anim",
+     "duration": 1.217
+    },
+    {
+     "name": "JP CH9997_Exs",
+     "duration": 3.967
+    }
+   ]
+  },
+  {
+   "file": "10081-267bf644a009.glb.gz",
+   "size": 1691243,
+   "clips": [
+    {
+     "name": "JP ch0161_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0161_cutin_ani",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0161_Exs",
+     "duration": 5.9
+    }
+   ]
+  },
+  {
+   "file": "10082-a32d364dea59.glb.gz",
+   "size": 1330322,
+   "clips": [
+    {
+     "name": "JP ch0224_ex1_cutin",
+     "duration": 8.733
+    },
+    {
+     "name": "JP CH0224_Exs",
+     "duration": 4.767
+    }
+   ]
+  },
+  {
+   "file": "10083-8eb3f8097183.glb.gz",
+   "size": 1891463,
+   "clips": [
+    {
+     "name": "JP ch0225_ex1_cutin",
+     "duration": 7.5
+    },
+    {
+     "name": "JP CH0225_Exs",
+     "duration": 5.933
+    }
+   ]
+  },
+  {
+   "file": "10084-d3583a21fd30.glb.gz",
+   "size": 1399524,
+   "clips": [
+    {
+     "name": "JP ch0232_ex1_cutin",
+     "duration": 9.5
+    },
+    {
+     "name": "JP CH0232_Exs",
+     "duration": 5.333
+    }
+   ]
+  },
+  {
+   "file": "10085-d66f5e78b1fe.glb.gz",
+   "size": 1405728,
+   "clips": [
+    {
+     "name": "JP ch0233_ex1_cutin",
+     "duration": 9.0
+    },
+    {
+     "name": "JP ch0233_ex1_cutin_extra",
+     "duration": 9.0
+    },
+    {
+     "name": "JP CH0233_Exs",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "10086-e335626a394f.glb.gz",
+   "size": 2106769,
+   "clips": [
+    {
+     "name": "JP ch0230_ex1_cutin",
+     "duration": 12.0
+    },
+    {
+     "name": "JP CH0230_Exs01",
+     "duration": 1.5
+    },
+    {
+     "name": "JP CH0230_Exs02",
+     "duration": 2.167
+    },
+    {
+     "name": "JP CH0230_Exs03",
+     "duration": 2.833
+    },
+    {
+     "name": "JP CH0230_Exs04",
+     "duration": 1.167
+    }
+   ]
+  },
+  {
+   "file": "10087-8f62f222ca99.glb.gz",
+   "size": 1202970,
+   "clips": [
+    {
+     "name": "JP ch0231_cutin",
+     "duration": 8.333
+    },
+    {
+     "name": "JP CH0231_Exs",
+     "duration": 4.167
+    }
+   ]
+  },
+  {
+   "file": "10088-79b4e07fc84b.glb.gz",
+   "size": 985995,
+   "clips": [
+    {
+     "name": "JP ch0239_cutin",
+     "duration": 8.3
+    },
+    {
+     "name": "JP CH0239_Exs",
+     "duration": 4.333
+    }
+   ]
+  },
+  {
+   "file": "10089-18b5b0c40bd9.glb.gz",
+   "size": 1676025,
+   "clips": [
+    {
+     "name": "JP ch0240_ex01_cutin",
+     "duration": 9.0
+    },
+    {
+     "name": "JP CH0240_Exs",
+     "duration": 5.333
+    }
+   ]
+  },
+  {
+   "file": "10090-738522b9c90d.glb.gz",
+   "size": 1492176,
+   "clips": [
+    {
+     "name": "JP ch0110_ex01_cutin",
+     "duration": 9.0
+    },
+    {
+     "name": "JP CH0110_Exs01",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "10091-ae1fe334d0a8.glb.gz",
+   "size": 1849824,
+   "clips": [
+    {
+     "name": "JP ch0250_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0250_Exs",
+     "duration": 7.0
+    }
+   ]
+  },
+  {
+   "file": "10092-0c3296038a61.glb.gz",
+   "size": 1972924,
+   "clips": [
+    {
+     "name": "JP ch0220_ex_cutin",
+     "duration": 9.467
+    },
+    {
+     "name": "JP CH0220_Exs",
+     "duration": 6.5
+    }
+   ]
+  },
+  {
+   "file": "10093-e725de3eadc0.glb.gz",
+   "size": 1425154,
+   "clips": [
+    {
+     "name": "JP kirara_original_cutin",
+     "duration": 8.6
+    },
+    {
+     "name": "JP Kirara_Original_Exs",
+     "duration": 5.033
+    }
+   ]
+  },
+  {
+   "file": "10094-9a1bc737d23c.glb.gz",
+   "size": 1324533,
+   "clips": [
+    {
+     "name": "JP ch0201_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0201_cutin_bg_chr_ani",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0201_Exs",
+     "duration": 2.333
+    }
+   ]
+  },
+  {
+   "file": "10095-8cd6d3df63ac.glb.gz",
+   "size": 1378152,
+   "clips": [
+    {
+     "name": "JP ch0202_cutin",
+     "duration": 9.667
+    },
+    {
+     "name": "JP ch0202_cutin_bg",
+     "duration": 9.667
+    },
+    {
+     "name": "JP CH0202_Exs",
+     "duration": 3.667
+    }
+   ]
+  },
+  {
+   "file": "10096-0dd46d72a72a.glb.gz",
+   "size": 1435658,
+   "clips": [
+    {
+     "name": "JP ch0260_ex1_cutin",
+     "duration": 9.867
+    },
+    {
+     "name": "JP ch0260_ex1_cutin_extra",
+     "duration": 9.867
+    },
+    {
+     "name": "JP CH0260_Exs",
+     "duration": 3.667
+    }
+   ]
+  },
+  {
+   "file": "10097-49b7f9dbd1e4.glb.gz",
+   "size": 1499449,
+   "clips": [
+    {
+     "name": "JP ch0216_ex1_cutin",
+     "duration": 9.067
+    },
+    {
+     "name": "JP CH0216_Exs",
+     "duration": 6.5
+    }
+   ]
+  },
+  {
+   "file": "10098-27f89aa11e3d.glb.gz",
+   "size": 1057553,
+   "clips": [
+    {
+     "name": "JP ch0258_02_ex1_cutin",
+     "duration": 8.767
+    },
+    {
+     "name": "JP CH0258_02_Exs",
+     "duration": 2.6
+    }
+   ]
+  },
+  {
+   "file": "10099-a8b256428b5b.glb.gz",
+   "size": 1568182,
+   "clips": [
+    {
+     "name": "JP ch0258_01_ex1_cutin",
+     "duration": 8.633
+    },
+    {
+     "name": "JP ch0258_01_ex1_cutin_droid",
+     "duration": 8.633
+    },
+    {
+     "name": "JP CH0258_01_Exs",
+     "duration": 6.333
+    }
+   ]
+  },
+  {
+   "file": "10100-646dc2995f92.glb.gz",
+   "size": 2501745,
+   "clips": [
+    {
+     "name": "JP ch0263_cutin1",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0263_cutin2",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0263_cutin_chr_ol",
+     "duration": 4.767
+    },
+    {
+     "name": "JP CH0263_Exs01",
+     "duration": 3.833
+    },
+    {
+     "name": "JP CH0263_Exs02",
+     "duration": 3.833
+    },
+    {
+     "name": "JP CH0263_Exs03",
+     "duration": 3.833
+    },
+    {
+     "name": "JP CH0263_Exs04",
+     "duration": 3.333
+    }
+   ]
+  },
+  {
+   "file": "10101-aa83fcfa0697.glb.gz",
+   "size": 1205802,
+   "clips": [
+    {
+     "name": "JP ch0266_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0266_Exs",
+     "duration": 5.667
+    }
+   ]
+  },
+  {
+   "file": "10102-d19a019fe570.glb.gz",
+   "size": 924179,
+   "clips": [
+    {
+     "name": "JP ch0269_ex1_cutin",
+     "duration": 6.533
+    },
+    {
+     "name": "JP CH0269_Exs",
+     "duration": 6.333
+    }
+   ]
+  },
+  {
+   "file": "10103-63883305d021.glb.gz",
+   "size": 1005159,
+   "clips": [
+    {
+     "name": "JP ch0270_ex1_cutin",
+     "duration": 8.367
+    },
+    {
+     "name": "JP CH0270_Exs",
+     "duration": 2.6
+    }
+   ]
+  },
+  {
+   "file": "10104-4ef584ff1281.glb.gz",
+   "size": 1422811,
+   "clips": [
+    {
+     "name": "JP reizyo_original_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP reizyo_original_new_ex1_cutin",
+     "duration": 8.833
+    },
+    {
+     "name": "JP Reizyo_Original_Exs",
+     "duration": 3.2
+    }
+   ]
+  },
+  {
+   "file": "10105-020f7de04389.glb.gz",
+   "size": 1452915,
+   "clips": [
+    {
+     "name": "JP ch0273_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0273_cutin_chr_mesh",
+     "duration": 4.767
+    },
+    {
+     "name": "JP CH0273_Exs",
+     "duration": 4.333
+    }
+   ]
+  },
+  {
+   "file": "10106-ecc5fc28f323.glb.gz",
+   "size": 1633058,
+   "clips": [
+    {
+     "name": "JP ch0274_ex1_cutin",
+     "duration": 9.3
+    },
+    {
+     "name": "JP CH0274_Exs",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "file": "10107-3ccacd143b17.glb.gz",
+   "size": 1573660,
+   "clips": [
+    {
+     "name": "JP ch0238_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0238_cutin_chr",
+     "duration": 6.567
+    },
+    {
+     "name": "JP CH0238_Exs",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "file": "10108-7c52f5e94f89.glb.gz",
+   "size": 1205067,
+   "clips": [
+    {
+     "name": "JP ch0284_ex1_cutin",
+     "duration": 9.733
+    },
+    {
+     "name": "JP ch0284_ex1_cutin_extra",
+     "duration": 7.033
+    },
+    {
+     "name": "JP CH0284_Exs",
+     "duration": 3.2
+    }
+   ]
+  },
+  {
+   "file": "10109-e350edaadaf9.glb.gz",
+   "size": 1574592,
+   "clips": [
+    {
+     "name": "JP ch0285_ex1_cutin",
+     "duration": 10.4
+    },
+    {
+     "name": "JP CH0285_Exs_01",
+     "duration": 2.667
+    },
+    {
+     "name": "JP CH0285_Exs_02",
+     "duration": 2.667
+    }
+   ]
+  },
+  {
+   "file": "10110-09ca47e3242b.glb.gz",
+   "size": 1384744,
+   "clips": [
+    {
+     "name": "JP ch0070_ex01_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0070_Exs",
+     "duration": 3.833
+    }
+   ]
+  },
+  {
+   "file": "10111-fbadbb2d4c91.glb.gz",
+   "size": 3464145,
+   "clips": [
+    {
+     "name": "JP ch0280_cutin01",
+     "duration": 10.033
+    },
+    {
+     "name": "JP ch0280_cutin02",
+     "duration": 10.8
+    },
+    {
+     "name": "JP CH0280_Exs01",
+     "duration": 4.433
+    },
+    {
+     "name": "JP CH0280_Exs02",
+     "duration": 7.633
+    }
+   ]
+  },
+  {
+   "file": "10112-7b290ff81e30.glb.gz",
+   "size": 2049390,
+   "clips": [
+    {
+     "name": "JP ch0281_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0281_ex1_cutin_extra",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0281_Exs",
+     "duration": 4.9
+    }
+   ]
+  },
+  {
+   "file": "10113-14b2d6e07733.glb.gz",
+   "size": 1539203,
+   "clips": [
+    {
+     "name": "JP ch0082_ex1_cutin",
+     "duration": 9.867
+    },
+    {
+     "name": "JP ch0082_ex1_cutin_ch",
+     "duration": 9.867
+    },
+    {
+     "name": "JP CH0082_Exs",
+     "duration": 2.767
+    }
+   ]
+  },
+  {
+   "file": "10114-b1ff38a6272a.glb.gz",
+   "size": 1338071,
+   "clips": [
+    {
+     "name": "JP ch0286_ex01_cutin",
+     "duration": 10.267
+    },
+    {
+     "name": "JP CH0286_Exs",
+     "duration": 3.4
+    }
+   ]
+  },
+  {
+   "file": "10115-47d5c65ed181.glb.gz",
+   "size": 1464283,
+   "clips": [
+    {
+     "name": "JP ch0245_ex1_cutin",
+     "duration": 7.767
+    },
+    {
+     "name": "JP CH0245_Exs",
+     "duration": 5.133
+    }
+   ]
+  },
+  {
+   "file": "10116-6cfa994336a9.glb.gz",
+   "size": 1882320,
+   "clips": [
+    {
+     "name": "JP ch0259_cutin",
+     "duration": 10.333
+    },
+    {
+     "name": "JP CH0259_Exs",
+     "duration": 4.733
+    }
+   ]
+  },
+  {
+   "file": "10117-0c6370b7b4a5.glb.gz",
+   "size": 1440675,
+   "clips": [
+    {
+     "name": "JP ch0242_ex1_cutin",
+     "duration": 8.833
+    },
+    {
+     "name": "JP ch0242_ex1_cutin_extra",
+     "duration": 8.833
+    },
+    {
+     "name": "JP CH0242_Exs",
+     "duration": 5.333
+    }
+   ]
+  },
+  {
+   "file": "10118-4bdd842fcb7e.glb.gz",
+   "size": 1091079,
+   "clips": [
+    {
+     "name": "JP ch0243_cutin",
+     "duration": 9.833
+    },
+    {
+     "name": "JP CH0243_Exs",
+     "duration": 4.467
+    }
+   ]
+  },
+  {
+   "file": "10119-15089bbb9f63.glb.gz",
+   "size": 1868648,
+   "clips": [
+    {
+     "name": "JP ch0222_exs_cutin",
+     "duration": 10.083
+    },
+    {
+     "name": "JP ch0222_exs_cutin_arm_ani",
+     "duration": 4.467
+    },
+    {
+     "name": "JP CH0222_Exs",
+     "duration": 5.667
+    }
+   ]
+  },
+  {
+   "file": "10120-9052f0be57f4.glb.gz",
+   "size": 1326599,
+   "clips": [
+    {
+     "name": "JP ch0221_ex1_cutin",
+     "duration": 9.9
+    },
+    {
+     "name": "JP ch0221_ex1_cutin_band_dummy_01",
+     "duration": 8.233
+    },
+    {
+     "name": "JP CH0221_Exs",
+     "duration": 6.167
+    }
+   ]
+  },
+  {
+   "file": "10121-0db0e99dc9f2.glb.gz",
+   "size": 1451381,
+   "clips": [
+    {
+     "name": "JP ch0301_cutin",
+     "duration": 10.467
+    },
+    {
+     "name": "JP CH0301_Exs",
+     "duration": 4.167
+    }
+   ]
+  },
+  {
+   "file": "10122-749037ea5325.glb.gz",
+   "size": 2396425,
+   "clips": [
+    {
+     "name": "JP ch0294_cutin_01",
+     "duration": 11.0
+    },
+    {
+     "name": "JP ch0294_cutin_02",
+     "duration": 8.667
+    },
+    {
+     "name": "JP CH0294_Exs01",
+     "duration": 3.733
+    },
+    {
+     "name": "JP CH0294_Exs02",
+     "duration": 4.0
+    },
+    {
+     "name": "JP CH0294_Exs03",
+     "duration": 0.167
+    }
+   ]
+  },
+  {
+   "file": "10123-00fa58d54f2d.glb.gz",
+   "size": 1174418,
+   "clips": [
+    {
+     "name": "JP ch0295_ex1_cutin",
+     "duration": 10.267
+    },
+    {
+     "name": "JP CH0295_Exs",
+     "duration": 6.6
+    }
+   ]
+  },
+  {
+   "file": "10124-be16163cfa36.glb.gz",
+   "size": 707911,
+   "clips": [
+    {
+     "name": "JP ch0291_ex1_cutin",
+     "duration": 9.267
+    },
+    {
+     "name": "JP CH0291_Exs",
+     "duration": 4.867
+    }
+   ]
+  },
+  {
+   "file": "10125-292f2852fd71.glb.gz",
+   "size": 2155194,
+   "clips": [
+    {
+     "name": "JP ch0304_ex01_motion_cutin01",
+     "duration": 9.633
+    },
+    {
+     "name": "JP CH0304_Exs",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "file": "10126-6581bfd796e0.glb.gz",
+   "size": 1280786,
+   "clips": [
+    {
+     "name": "JP ch0306_ex1_cutin",
+     "duration": 9.967
+    },
+    {
+     "name": "JP ch0306_ex1_cutin_extra",
+     "duration": 9.2
+    },
+    {
+     "name": "JP CH0306_Exs",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "10127-36a90597eff9.glb.gz",
+   "size": 1329927,
+   "clips": [
+    {
+     "name": "JP fx_ch0317_ex1_cutin",
+     "duration": 9.5
+    },
+    {
+     "name": "JP CH0317_Exs",
+     "duration": 5.267
+    }
+   ]
+  },
+  {
+   "file": "10128-b593d9fb17e3.glb.gz",
+   "size": 2098031,
+   "clips": [
+    {
+     "name": "JP ch0318_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0318_ex1_cutin_extra",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0318_Exs",
+     "duration": 6.167
+    }
+   ]
+  },
+  {
+   "file": "10129-d918a30eb549.glb.gz",
+   "size": 1502069,
+   "clips": [
+    {
+     "name": "JP ch0325_ex1_cutin",
+     "duration": 8.633
+    },
+    {
+     "name": "JP CH0325_Exs",
+     "duration": 4.667
+    }
+   ]
+  },
+  {
+   "file": "10130-711f82d97f33.glb.gz",
+   "size": 1518490,
+   "clips": [
+    {
+     "name": "JP ch0309_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0309_Exs",
+     "duration": 3.9
+    }
+   ]
+  },
+  {
+   "file": "10131-4c019e3be03a.glb.gz",
+   "size": 1363678,
+   "clips": [
+    {
+     "name": "JP ch0229_cutin_01",
+     "duration": 9.733
+    },
+    {
+     "name": "JP CH0229_Exs",
+     "duration": 4.033
+    }
+   ]
+  },
+  {
+   "file": "10132-c015b1cbc5dc.glb.gz",
+   "size": 2024397,
+   "clips": [
+    {
+     "name": "JP ch0297_ex1_cutin",
+     "duration": 9.8
+    },
+    {
+     "name": "JP CH0297_Exs",
+     "duration": 4.2
+    }
+   ]
+  },
+  {
+   "file": "10133-9f48b1709e71.glb.gz",
+   "size": 807539,
+   "clips": [
+    {
+     "name": "JP ch0331_excutin",
+     "duration": 8.333
+    },
+    {
+     "name": "JP CH0331_Exs",
+     "duration": 5.5
+    }
+   ]
+  },
+  {
+   "file": "10134-6e2c8114aef4.glb.gz",
+   "size": 3702377,
+   "clips": [
+    {
+     "name": "JP ch0334_ex1_cutin",
+     "duration": 12.967
+    },
+    {
+     "name": "JP ch0334_ex4_cutin",
+     "duration": 9.967
+    },
+    {
+     "name": "JP CH0334_Exs01",
+     "duration": 7.933
+    }
+   ]
+  },
+  {
+   "file": "10135-888920fb25c6.glb.gz",
+   "size": 1133039,
+   "clips": [
+    {
+     "name": "JP ch0335_cutin",
+     "duration": 10.6
+    },
+    {
+     "name": "JP CH0335_Exs",
+     "duration": 4.1
+    }
+   ]
+  },
+  {
+   "file": "10136-2fd236679821.glb.gz",
+   "size": 1639030,
+   "clips": [
+    {
+     "name": "JP ch0337_ex1_cutin",
+     "duration": 8.867
+    },
+    {
+     "name": "JP CH0337_Exs",
+     "duration": 5.5
+    }
+   ]
+  },
+  {
+   "file": "10137-1b054f046b90.glb.gz",
+   "size": 1533227,
+   "clips": [
+    {
+     "name": "JP ch0264_ex01_cutin",
+     "duration": 9.3
+    },
+    {
+     "name": "JP CH0264_Exs",
+     "duration": 7.667
+    }
+   ]
+  },
+  {
+   "file": "10138-1d334d35468d.glb.gz",
+   "size": 1623336,
+   "clips": [
+    {
+     "name": "JP ch0305_ex1_cutin",
+     "duration": 9.567
+    },
+    {
+     "name": "JP CH0305_Exs",
+     "duration": 5.333
+    }
+   ]
+  },
+  {
+   "file": "10139-b72f87662873.glb.gz",
+   "size": 1622833,
+   "clips": [
+    {
+     "name": "JP ch0172_ex01_cutin",
+     "duration": 9.333
+    },
+    {
+     "name": "JP CH0172_Exs",
+     "duration": 5.633
+    }
+   ]
+  },
+  {
+   "file": "10140-61a3aa3f702d.glb.gz",
+   "size": 1018485,
+   "clips": [
+    {
+     "name": "JP ch0173_ex_cutin",
+     "duration": 10.333
+    },
+    {
+     "name": "JP CH0173_Exs01",
+     "duration": 1.333
+    }
+   ]
+  },
+  {
+   "file": "10141-89316cf6620f.glb.gz",
+   "size": 1190901,
+   "clips": [
+    {
+     "name": "JP ch0247_ex_cutin",
+     "duration": 8.0
+    },
+    {
+     "name": "JP CH0247_Exs",
+     "duration": 4.6
+    }
+   ]
+  },
+  {
+   "file": "10142-4417e39aaeaa.glb.gz",
+   "size": 1573623,
+   "clips": [
+    {
+     "name": "JP ch0303_ex01_cutin",
+     "duration": 9.267
+    },
+    {
+     "name": "JP CH0303_Exs",
+     "duration": 5.5
+    }
+   ]
+  },
+  {
+   "file": "10143-58bad71c9974.glb.gz",
+   "size": 1044383,
+   "clips": [
+    {
+     "name": "JP ch0355_01_ex1_cutin",
+     "duration": 9.067
+    },
+    {
+     "name": "JP CH0355_01_Exs",
+     "duration": 3.2
+    }
+   ]
+  },
+  {
+   "file": "10144-f2402f6a17ab.glb.gz",
+   "size": 1127480,
+   "clips": [
+    {
+     "name": "JP ch0355_02_ex1_cutin",
+     "duration": 9.133
+    },
+    {
+     "name": "JP CH0355_02_Exs",
+     "duration": 4.8
+    }
+   ]
+  },
+  {
+   "file": "10145-3967ed0c8c49.glb.gz",
+   "size": 3657480,
+   "clips": [
+    {
+     "name": "JP ch0356_ex1_cutin",
+     "duration": 10.867
+    },
+    {
+     "name": "JP CH0356_Exs01",
+     "duration": 7.167
+    },
+    {
+     "name": "JP CH0356_Exs02",
+     "duration": 7.0
+    }
+   ]
+  },
+  {
+   "file": "10146-27a3f1aa5527.glb.gz",
+   "size": 1721372,
+   "clips": [
+    {
+     "name": "JP ch0344_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0344_Exs",
+     "duration": 5.767
+    }
+   ]
+  },
+  {
+   "file": "10147-93b6e97f48f3.glb.gz",
+   "size": 1871829,
+   "clips": [
+    {
+     "name": "JP ch0345_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0345_Exs",
+     "duration": 5.867
+    }
+   ]
+  },
+  {
+   "file": "10148-a4420d005b42.glb.gz",
+   "size": 2064659,
+   "clips": [
+    {
+     "name": "JP ch0346_ex1_cutin",
+     "duration": 9.467
+    },
+    {
+     "name": "JP CH0346_Exs",
+     "duration": 6.667
+    }
+   ]
+  },
+  {
+   "file": "10149-ec0dac0105d4.glb.gz",
+   "size": 1656947,
+   "clips": [
+    {
+     "name": "JP ch0368_cutin01",
+     "duration": 9.933
+    },
+    {
+     "name": "JP CH0368_Exs01",
+     "duration": 3.333
+    },
+    {
+     "name": "JP CH0368_Exs02",
+     "duration": 3.333
+    }
+   ]
+  },
+  {
+   "file": "10150-b1b816ef3f89.glb.gz",
+   "size": 1339462,
+   "clips": [
+    {
+     "name": "JP ch0369_cutin_01",
+     "duration": 9.9
+    },
+    {
+     "name": "JP CH0369_Exs",
+     "duration": 4.667
+    }
+   ]
+  },
+  {
+   "file": "10151-35ca344f5e39.glb.gz",
+   "size": 1477820,
+   "clips": [
+    {
+     "name": "JP ch0320_ex01_cutin",
+     "duration": 6.967
+    },
+    {
+     "name": "JP CH0320_Exs",
+     "duration": 3.833
+    }
+   ]
+  },
+  {
+   "file": "10152-6cdc58bb5a81.glb.gz",
+   "size": 2210748,
+   "clips": [
+    {
+     "name": "JP ch0252_ex1_cutin",
+     "duration": 9.267
+    },
+    {
+     "name": "JP CH0252_Exs",
+     "duration": 9.467
+    }
+   ]
+  },
+  {
+   "file": "10153-3900de9919d6.glb.gz",
+   "size": 2099929,
+   "clips": [
+    {
+     "name": "JP ch0379_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0379_Exs",
+     "duration": 7.333
+    }
+   ]
+  },
+  {
+   "file": "10154-354495696c53.glb.gz",
+   "size": 2081946,
+   "clips": [
+    {
+     "name": "JP fx_ch0339_ex1_cutin",
+     "duration": 9.967
+    },
+    {
+     "name": "JP CH0339_Exs",
+     "duration": 5.567
+    }
+   ]
+  },
+  {
+   "file": "13000-09656e14b61c.glb.gz",
+   "size": 928885,
+   "clips": [
+    {
+     "name": "JP akane_original_ex1_cutin",
+     "duration": 2.667
+    },
+    {
+     "name": "JP Akane_Original_Exs",
+     "duration": 6.667
+    }
+   ]
+  },
+  {
+   "file": "13001-0557882ff5db.glb.gz",
+   "size": 359283,
+   "clips": [
+    {
+     "name": "JP chise_original_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP Chise_Original_Exs",
+     "duration": 2.4
+    }
+   ]
+  },
+  {
+   "file": "13002-41dcbec6c1b1.glb.gz",
+   "size": 499312,
+   "clips": [
+    {
+     "name": "JP akari_original_ex1_cutin",
+     "duration": 3.067
+    },
+    {
+     "name": "JP Akari_Original_Exs",
+     "duration": 4.667
+    }
+   ]
+  },
+  {
+   "file": "13003-0399e3468387.glb.gz",
+   "size": 796573,
+   "clips": [
+    {
+     "name": "JP hasumi_original_ex1_cutin",
+     "duration": 3.333
+    },
+    {
+     "name": "JP Hasumi_Original_Exs",
+     "duration": 7.333
+    }
+   ]
+  },
+  {
+   "file": "13004-9be342d6255a.glb.gz",
+   "size": 626722,
+   "clips": [
+    {
+     "name": "JP nonomi_original_ex1_cutin",
+     "duration": 2.667
+    },
+    {
+     "name": "JP Nonomi_Original_Exs",
+     "duration": 5.233
+    }
+   ]
+  },
+  {
+   "file": "13005-294ba67f2c0e.glb.gz",
+   "size": 629304,
+   "clips": [
+    {
+     "name": "JP kayoko_original_ex1_cutin",
+     "duration": 2.833
+    },
+    {
+     "name": "JP Kayoko_Original_Exs",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "file": "13006-4620c3d1b3d7.glb.gz",
+   "size": 620370,
+   "clips": [
+    {
+     "name": "JP mutsuki_original_ex1_cutin",
+     "duration": 2.7
+    },
+    {
+     "name": "JP Mutsuki_Original_Exs",
+     "duration": 5.3
+    }
+   ]
+  },
+  {
+   "file": "13007-ab6c783d2ce2.glb.gz",
+   "size": 830796,
+   "clips": [
+    {
+     "name": "JP zunko_original_ex1_cutin",
+     "duration": 3.933
+    },
+    {
+     "name": "JP Zunko_Original_Exs",
+     "duration": 3.333
+    }
+   ]
+  },
+  {
+   "file": "13008-2fdc6671cd95.glb.gz",
+   "size": 527729,
+   "clips": [
+    {
+     "name": "JP serika_original_ex_cutin",
+     "duration": 2.233
+    },
+    {
+     "name": "JP Serika_Original_Exs",
+     "duration": 5.5
+    }
+   ]
+  },
+  {
+   "file": "13009-38ccce3fe49c.glb.gz",
+   "size": 461471,
+   "clips": [
+    {
+     "name": "JP tsubaki_original_ex1_cutin",
+     "duration": 2.9
+    },
+    {
+     "name": "JP Tsubaki_Original_Exs",
+     "duration": 2.9
+    }
+   ]
+  },
+  {
+   "file": "13010-ea61bcaea4df.glb.gz",
+   "size": 539663,
+   "clips": [
+    {
+     "name": "JP yuuka_original_ex1_cutin",
+     "duration": 3.833
+    },
+    {
+     "name": "JP Yuuka_Original_Exs",
+     "duration": 2.333
+    }
+   ]
+  },
+  {
+   "file": "13011-d1096b077da5.glb.gz",
+   "size": 727440,
+   "clips": [
+    {
+     "name": "JP momoi_original_ex1_cutin",
+     "duration": 4.167
+    },
+    {
+     "name": "JP fx_momoi_original_exs_cutin_midori",
+     "duration": 4.0
+    },
+    {
+     "name": "JP Momoi_Original_Exs",
+     "duration": 2.833
+    }
+   ]
+  },
+  {
+   "file": "13012-8dbd3043ec0d.glb.gz",
+   "size": 701911,
+   "clips": [
+    {
+     "name": "JP kirino_original_ex1_cutin",
+     "duration": 3.8
+    },
+    {
+     "name": "JP Kirino_Original_Exs",
+     "duration": 3.333
+    }
+   ]
+  },
+  {
+   "file": "13013-bc5c3c0e79e1.glb.gz",
+   "size": 1401290,
+   "clips": [
+    {
+     "name": "JP momiji_original_cutin",
+     "duration": 8.5
+    },
+    {
+     "name": "JP Momiji_Original_Exs",
+     "duration": 5.2
+    }
+   ]
+  },
+  {
+   "file": "13014-134c8a8eb2d6.glb.gz",
+   "size": 957414,
+   "clips": [
+    {
+     "name": "JP ch0302_cutin",
+     "duration": 6.733
+    },
+    {
+     "name": "JP CH0302_Exs",
+     "duration": 2.933
+    }
+   ]
+  },
+  {
+   "file": "16000-fedd9c285a1f.glb.gz",
+   "size": 484118,
+   "clips": [
+    {
+     "name": "JP haruka_original_ex1_cutin",
+     "duration": 2.8
+    },
+    {
+     "name": "JP Haruka_Original_Exs",
+     "duration": 5.667
+    }
+   ]
+  },
+  {
+   "file": "16001-ba9c8584a5ba.glb.gz",
+   "size": 587229,
+   "clips": [
+    {
+     "name": "JP asuna_original_ex1_cutin",
+     "duration": 3.333
+    },
+    {
+     "name": "JP Asuna_Original_Exs",
+     "duration": 2.633
+    }
+   ]
+  },
+  {
+   "file": "16002-768512004136.glb.gz",
+   "size": 875620,
+   "clips": [
+    {
+     "name": "JP kotori_original_ex1_cutin",
+     "duration": 3.2
+    },
+    {
+     "name": "JP Kotori_Original_Exs",
+     "duration": 6.367
+    },
+    {
+     "name": "JP Kotori_Original_Exs_02",
+     "duration": 2.667
+    }
+   ]
+  },
+  {
+   "file": "16003-dab53a63dbdd.glb.gz",
+   "size": 642295,
+   "clips": [
+    {
+     "name": "JP suzumi_original_ex1_cutin",
+     "duration": 3.133
+    },
+    {
+     "name": "JP Suzumi_Original_Exs",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "16004-b6150de104ed.glb.gz",
+   "size": 681613,
+   "clips": [
+    {
+     "name": "JP pina_original_ex1_cutin",
+     "duration": 2.1
+    },
+    {
+     "name": "JP Pina_Original_Exs",
+     "duration": 5.067
+    }
+   ]
+  },
+  {
+   "file": "16005-81fe433e503e.glb.gz",
+   "size": 497610,
+   "clips": [
+    {
+     "name": "JP ch0060_ex1_cutin",
+     "duration": 4.567
+    },
+    {
+     "name": "JP ch0060_ex1_cutin_water_flow",
+     "duration": 4.567
+    },
+    {
+     "name": "JP CH0060_Exs",
+     "duration": 2.333
+    }
+   ]
+  },
+  {
+   "file": "16006-408f73d37a21.glb.gz",
+   "size": 613031,
+   "clips": [
+    {
+     "name": "JP izumi_swimsuit_ex1_cutin",
+     "duration": 4.5
+    },
+    {
+     "name": "JP Izumi_Swimsuit_Exs",
+     "duration": 1.7
+    }
+   ]
+  },
+  {
+   "file": "16007-f4c7f129307f.glb.gz",
+   "size": 1090098,
+   "clips": [
+    {
+     "name": "JP tomoe_original_ex1_cutin",
+     "duration": 3.667
+    },
+    {
+     "name": "JP Tomoe_Original_Exs",
+     "duration": 7.367
+    }
+   ]
+  },
+  {
+   "file": "16008-cdf261b9b58c.glb.gz",
+   "size": 1067117,
+   "clips": [
+    {
+     "name": "JP ch0141_ex1_cutin",
+     "duration": 4.0
+    },
+    {
+     "name": "JP CH0141_Exs",
+     "duration": 6.6
+    }
+   ]
+  },
+  {
+   "file": "16009-0c1a50f01e5f.glb.gz",
+   "size": 911528,
+   "clips": [
+    {
+     "name": "JP ch0113_ex1_cutin",
+     "duration": 4.5
+    },
+    {
+     "name": "JP CH0113_Exs",
+     "duration": 3.667
+    }
+   ]
+  },
+  {
+   "file": "16010-a513264c63ce.glb.gz",
+   "size": 1093183,
+   "clips": [
+    {
+     "name": "JP ch0181_ex1_cutin",
+     "duration": 5.6
+    },
+    {
+     "name": "JP CH0181_Exs",
+     "duration": 3.333
+    }
+   ]
+  },
+  {
+   "file": "16011-1b0a9c3e1ab0.glb.gz",
+   "size": 932536,
+   "clips": [
+    {
+     "name": "JP ch0190_ex1_cutin",
+     "duration": 6.0
+    },
+    {
+     "name": "JP CH0190_Exs",
+     "duration": 5.5
+    }
+   ]
+  },
+  {
+   "file": "16012-bf9ac925b5d1.glb.gz",
+   "size": 991782,
+   "clips": [
+    {
+     "name": "JP ch0192_ex1_cutin",
+     "duration": 5.6
+    },
+    {
+     "name": "JP CH0192_Exs",
+     "duration": 3.167
+    }
+   ]
+  },
+  {
+   "file": "16013-05591f4908c9.glb.gz",
+   "size": 1558626,
+   "clips": [
+    {
+     "name": "JP ch0205_cutin",
+     "duration": 9.533
+    },
+    {
+     "name": "JP CH0205_Exs",
+     "duration": 4.767
+    }
+   ]
+  },
+  {
+   "file": "16014-f63cdeca2cb6.glb.gz",
+   "size": 2047607,
+   "clips": [
+    {
+     "name": "JP ibuki_original_cutin",
+     "duration": 9.1
+    },
+    {
+     "name": "JP Ibuki_Original_Exs",
+     "duration": 4.833
+    },
+    {
+     "name": "JP Ibuki_Original_RidingEx01",
+     "duration": 4.367
+    }
+   ]
+  },
+  {
+   "file": "16015-da5f0f9b5978.glb.gz",
+   "size": 2026885,
+   "clips": [
+    {
+     "name": "JP ch0251_ex1_cutin",
+     "duration": 9.167
+    },
+    {
+     "name": "JP ch0251_ex1_cutin_band_dummy_01",
+     "duration": 5.567
+    },
+    {
+     "name": "JP CH0251_Exs",
+     "duration": 7.333
+    }
+   ]
+  },
+  {
+   "file": "16016-12d2bd7cb805.glb.gz",
+   "size": 1553246,
+   "clips": [
+    {
+     "name": "JP ch0275_cutin",
+     "duration": 9.467
+    },
+    {
+     "name": "JP CH0275_Exs",
+     "duration": 3.733
+    }
+   ]
+  },
+  {
+   "file": "16017-3d588b7dfb55.glb.gz",
+   "size": 1180420,
+   "clips": [
+    {
+     "name": "JP ch0288_ex1_cutin",
+     "duration": 9.933
+    },
+    {
+     "name": "JP CH0288_Exs",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "file": "16018-bd49e9e105ff.glb.gz",
+   "size": 1381374,
+   "clips": [
+    {
+     "name": "JP ch0166_ex1_cutin",
+     "duration": 6.667
+    },
+    {
+     "name": "JP ch0166_ex2_cutin",
+     "duration": 6.667
+    },
+    {
+     "name": "JP CH0166_Exs",
+     "duration": 3.133
+    },
+    {
+     "name": "JP CH0166_Exs2",
+     "duration": 2.467
+    }
+   ]
+  },
+  {
+   "file": "16019-17296ecc17c3.glb.gz",
+   "size": 1773108,
+   "clips": [
+    {
+     "name": "JP ch0333_cutin",
+     "duration": 8.667
+    },
+    {
+     "name": "JP CH0333_Exs",
+     "duration": 5.433
+    }
+   ]
+  },
+  {
+   "file": "16020-511daefac463.glb.gz",
+   "size": 1669182,
+   "clips": [
+    {
+     "name": "JP ch0174_ex1_cutin",
+     "duration": 9.967
+    },
+    {
+     "name": "JP CH0174_Exs",
+     "duration": 5.7
+    }
+   ]
+  },
+  {
+   "file": "20000-f50378564288.glb.gz",
+   "size": 652551,
+   "clips": [
+    {
+     "name": "JP hibiki_original_ex1_cutin",
+     "duration": 4.167
+    },
+    {
+     "name": "JP Hibiki_Original_Exs",
+     "duration": 4.0
+    }
+   ]
+  },
+  {
+   "file": "20001-355d1dfcba75.glb.gz",
+   "size": 479745,
+   "clips": [
+    {
+     "name": "JP karin_original_ex1_cutin",
+     "duration": 2.8
+    },
+    {
+     "name": "JP Karin_Original_Exs",
+     "duration": 3.0
+    }
+   ]
+  },
+  {
+   "file": "20002-c8c15452468c.glb.gz",
+   "size": 507928,
+   "clips": [
+    {
+     "name": "JP saya_original_ex1_cutin",
+     "duration": 4.133
+    },
+    {
+     "name": "JP Saya_Original_Exs",
+     "duration": 3.5
+    }
+   ]
+  },
+  {
+   "file": "20003-85d28048a39f.glb.gz",
+   "size": 167231,
+   "clips": [
+    {
+     "name": "JP mashiro_original_ex1_cutin",
+     "duration": 3.667
+    }
+   ]
+  },
+  {
+   "file": "20004-81bc6ea6a4e4.glb.gz",
+   "size": 289682,
+   "clips": [
+    {
+     "name": "JP ch0061_ex01_cutin",
+     "duration": 4.833
+    }
+   ]
+  },
+  {
+   "file": "20005-b3d1426b0c8b.glb.gz",
+   "size": 440601,
+   "clips": [
+    {
+     "name": "JP ex_ch0058_ex1_cutin",
+     "duration": 4.567
+    }
+   ]
+  },
+  {
+   "file": "20006-1fd14f67a73a.glb.gz",
+   "size": 861423,
+   "clips": [
+    {
+     "name": "JP saya_casual_ex1_cutin",
+     "duration": 4.1
+    },
+    {
+     "name": "JP Saya_Casual_Exs",
+     "duration": 2.333
+    }
+   ]
+  },
+  {
+   "file": "20007-1b954f635abd.glb.gz",
+   "size": 3405528,
+   "clips": [
+    {
+     "name": "JP ch9999_ex1_cutin",
+     "duration": 4.333
+    },
+    {
+     "name": "JP CH9999_Exs",
+     "duration": 26.3
+    }
+   ]
+  },
+  {
+   "file": "20008-b91dc5ad2337.glb.gz",
+   "size": 407687,
+   "clips": [
+    {
+     "name": "JP ako_original_ex1_cutin",
+     "duration": 3.333
+    },
+    {
+     "name": "JP Ako_Original_Exs",
+     "duration": 2.833
+    }
+   ]
+  },
+  {
+   "file": "20009-4d2904e2b1e5.glb.gz",
+   "size": 294624,
+   "clips": [
+    {
+     "name": "JP ch0164_ex1_cutin",
+     "duration": 4.333
+    }
+   ]
+  },
+  {
+   "file": "20010-1450d94b35ea.glb.gz",
+   "size": 215711,
+   "clips": [
+    {
+     "name": "JP ch0165_ex1_cutin",
+     "duration": 4.033
+    }
+   ]
+  },
+  {
+   "file": "20011-4c38c7db7e2e.glb.gz",
+   "size": 889022,
+   "clips": [
+    {
+     "name": "JP serika_newyear_ex1_cutin",
+     "duration": 4.333
+    },
+    {
+     "name": "JP Serika_Newyear_Exs",
+     "duration": 5.767
+    }
+   ]
+  },
+  {
+   "file": "20012-92054e8108e6.glb.gz",
+   "size": 433488,
+   "clips": [
+    {
+     "name": "JP ch0081_ex1_cutin",
+     "duration": 4.033
+    }
+   ]
+  },
+  {
+   "file": "20013-bb391f1c1a70.glb.gz",
+   "size": 439128,
+   "clips": [
+    {
+     "name": "JP ch0160_ex1_cutin",
+     "duration": 4.667
+    }
+   ]
+  },
+  {
+   "file": "20014-11e847791bec.glb.gz",
+   "size": 882958,
+   "clips": [
+    {
+     "name": "JP ch0144_ex1_cutin",
+     "duration": 4.667
+    },
+    {
+     "name": "JP CH0144_Exs",
+     "duration": 7.0
+    }
+   ]
+  },
+  {
+   "file": "20015-08ed5d43ed2f.glb.gz",
+   "size": 561616,
+   "clips": [
+    {
+     "name": "JP kaede_original_ex1_cutin",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "file": "20016-c2c5b2bf8aa0.glb.gz",
+   "size": 482846,
+   "clips": [
+    {
+     "name": "JP ch0156_ex1_cutin",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "file": "20017-010e49dd496a.glb.gz",
+   "size": 1453039,
+   "clips": [
+    {
+     "name": "JP hiyori_original_ex1_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP Hiyori_Original_Exs",
+     "duration": 7.567
+    }
+   ]
+  },
+  {
+   "file": "20018-dbe805ada2eb.glb.gz",
+   "size": 269986,
+   "clips": [
+    {
+     "name": "JP moe_ex1_cutin",
+     "duration": 4.933
+    }
+   ]
+  },
+  {
+   "file": "20019-072e3e979261.glb.gz",
+   "size": 857225,
+   "clips": [
+    {
+     "name": "JP ch0099_cutin",
+     "duration": 5.0
+    },
+    {
+     "name": "JP CH0099_Exs",
+     "duration": 5.233
+    }
+   ]
+  },
+  {
+   "file": "20020-c1b2818b7bf6.glb.gz",
+   "size": 421288,
+   "clips": [
+    {
+     "name": "JP ch0159_cutin",
+     "duration": 5.333
+    }
+   ]
+  },
+  {
+   "file": "20021-1493516e3778.glb.gz",
+   "size": 925768,
+   "clips": [
+    {
+     "name": "JP ch0195_ex1_cutin",
+     "duration": 4.633
+    },
+    {
+     "name": "JP CH0195_Exs",
+     "duration": 4.233
+    }
+   ]
+  },
+  {
+   "file": "20022-7b2e23a57857.glb.gz",
+   "size": 1240113,
+   "clips": [
+    {
+     "name": "JP ch0177_ex1_cutin",
+     "duration": 6.167
+    },
+    {
+     "name": "JP CH0177_Exs",
+     "duration": 8.333
+    }
+   ]
+  },
+  {
+   "file": "20023-f157867a2417.glb.gz",
+   "size": 853825,
+   "clips": [
+    {
+     "name": "JP ch0170_cutin",
+     "duration": 5.167
+    },
+    {
+     "name": "JP CH0170_Exs",
+     "duration": 5.167
+    }
+   ]
+  },
+  {
+   "file": "20024-bd6ea85a7a12.glb.gz",
+   "size": 491292,
+   "clips": [
+    {
+     "name": "JP nagisa_original_ex1_cutin",
+     "duration": 6.467
+    }
+   ]
+  },
+  {
+   "file": "20025-2f0ce3b6f64f.glb.gz",
+   "size": 1158683,
+   "clips": [
+    {
+     "name": "JP ch0087_ex1_cutin",
+     "duration": 6.267
+    },
+    {
+     "name": "JP CH0087_Exs",
+     "duration": 6.4
+    }
+   ]
+  },
+  {
+   "file": "20026-a817508ea9aa.glb.gz",
+   "size": 1267062,
+   "clips": [
+    {
+     "name": "JP ch0214_ex01_cutin",
+     "duration": 6.0
+    },
+    {
+     "name": "JP ch0214_ex01_cutin_cutinprop_flag",
+     "duration": 6.0
+    },
+    {
+     "name": "JP CH0214_Exs",
+     "duration": 4.767
+    }
+   ]
+  },
+  {
+   "file": "20027-4d8d1bfe48ad.glb.gz",
+   "size": 1291451,
+   "clips": [
+    {
+     "name": "JP ch0188_ex1_cutin",
+     "duration": 9.9
+    },
+    {
+     "name": "JP CH0188_Exs",
+     "duration": 4.9
+    }
+   ]
+  },
+  {
+   "file": "20028-9c7b81280b67.glb.gz",
+   "size": 1367117,
+   "clips": [
+    {
+     "name": "JP ch0210_ex01_cutin",
+     "duration": 7.9
+    },
+    {
+     "name": "JP CH0210_Exs",
+     "duration": 7.333
+    }
+   ]
+  },
+  {
+   "file": "20029-0db7637ae59a.glb.gz",
+   "size": 871852,
+   "clips": [
+    {
+     "name": "JP ch0183_ex01_cutin",
+     "duration": 8.6
+    }
+   ]
+  },
+  {
+   "file": "20030-28013507c1d1.glb.gz",
+   "size": 819727,
+   "clips": [
+    {
+     "name": "JP ch0193_cutin",
+     "duration": 9.667
+    },
+    {
+     "name": "JP ch0193_cutin_prop_edit",
+     "duration": 9.667
+    }
+   ]
+  },
+  {
+   "file": "20031-610f91b2482a.glb.gz",
+   "size": 3221186,
+   "clips": [
+    {
+     "name": "JP ch0123_ex01_cutin",
+     "duration": 7.667
+    },
+    {
+     "name": "JP CH0123_Exs",
+     "duration": 30.667
+    }
+   ]
+  },
+  {
+   "file": "20032-87911b3daf65.glb.gz",
+   "size": 699753,
+   "clips": [
+    {
+     "name": "JP ch0219_ex01_cutin",
+     "duration": 7.5
+    }
+   ]
+  },
+  {
+   "file": "20033-7eeaa8715d64.glb.gz",
+   "size": 2156343,
+   "clips": [
+    {
+     "name": "JP ch0079_ex1_cutin",
+     "duration": 10.333
+    },
+    {
+     "name": "JP ch0079_ex1_cutin_mesh",
+     "duration": 10.333
+    },
+    {
+     "name": "JP CH0079_Exs",
+     "duration": 8.833
+    }
+   ]
+  },
+  {
+   "file": "20034-1e0ed2684a25.glb.gz",
+   "size": 468456,
+   "clips": [
+    {
+     "name": "JP ch0196_ex1_cutin",
+     "duration": 6.0
+    }
+   ]
+  },
+  {
+   "file": "20035-e823a0a503c9.glb.gz",
+   "size": 1517508,
+   "clips": [
+    {
+     "name": "JP ch0255_ex1_cutin",
+     "duration": 11.511
+    },
+    {
+     "name": "JP ch0255_ex1_cutin_extra",
+     "duration": 11.511
+    },
+    {
+     "name": "JP CH0255_Exs",
+     "duration": 7.5
+    }
+   ]
+  },
+  {
+   "file": "20036-e1b5617ab5a0.glb.gz",
+   "size": 1610539,
+   "clips": [
+    {
+     "name": "JP ch0189_ex1_cutin",
+     "duration": 9.067
+    },
+    {
+     "name": "JP CH0189_Exs",
+     "duration": 6.167
+    }
+   ]
+  },
+  {
+   "file": "20037-5378188664b2.glb.gz",
+   "size": 1154526,
+   "clips": [
+    {
+     "name": "JP ch0261_cutin",
+     "duration": 7.833
+    },
+    {
+     "name": "JP CH0261_Exs",
+     "duration": 4.767
+    }
+   ]
+  },
+  {
+   "file": "20038-59dd604b7fd1.glb.gz",
+   "size": 946949,
+   "clips": [
+    {
+     "name": "JP ch0271_cutin",
+     "duration": 9.0
+    }
+   ]
+  },
+  {
+   "file": "20039-66e18420bcbc.glb.gz",
+   "size": 1788690,
+   "clips": [
+    {
+     "name": "JP ch0139_cutin",
+     "duration": 10.333
+    },
+    {
+     "name": "JP CH0139_Exs01",
+     "duration": 5.833
+    }
+   ]
+  },
+  {
+   "file": "20040-c74db021e26d.glb.gz",
+   "size": 1353932,
+   "clips": [
+    {
+     "name": "JP ch0080_ex1_cutin",
+     "duration": 10.2
+    },
+    {
+     "name": "JP CH0080_Exs",
+     "duration": 7.4
+    }
+   ]
+  },
+  {
+   "file": "20041-c5d68f012c6b.glb.gz",
+   "size": 1179866,
+   "clips": [
+    {
+     "name": "JP ch0158_ex1_cutin",
+     "duration": 10.3
+    },
+    {
+     "name": "JP CH0158_Exs",
+     "duration": 6.6
+    }
+   ]
+  },
+  {
+   "file": "20042-4f75fa84c268.glb.gz",
+   "size": 1637564,
+   "clips": [
+    {
+     "name": "JP ch0235_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0235_Exs",
+     "duration": 5.0
+    }
+   ]
+  },
+  {
+   "file": "20043-f5db5f86adae.glb.gz",
+   "size": 811676,
+   "clips": [
+    {
+     "name": "JP ch0197_cutin",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "file": "20044-060161e241d1.glb.gz",
+   "size": 1623805,
+   "clips": [
+    {
+     "name": "JP ch0287_ex01_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP ch0287_ex01_cutin_extra",
+     "duration": 3.0
+    },
+    {
+     "name": "JP CH0287_Exs",
+     "duration": 5.667
+    }
+   ]
+  },
+  {
+   "file": "20045-47b12ea02a2d.glb.gz",
+   "size": 1529835,
+   "clips": [
+    {
+     "name": "JP ch0257_ex01_cutin",
+     "duration": 9.667
+    },
+    {
+     "name": "JP ch0257_ex01_cutin_extra",
+     "duration": 9.667
+    },
+    {
+     "name": "JP CH0257_Exs",
+     "duration": 7.333
+    }
+   ]
+  },
+  {
+   "file": "20046-0614ef08d315.glb.gz",
+   "size": 1706347,
+   "clips": [
+    {
+     "name": "JP ch0109_ex1_cutin",
+     "duration": 9.6
+    },
+    {
+     "name": "JP CH0109_Exs",
+     "duration": 7.233
+    }
+   ]
+  },
+  {
+   "file": "20047-87286221ec36.glb.gz",
+   "size": 1035468,
+   "clips": [
+    {
+     "name": "JP ch0300_ex1_cutin",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "file": "20048-e0a70385a06a.glb.gz",
+   "size": 1157173,
+   "clips": [
+    {
+     "name": "JP ch0293_ex1_cutin",
+     "duration": 11.267
+    },
+    {
+     "name": "JP CH0293_Exs",
+     "duration": 7.333
+    }
+   ]
+  },
+  {
+   "file": "20049-e45f041a89e4.glb.gz",
+   "size": 1835608,
+   "clips": [
+    {
+     "name": "JP ch0268_ex1_cutin",
+     "duration": 9.733
+    },
+    {
+     "name": "JP CH0268_Exs",
+     "duration": 6.833
+    }
+   ]
+  },
+  {
+   "file": "20050-3cff00586ae3.glb.gz",
+   "size": 1586810,
+   "clips": [
+    {
+     "name": "JP ch0319_ex1_cutin",
+     "duration": 8.467
+    },
+    {
+     "name": "JP CH0319_Exs",
+     "duration": 8.367
+    }
+   ]
+  },
+  {
+   "file": "20051-2ba7583fd8d5.glb.gz",
+   "size": 1024975,
+   "clips": [
+    {
+     "name": "JP ch0326_ex1_cutin",
+     "duration": 8.667
+    }
+   ]
+  },
+  {
+   "file": "20052-d45af790571b.glb.gz",
+   "size": 1929690,
+   "clips": [
+    {
+     "name": "JP ch0228_ex1_cutin",
+     "duration": 8.9
+    },
+    {
+     "name": "JP CH0228_Exs",
+     "duration": 13.833
+    }
+   ]
+  },
+  {
+   "file": "20053-f7430582f069.glb.gz",
+   "size": 1480672,
+   "clips": [
+    {
+     "name": "JP ch0296_cutin_01",
+     "duration": 9.133
+    },
+    {
+     "name": "JP CH0296_Exs",
+     "duration": 4.4
+    }
+   ]
+  },
+  {
+   "file": "20054-0d29b434b0bc.glb.gz",
+   "size": 1100595,
+   "clips": [
+    {
+     "name": "JP ch0332_cutin",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "file": "20055-98afb7f940a4.glb.gz",
+   "size": 1127597,
+   "clips": [
+    {
+     "name": "JP ch0336_ex01_cutin",
+     "duration": 8.633
+    },
+    {
+     "name": "JP CH0336_Exs01",
+     "duration": 4.667
+    }
+   ]
+  },
+  {
+   "file": "20056-33467dda499e.glb.gz",
+   "size": 1356788,
+   "clips": [
+    {
+     "name": "JP ch0310_ex1_cutin",
+     "duration": 10.0
+    },
+    {
+     "name": "JP CH0310_Exs",
+     "duration": 5.333
+    }
+   ]
+  },
+  {
+   "file": "20057-ae6b8f4c57c8.glb.gz",
+   "size": 912022,
+   "clips": [
+    {
+     "name": "JP ch0307_ex1_cutin",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "file": "20058-16b29f5826e9.glb.gz",
+   "size": 919735,
+   "clips": [
+    {
+     "name": "JP ch0076_ex1_cutin",
+     "duration": 9.5
+    }
+   ]
+  },
+  {
+   "file": "20059-51f1575dcd22.glb.gz",
+   "size": 816334,
+   "clips": [
+    {
+     "name": "JP ch0246_ex01_cutin",
+     "duration": 6.533
+    }
+   ]
+  },
+  {
+   "file": "20060-2ea8b20573b6.glb.gz",
+   "size": 4607833,
+   "clips": [
+    {
+     "name": "JP ch0347_ex02_cutin",
+     "duration": 9.904
+    },
+    {
+     "name": "JP ch0347_ex03_cutin",
+     "duration": 12.0
+    },
+    {
+     "name": "JP CH0347_Exs02",
+     "duration": 6.0
+    },
+    {
+     "name": "JP CH0347_Exs03",
+     "duration": 6.667
+    }
+   ]
+  },
+  {
+   "file": "20061-fcf3be950dd2.glb.gz",
+   "size": 932052,
+   "clips": [
+    {
+     "name": "JP ch0328_ex1_cutin",
+     "duration": 8.733
+    }
+   ]
+  },
+  {
+   "file": "20062-ff61c372da1b.glb.gz",
+   "size": 1399996,
+   "clips": [
+    {
+     "name": "JP ch0321_ex1_cutin",
+     "duration": 9.9
+    }
+   ]
+  },
+  {
+   "file": "20063-6bcbc1852de2.glb.gz",
+   "size": 730297,
+   "clips": [
+    {
+     "name": "JP ch0380_ex1_cutin",
+     "duration": 5.967
+    }
+   ]
+  },
+  {
+   "file": "20064-a0b8f39c1eb0.glb.gz",
+   "size": 1240826,
+   "clips": [
+    {
+     "name": "JP ch0340_ex01_cutin",
+     "duration": 9.7
+    }
+   ]
+  },
+  {
+   "file": "23000-8fba14528e9f.glb.gz",
+   "size": 498328,
+   "clips": [
+    {
+     "name": "JP airi_original_ex1_cutin",
+     "duration": 3.4
+    },
+    {
+     "name": "JP Airi_Original_Exs",
+     "duration": 3.4
+    }
+   ]
+  },
+  {
+   "file": "23001-10addab3bf1a.glb.gz",
+   "size": 411148,
+   "clips": [
+    {
+     "name": "JP fuuka_original_ex1_cutin",
+     "duration": 3.667
+    },
+    {
+     "name": "JP Fuuka_Original_Exs",
+     "duration": 3.333
+    }
+   ]
+  },
+  {
+   "file": "23002-c38513d22d0f.glb.gz",
+   "size": 271450,
+   "clips": [
+    {
+     "name": "JP hanae_original_ex1_cutin",
+     "duration": 3.133
+    }
+   ]
+  },
+  {
+   "file": "23003-86b83d7394a5.glb.gz",
+   "size": 144054,
+   "clips": [
+    {
+     "name": "JP hare_original_ex1_cutin",
+     "duration": 3.0
+    }
+   ]
+  },
+  {
+   "file": "23004-b52a384cf106.glb.gz",
+   "size": 338344,
+   "clips": [
+    {
+     "name": "JP utaha_original_ex1_cutin",
+     "duration": 3.7
+    }
+   ]
+  },
+  {
+   "file": "23005-955b9a633d8c.glb.gz",
+   "size": 312069,
+   "clips": [
+    {
+     "name": "JP ayane_original_ex1_cutin",
+     "duration": 4.067
+    }
+   ]
+  },
+  {
+   "file": "23006-5c14d73e5fad.glb.gz",
+   "size": 440384,
+   "clips": [
+    {
+     "name": "JP shizuko_original_ex1_cutin",
+     "duration": 4.067
+    }
+   ]
+  },
+  {
+   "file": "23007-5d519b1919da.glb.gz",
+   "size": 358466,
+   "clips": [
+    {
+     "name": "JP hanako_original_ex1_cutin",
+     "duration": 4.167
+    }
+   ]
+  },
+  {
+   "file": "23008-b8d5067d93da.glb.gz",
+   "size": 157663,
+   "clips": [
+    {
+     "name": "JP mari_original_ex1_cutin",
+     "duration": 3.1
+    }
+   ]
+  },
+  {
+   "file": "26000-89a1a8a17456.glb.gz",
+   "size": 421369,
+   "clips": [
+    {
+     "name": "JP chinatsu_original_ex1_cutin",
+     "duration": 2.9
+    },
+    {
+     "name": "JP Chinatsu_Original_Exs",
+     "duration": 2.567
+    }
+   ]
+  },
+  {
+   "file": "26001-72d999d24c2b.glb.gz",
+   "size": 624315,
+   "clips": [
+    {
+     "name": "JP kotama_original_ex1_cutin",
+     "duration": 3.367
+    },
+    {
+     "name": "JP Kotama_Original_Exs",
+     "duration": 5.333
+    }
+   ]
+  },
+  {
+   "file": "26002-4288f298fb74.glb.gz",
+   "size": 282166,
+   "clips": [
+    {
+     "name": "JP juri_original_ex1_cutin",
+     "duration": 3.1
+    }
+   ]
+  },
+  {
+   "file": "26003-b9096fdce272.glb.gz",
+   "size": 445079,
+   "clips": [
+    {
+     "name": "JP serina_original_ex1_cutin",
+     "duration": 2.633
+    },
+    {
+     "name": "JP Serina_Original_Exs",
+     "duration": 3.3
+    }
+   ]
+  },
+  {
+   "file": "26004-83c028f8edc1.glb.gz",
+   "size": 156450,
+   "clips": [
+    {
+     "name": "JP shimiko_original_ex1_cutin",
+     "duration": 3.0
+    }
+   ]
+  },
+  {
+   "file": "26005-9e9d0809b27f.glb.gz",
+   "size": 286121,
+   "clips": [
+    {
+     "name": "JP yoshimi_original_ex1_cutin",
+     "duration": 3.5
+    }
+   ]
+  },
+  {
+   "file": "26006-7a91fc87e666.glb.gz",
+   "size": 348523,
+   "clips": [
+    {
+     "name": "JP nodoka_original_ex1_cutin",
+     "duration": 4.267
+    }
+   ]
+  },
+  {
+   "file": "26007-d2f2850391d6.glb.gz",
+   "size": 350654,
+   "clips": [
+    {
+     "name": "JP ch0176_ex1_cutin",
+     "duration": 4.167
+    }
+   ]
+  },
+  {
+   "file": "26008-9b8a96993ad0.glb.gz",
+   "size": 630494,
+   "clips": [
+    {
+     "name": "JP ch0180_ex1_cutin",
+     "duration": 5.133
+    },
+    {
+     "name": "JP ch0180_ex1_cutin_bingsu",
+     "duration": 5.133
+    },
+    {
+     "name": "JP CH0180_Exs",
+     "duration": 2.6
+    }
+   ]
+  },
+  {
+   "file": "26009-ed709d44bdcd.glb.gz",
+   "size": 1174581,
+   "clips": [
+    {
+     "name": "JP ch0203_ex01_cutin",
+     "duration": 6.2
+    },
+    {
+     "name": "JP ch0203_ex01_cutin_extra",
+     "duration": 6.2
+    },
+    {
+     "name": "JP CH0203_Exs",
+     "duration": 4.1
+    }
+   ]
+  },
+  {
+   "file": "26010-ea8062d1263b.glb.gz",
+   "size": 1200758,
+   "clips": [
+    {
+     "name": "JP ch0218_ex_cutin",
+     "duration": 8.333
+    },
+    {
+     "name": "JP CH0218_Exs",
+     "duration": 7.333
+    }
+   ]
+  },
+  {
+   "file": "26011-407d7c5e7150.glb.gz",
+   "size": 826103,
+   "clips": [
+    {
+     "name": "JP ch9996_ex1_cutin",
+     "duration": 7.333
+    },
+    {
+     "name": "JP CH9996_Exs",
+     "duration": 3.0
+    }
+   ]
+  },
+  {
+   "file": "26012-f9b3dcfcd7df.glb.gz",
+   "size": 697625,
+   "clips": [
+    {
+     "name": "JP ch0262_ex01_cutin",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "file": "26013-bd0f50c9d2c3.glb.gz",
+   "size": 1573444,
+   "clips": [
+    {
+     "name": "JP ch0267_ex1_cutin",
+     "duration": 7.567
+    },
+    {
+     "name": "JP CH0267_Exs01",
+     "duration": 4.6
+    },
+    {
+     "name": "JP CH0267_Exs02",
+     "duration": 4.6
+    }
+   ]
+  },
+  {
+   "file": "26014-6caa51c4b896.glb.gz",
+   "size": 2086397,
+   "clips": [
+    {
+     "name": "JP ch0282_ex1_cutin",
+     "duration": 9.0
+    },
+    {
+     "name": "JP CH0282_Exs",
+     "duration": 7.233
+    }
+   ]
+  },
+  {
+   "file": "26015-2325651cb65f.glb.gz",
+   "size": 1654591,
+   "clips": [
+    {
+     "name": "JP ch0292_ex1_cutin",
+     "duration": 9.6
+    },
+    {
+     "name": "JP CH0292_Exs",
+     "duration": 10.0
+    }
+   ]
+  },
+  {
+   "file": "26016-b458a1ab17bb.glb.gz",
+   "size": 2026080,
+   "clips": [
+    {
+     "name": "JP ch0348_ex1_cutin",
+     "duration": 9.767
+    },
+    {
+     "name": "JP ch0348_ex1_cutin_extra",
+     "duration": 9.767
+    },
+    {
+     "name": "JP CH0348_Exs",
+     "duration": 6.833
+    }
+   ]
+  },
+  {
+   "file": "26017-7dd5e5f25226.glb.gz",
+   "size": 771743,
+   "clips": [
+    {
+     "name": "JP sm032201_ch0322_motion_cutin",
+     "duration": 7.9
+    }
+   ]
+  }
+ ]
+}

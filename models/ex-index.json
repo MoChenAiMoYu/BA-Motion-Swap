@@ -1,0 +1,4517 @@
+{
+ "aru": {
+  "file": "10000-6b47ead7657b.glb.gz",
+  "id": "10000",
+  "zh": "爱露",
+  "clips": [
+   "JP aru_original_ex1_cutin"
+  ]
+ },
+ "eimi": {
+  "file": "10001-fda36a6881cd.glb.gz",
+  "id": "10001",
+  "zh": "艾米",
+  "clips": [
+   "JP eimi_original_ex1_cutin"
+  ]
+ },
+ "haruna": {
+  "file": "10002-bee6ab9c918b.glb.gz",
+  "id": "10002",
+  "zh": "晴奈",
+  "clips": [
+   "JP haruna_original_ex1_cutin"
+  ]
+ },
+ "hifumi": {
+  "file": "10003-ac2838bca5b9.glb.gz",
+  "id": "10003",
+  "zh": "日富美",
+  "clips": [
+   "JP hihumi_original_ex1_cutin"
+  ]
+ },
+ "hihumi": {
+  "file": "10003-ac2838bca5b9.glb.gz",
+  "id": "10003",
+  "zh": "日富美",
+  "clips": [
+   "JP hihumi_original_ex1_cutin"
+  ]
+ },
+ "hina": {
+  "file": "10004-662e92aa26b1.glb.gz",
+  "id": "10004",
+  "zh": "日奈",
+  "clips": [
+   "JP hina_original_ex1_cutin"
+  ]
+ },
+ "hoshino": {
+  "file": "10005-201f52523f4b.glb.gz",
+  "id": "10005",
+  "zh": "星野",
+  "clips": [
+   "JP hoshino_original_ex1_cutin"
+  ]
+ },
+ "iori": {
+  "file": "10006-7f1980cdab11.glb.gz",
+  "id": "10006",
+  "zh": "伊织",
+  "clips": [
+   "JP iori_original_ex1_cutin"
+  ]
+ },
+ "maki": {
+  "file": "10007-ae2dbc979c50.glb.gz",
+  "id": "10007",
+  "zh": "真纪",
+  "clips": [
+   "JP maki_original_ex1_cutin"
+  ]
+ },
+ "neru": {
+  "file": "10008-df867ec15576.glb.gz",
+  "id": "10008",
+  "zh": "妮露",
+  "clips": [
+   "JP neru_original_ex1_cutin"
+  ]
+ },
+ "izumi": {
+  "file": "10009-cb64d17bbb4d.glb.gz",
+  "id": "10009",
+  "zh": "泉",
+  "clips": [
+   "JP izumi_original_ex1_cutin"
+  ]
+ },
+ "shiroko": {
+  "file": "10010-e65d32619359.glb.gz",
+  "id": "10010",
+  "zh": "白子",
+  "clips": [
+   "JP shiroko_original_ex1_cutin"
+  ]
+ },
+ "shun": {
+  "file": "10011-dc0b8bf2a4b5.glb.gz",
+  "id": "10011",
+  "zh": "瞬",
+  "clips": [
+   "JP shun_original_ex1_cutin"
+  ]
+ },
+ "sumire": {
+  "file": "10012-b9e6be01f048.glb.gz",
+  "id": "10012",
+  "zh": "堇",
+  "clips": [
+   "JP sumire_original_ex1_cutin"
+  ]
+ },
+ "tsurugi": {
+  "file": "10013-dbcdfdc6206c.glb.gz",
+  "id": "10013",
+  "zh": "鹤城",
+  "clips": [
+   "JP tsurugi_original_ex1_cutin"
+  ]
+ },
+ "izuna": {
+  "file": "10014-8f25b464652e.glb.gz",
+  "id": "10014",
+  "zh": "泉奈",
+  "clips": [
+   "JP izuna_original_ex1_cutin"
+  ]
+ },
+ "aris": {
+  "file": "10015-d6c1edab08e2.glb.gz",
+  "id": "10015",
+  "zh": "爱丽丝",
+  "clips": [
+   "JP aris_original_ex1_cutin"
+  ]
+ },
+ "arisu": {
+  "file": "10015-d6c1edab08e2.glb.gz",
+  "id": "10015",
+  "zh": "爱丽丝",
+  "clips": [
+   "JP aris_original_ex1_cutin"
+  ]
+ },
+ "midori": {
+  "file": "10016-3baa47c23b55.glb.gz",
+  "id": "10016",
+  "zh": "绿",
+  "clips": [
+   "JP midori_original_ex1_cutin",
+   "JP fx_midori_original_exs_cutin_momoi"
+  ]
+ },
+ "cherino": {
+  "file": "10017-32e30d5ddc68.glb.gz",
+  "id": "10017",
+  "zh": "切里诺",
+  "clips": [
+   "JP cherino_original_ex1_cutin"
+  ]
+ },
+ "yuzu": {
+  "file": "10018-963909997293.glb.gz",
+  "id": "10018",
+  "zh": "柚子",
+  "clips": [
+   "JP yuzu_original_ex1_cutin"
+  ]
+ },
+ "azusa": {
+  "file": "10019-e852f799a233.glb.gz",
+  "id": "10019",
+  "zh": "梓",
+  "clips": [
+   "JP azusa_original_ex1_cutin"
+  ]
+ },
+ "ch0056": {
+  "file": "10019-e852f799a233.glb.gz",
+  "id": "10019",
+  "zh": "梓",
+  "clips": [
+   "JP azusa_original_ex1_cutin"
+  ]
+ },
+ "koharu": {
+  "file": "10020-975fa2d7df31.glb.gz",
+  "id": "10020",
+  "zh": "小春",
+  "clips": [
+   "JP koharu_original_ex1_cutin"
+  ]
+ },
+ "ch0057": {
+  "file": "10020-975fa2d7df31.glb.gz",
+  "id": "10020",
+  "zh": "小春",
+  "clips": [
+   "JP koharu_original_ex1_cutin"
+  ]
+ },
+ "azusa (swimsuit)": {
+  "file": "10021-0544b496214b.glb.gz",
+  "id": "10021",
+  "zh": "梓（泳装）",
+  "clips": [
+   "JP azusa_swimsuit_ex1_cutin"
+  ]
+ },
+ "ch0059": {
+  "file": "10021-0544b496214b.glb.gz",
+  "id": "10021",
+  "zh": "梓（泳装）",
+  "clips": [
+   "JP azusa_swimsuit_ex1_cutin"
+  ]
+ },
+ "hina (swimsuit)": {
+  "file": "10022-e9cfb638b3a1.glb.gz",
+  "id": "10022",
+  "zh": "日奈（泳装）",
+  "clips": [
+   "JP ch0063_ex1_cutin"
+  ]
+ },
+ "ch0063": {
+  "file": "10022-e9cfb638b3a1.glb.gz",
+  "id": "10022",
+  "zh": "日奈（泳装）",
+  "clips": [
+   "JP ch0063_ex1_cutin"
+  ]
+ },
+ "iori (swimsuit)": {
+  "file": "10023-da5a2a4e71c5.glb.gz",
+  "id": "10023",
+  "zh": "伊织（泳装）",
+  "clips": [
+   "JP ch0064_ex1_cutin",
+   "JP ch0064_ex1_cutin_water_flow"
+  ]
+ },
+ "ch0064": {
+  "file": "10023-da5a2a4e71c5.glb.gz",
+  "id": "10023",
+  "zh": "伊织（泳装）",
+  "clips": [
+   "JP ch0064_ex1_cutin",
+   "JP ch0064_ex1_cutin_water_flow"
+  ]
+ },
+ "shiroko (cycling)": {
+  "file": "10024-d1d874993a0a.glb.gz",
+  "id": "10024",
+  "zh": "白子（骑行）",
+  "clips": [
+   "JP shiroko_ridingsuit_ex1_cutin"
+  ]
+ },
+ "ch0065": {
+  "file": "10024-d1d874993a0a.glb.gz",
+  "id": "10024",
+  "zh": "白子（骑行）",
+  "clips": [
+   "JP shiroko_ridingsuit_ex1_cutin"
+  ]
+ },
+ "shiroko (riding)": {
+  "file": "10024-d1d874993a0a.glb.gz",
+  "id": "10024",
+  "zh": "白子（骑行）",
+  "clips": [
+   "JP shiroko_ridingsuit_ex1_cutin"
+  ]
+ },
+ "shun (small)": {
+  "file": "10025-7dabe3bf15f8.glb.gz",
+  "id": "10025",
+  "zh": "瞬（小）",
+  "clips": [
+   "JP ch0066_ex1_cutin"
+  ]
+ },
+ "ch0066": {
+  "file": "10025-7dabe3bf15f8.glb.gz",
+  "id": "10025",
+  "zh": "瞬（小）",
+  "clips": [
+   "JP ch0066_ex1_cutin"
+  ]
+ },
+ "shun (kid)": {
+  "file": "10025-7dabe3bf15f8.glb.gz",
+  "id": "10025",
+  "zh": "瞬（小）",
+  "clips": [
+   "JP ch0066_ex1_cutin"
+  ]
+ },
+ "neru (bunny)": {
+  "file": "10026-981abd908cd1.glb.gz",
+  "id": "10026",
+  "zh": "妮露（邦妮）",
+  "clips": [
+   "JP ch0101_ex1_cutin"
+  ]
+ },
+ "ch0101": {
+  "file": "10026-981abd908cd1.glb.gz",
+  "id": "10026",
+  "zh": "妮露（邦妮）",
+  "clips": [
+   "JP ch0101_ex1_cutin"
+  ]
+ },
+ "neru (bunny girl)": {
+  "file": "10026-981abd908cd1.glb.gz",
+  "id": "10026",
+  "zh": "妮露（邦妮）",
+  "clips": [
+   "JP ch0101_ex1_cutin"
+  ]
+ },
+ "karin (bunny)": {
+  "file": "10027-d620693a299f.glb.gz",
+  "id": "10027",
+  "zh": "花凛（邦妮）",
+  "clips": [
+   "JP ch0100_ex1_cutin"
+  ]
+ },
+ "ch0100": {
+  "file": "10027-d620693a299f.glb.gz",
+  "id": "10027",
+  "zh": "花凛（邦妮）",
+  "clips": [
+   "JP ch0100_ex1_cutin"
+  ]
+ },
+ "karin (bunny girl)": {
+  "file": "10027-d620693a299f.glb.gz",
+  "id": "10027",
+  "zh": "花凛（邦妮）",
+  "clips": [
+   "JP ch0100_ex1_cutin"
+  ]
+ },
+ "asuna (bunny)": {
+  "file": "10028-5680f6698bf3.glb.gz",
+  "id": "10028",
+  "zh": "明日奈（邦妮）",
+  "clips": [
+   "JP ch0098_ex1_cutin"
+  ]
+ },
+ "ch0098": {
+  "file": "10028-5680f6698bf3.glb.gz",
+  "id": "10028",
+  "zh": "明日奈（邦妮）",
+  "clips": [
+   "JP ch0098_ex1_cutin"
+  ]
+ },
+ "asuna (bunny girl)": {
+  "file": "10028-5680f6698bf3.glb.gz",
+  "id": "10028",
+  "zh": "明日奈（邦妮）",
+  "clips": [
+   "JP ch0098_ex1_cutin"
+  ]
+ },
+ "natsu": {
+  "file": "10029-b33a191f21b7.glb.gz",
+  "id": "10029",
+  "zh": "夏",
+  "clips": [
+   "JP ch0155_ex1_cutin"
+  ]
+ },
+ "ch0155": {
+  "file": "10029-b33a191f21b7.glb.gz",
+  "id": "10029",
+  "zh": "夏",
+  "clips": [
+   "JP ch0155_ex1_cutin"
+  ]
+ },
+ "chinatsu (hot spring)": {
+  "file": "10030-d25aa5c61e96.glb.gz",
+  "id": "10030",
+  "zh": "千夏（温泉）",
+  "clips": [
+   "JP ch0163_ex1_cutin"
+  ]
+ },
+ "ch0163": {
+  "file": "10030-d25aa5c61e96.glb.gz",
+  "id": "10030",
+  "zh": "千夏（温泉）",
+  "clips": [
+   "JP ch0163_ex1_cutin"
+  ]
+ },
+ "aru (new year)": {
+  "file": "10031-4a63bbbe43f2.glb.gz",
+  "id": "10031",
+  "zh": "爱露（新年）",
+  "clips": [
+   "JP aru_newyear_ex1_cutin"
+  ]
+ },
+ "ch0084": {
+  "file": "10031-4a63bbbe43f2.glb.gz",
+  "id": "10031",
+  "zh": "爱露（新年）",
+  "clips": [
+   "JP aru_newyear_ex1_cutin"
+  ]
+ },
+ "mutsuki (new year)": {
+  "file": "10032-47a86e52d46e.glb.gz",
+  "id": "10032",
+  "zh": "睦月（新年）",
+  "clips": [
+   "JP mutsuki_newyear_ex1_cutin"
+  ]
+ },
+ "ch0085": {
+  "file": "10032-47a86e52d46e.glb.gz",
+  "id": "10032",
+  "zh": "睦月（新年）",
+  "clips": [
+   "JP mutsuki_newyear_ex1_cutin"
+  ]
+ },
+ "wakamo": {
+  "file": "10033-fdb7f2b89520.glb.gz",
+  "id": "10033",
+  "zh": "若藻",
+  "clips": [
+   "JP wakamo_original_ex1_cutin"
+  ]
+ },
+ "ch0111": {
+  "file": "10033-fdb7f2b89520.glb.gz",
+  "id": "10033",
+  "zh": "若藻",
+  "clips": [
+   "JP wakamo_original_ex1_cutin"
+  ]
+ },
+ "mimori": {
+  "file": "10034-c0e5ce8df36a.glb.gz",
+  "id": "10034",
+  "zh": "三森",
+  "clips": [
+   "JP mimori_original_ex1_cutin"
+  ]
+ },
+ "ch0115": {
+  "file": "10034-c0e5ce8df36a.glb.gz",
+  "id": "10034",
+  "zh": "三森",
+  "clips": [
+   "JP mimori_original_ex1_cutin"
+  ]
+ },
+ "ui": {
+  "file": "10035-92b091cccd3c.glb.gz",
+  "id": "10035",
+  "zh": "忧",
+  "clips": [
+   "JP ch0169_ex1_cutin"
+  ]
+ },
+ "ch0169": {
+  "file": "10035-92b091cccd3c.glb.gz",
+  "id": "10035",
+  "zh": "忧",
+  "clips": [
+   "JP ch0169_ex1_cutin"
+  ]
+ },
+ "hinata": {
+  "file": "10036-62df93ffef20.glb.gz",
+  "id": "10036",
+  "zh": "日向",
+  "clips": [
+   "JP hinata_original_ex1_cutin"
+  ]
+ },
+ "ch0073": {
+  "file": "10036-62df93ffef20.glb.gz",
+  "id": "10036",
+  "zh": "日向",
+  "clips": [
+   "JP hinata_original_ex1_cutin"
+  ]
+ },
+ "marina": {
+  "file": "10037-33778bb39c2b.glb.gz",
+  "id": "10037",
+  "zh": "真里奈",
+  "clips": [
+   "JP marina_original_ex1_cutin",
+   "JP marina_original_ex1_cutin_royalguard"
+  ]
+ },
+ "ch0119": {
+  "file": "10037-33778bb39c2b.glb.gz",
+  "id": "10037",
+  "zh": "真里奈",
+  "clips": [
+   "JP marina_original_ex1_cutin",
+   "JP marina_original_ex1_cutin_royalguard"
+  ]
+ },
+ "miyako": {
+  "file": "10038-aa65dc1e99cf.glb.gz",
+  "id": "10038",
+  "zh": "宫子",
+  "clips": [
+   "JP miyako_original_ex1_cutin"
+  ]
+ },
+ "ch0142": {
+  "file": "10038-aa65dc1e99cf.glb.gz",
+  "id": "10038",
+  "zh": "宫子",
+  "clips": [
+   "JP miyako_original_ex1_cutin"
+  ]
+ },
+ "miyu": {
+  "file": "10039-d0f875a7e2a8.glb.gz",
+  "id": "10039",
+  "zh": "美游",
+  "clips": [
+   "JP ch0145_ex1_cutin"
+  ]
+ },
+ "ch0145": {
+  "file": "10039-d0f875a7e2a8.glb.gz",
+  "id": "10039",
+  "zh": "美游",
+  "clips": [
+   "JP ch0145_ex1_cutin"
+  ]
+ },
+ "tsukuyo": {
+  "file": "10040-a22e4ec3fa73.glb.gz",
+  "id": "10040",
+  "zh": "月咏",
+  "clips": [
+   "JP ch0114_ex1_cutin"
+  ]
+ },
+ "ch0114": {
+  "file": "10040-a22e4ec3fa73.glb.gz",
+  "id": "10040",
+  "zh": "月咏",
+  "clips": [
+   "JP ch0114_ex1_cutin"
+  ]
+ },
+ "misaki": {
+  "file": "10041-cf6a2ce03b18.glb.gz",
+  "id": "10041",
+  "zh": "美咲",
+  "clips": [
+   "JP misaki_original_ex1_cutin",
+   "JP fx_misaki_original_cutin_extimeline"
+  ]
+ },
+ "ch0105": {
+  "file": "10041-cf6a2ce03b18.glb.gz",
+  "id": "10041",
+  "zh": "美咲",
+  "clips": [
+   "JP misaki_original_ex1_cutin",
+   "JP fx_misaki_original_cutin_extimeline"
+  ]
+ },
+ "atsuko": {
+  "file": "10042-a0f89dbb51a5.glb.gz",
+  "id": "10042",
+  "zh": "亚津子",
+  "clips": [
+   "JP atsuko_original_ex1_cutin"
+  ]
+ },
+ "ch0104": {
+  "file": "10042-a0f89dbb51a5.glb.gz",
+  "id": "10042",
+  "zh": "亚津子",
+  "clips": [
+   "JP atsuko_original_ex1_cutin"
+  ]
+ },
+ "wakamo (swimsuit)": {
+  "file": "10043-d3c40c05104f.glb.gz",
+  "id": "10043",
+  "zh": "若藻（泳装）",
+  "clips": [
+   "JP ch0175_ex1_cutin",
+   "JP ch0175_ex1_cutin_sukeban"
+  ]
+ },
+ "ch0175": {
+  "file": "10043-d3c40c05104f.glb.gz",
+  "id": "10043",
+  "zh": "若藻（泳装）",
+  "clips": [
+   "JP ch0175_ex1_cutin",
+   "JP ch0175_ex1_cutin_sukeban"
+  ]
+ },
+ "nonomi (swimsuit)": {
+  "file": "10044-c82acffe5320.glb.gz",
+  "id": "10044",
+  "zh": "野宫（泳装）",
+  "clips": [
+   "JP ch0092_ex1_cutin"
+  ]
+ },
+ "ch0092": {
+  "file": "10044-c82acffe5320.glb.gz",
+  "id": "10044",
+  "zh": "野宫（泳装）",
+  "clips": [
+   "JP ch0092_ex1_cutin"
+  ]
+ },
+ "hoshino (swimsuit)": {
+  "file": "10045-c6c5ac34167b.glb.gz",
+  "id": "10045",
+  "zh": "星野（泳装）",
+  "clips": [
+   "JP hoshino_swimsuit_ex1_cutin"
+  ]
+ },
+ "ch0091": {
+  "file": "10045-c6c5ac34167b.glb.gz",
+  "id": "10045",
+  "zh": "星野（泳装）",
+  "clips": [
+   "JP hoshino_swimsuit_ex1_cutin"
+  ]
+ },
+ "izuna (swimsuit)": {
+  "file": "10046-b7fd51d55ccc.glb.gz",
+  "id": "10046",
+  "zh": "泉奈（泳装）",
+  "clips": [
+   "JP ch0179_ex1_cutin"
+  ]
+ },
+ "ch0179": {
+  "file": "10046-b7fd51d55ccc.glb.gz",
+  "id": "10046",
+  "zh": "泉奈（泳装）",
+  "clips": [
+   "JP ch0179_ex1_cutin"
+  ]
+ },
+ "chise (swimsuit)": {
+  "file": "10047-532db4ea91b6.glb.gz",
+  "id": "10047",
+  "zh": "千世（泳装）",
+  "clips": [
+   "JP ch0178_ex1_cutin"
+  ]
+ },
+ "ch0178": {
+  "file": "10047-532db4ea91b6.glb.gz",
+  "id": "10047",
+  "zh": "千世（泳装）",
+  "clips": [
+   "JP ch0178_ex1_cutin"
+  ]
+ },
+ "saori": {
+  "file": "10048-f504798e4e3b.glb.gz",
+  "id": "10048",
+  "zh": "纱织",
+  "clips": [
+   "JP saori_original_ex1_cutin"
+  ]
+ },
+ "ch0103": {
+  "file": "10048-f504798e4e3b.glb.gz",
+  "id": "10048",
+  "zh": "纱织",
+  "clips": [
+   "JP saori_original_ex1_cutin"
+  ]
+ },
+ "kazusa": {
+  "file": "10049-a6077490909a.glb.gz",
+  "id": "10049",
+  "zh": "和纱",
+  "clips": [
+   "JP kazusa_original_ex1_cutin"
+  ]
+ },
+ "ch0075": {
+  "file": "10049-a6077490909a.glb.gz",
+  "id": "10049",
+  "zh": "和纱",
+  "clips": [
+   "JP kazusa_original_ex1_cutin"
+  ]
+ },
+ "kokona": {
+  "file": "10050-0b244077310f.glb.gz",
+  "id": "10050",
+  "zh": "心奈",
+  "clips": [
+   "JP ch0137_ex1_cutin"
+  ]
+ },
+ "ch0137": {
+  "file": "10050-0b244077310f.glb.gz",
+  "id": "10050",
+  "zh": "心奈",
+  "clips": [
+   "JP ch0137_ex1_cutin"
+  ]
+ },
+ "utaha (cheer squad)": {
+  "file": "10051-7c85a82ebb1a.glb.gz",
+  "id": "10051",
+  "zh": "歌原（应援团）",
+  "clips": [
+   "JP ch0182_ex1_cutin"
+  ]
+ },
+ "ch0182": {
+  "file": "10051-7c85a82ebb1a.glb.gz",
+  "id": "10051",
+  "zh": "歌原（应援团）",
+  "clips": [
+   "JP ch0182_ex1_cutin"
+  ]
+ },
+ "utaha (cheerleader)": {
+  "file": "10051-7c85a82ebb1a.glb.gz",
+  "id": "10051",
+  "zh": "歌原（应援团）",
+  "clips": [
+   "JP ch0182_ex1_cutin"
+  ]
+ },
+ "noa": {
+  "file": "10052-212dc5fe360b.glb.gz",
+  "id": "10052",
+  "zh": "诺亚",
+  "clips": [
+   "JP ch0095_ex1_cutin"
+  ]
+ },
+ "ch0095": {
+  "file": "10052-212dc5fe360b.glb.gz",
+  "id": "10052",
+  "zh": "诺亚",
+  "clips": [
+   "JP ch0095_ex1_cutin"
+  ]
+ },
+ "yuuka (track)": {
+  "file": "10053-58fec57a0aad.glb.gz",
+  "id": "10053",
+  "zh": "优香（体操服）",
+  "clips": [
+   "JP ch0184_ex1_cutin"
+  ]
+ },
+ "ch0184": {
+  "file": "10053-58fec57a0aad.glb.gz",
+  "id": "10053",
+  "zh": "优香（体操服）",
+  "clips": [
+   "JP ch0184_ex1_cutin"
+  ]
+ },
+ "yuuka (sportswear)": {
+  "file": "10053-58fec57a0aad.glb.gz",
+  "id": "10053",
+  "zh": "优香（体操服）",
+  "clips": [
+   "JP ch0184_ex1_cutin"
+  ]
+ },
+ "mari (track)": {
+  "file": "10054-986b8a969c44.glb.gz",
+  "id": "10054",
+  "zh": "玛丽（体操服）",
+  "clips": [
+   "JP ch0186_ex1_cutin"
+  ]
+ },
+ "ch0186": {
+  "file": "10054-986b8a969c44.glb.gz",
+  "id": "10054",
+  "zh": "玛丽（体操服）",
+  "clips": [
+   "JP ch0186_ex1_cutin"
+  ]
+ },
+ "mari (sportswear)": {
+  "file": "10054-986b8a969c44.glb.gz",
+  "id": "10054",
+  "zh": "玛丽（体操服）",
+  "clips": [
+   "JP ch0186_ex1_cutin"
+  ]
+ },
+ "shigure": {
+  "file": "10055-f4224584d851.glb.gz",
+  "id": "10055",
+  "zh": "时雨",
+  "clips": [
+   "JP shigure_original_cutin"
+  ]
+ },
+ "ch0122": {
+  "file": "10055-f4224584d851.glb.gz",
+  "id": "10055",
+  "zh": "时雨",
+  "clips": [
+   "JP shigure_original_cutin"
+  ]
+ },
+ "serina (christmas)": {
+  "file": "10056-0ec22a35a1a5.glb.gz",
+  "id": "10056",
+  "zh": "芹娜（圣诞）",
+  "clips": [
+   "JP ch0194_ex1_cutin"
+  ]
+ },
+ "ch0194": {
+  "file": "10056-0ec22a35a1a5.glb.gz",
+  "id": "10056",
+  "zh": "芹娜（圣诞）",
+  "clips": [
+   "JP ch0194_ex1_cutin"
+  ]
+ },
+ "haruna (new year)": {
+  "file": "10057-3d47f2b3e6cb.glb.gz",
+  "id": "10057",
+  "zh": "晴奈（新年）",
+  "clips": [
+   "JP ch0191_cutin"
+  ]
+ },
+ "ch0191": {
+  "file": "10057-3d47f2b3e6cb.glb.gz",
+  "id": "10057",
+  "zh": "晴奈（新年）",
+  "clips": [
+   "JP ch0191_cutin"
+  ]
+ },
+ "mine": {
+  "file": "10058-f20ed5c2e1da.glb.gz",
+  "id": "10058",
+  "zh": "美祢",
+  "clips": [
+   "JP ch0152_exs_cutin"
+  ]
+ },
+ "ch0152": {
+  "file": "10058-f20ed5c2e1da.glb.gz",
+  "id": "10058",
+  "zh": "美祢",
+  "clips": [
+   "JP ch0152_exs_cutin"
+  ]
+ },
+ "mika": {
+  "file": "10059-f5d50f51f41e.glb.gz",
+  "id": "10059",
+  "zh": "未花",
+  "clips": [
+   "JP ch0069_exs_cutin",
+   "JP ch0069_exs_cutin_mesh"
+  ]
+ },
+ "ch0069": {
+  "file": "10059-f5d50f51f41e.glb.gz",
+  "id": "10059",
+  "zh": "未花",
+  "clips": [
+   "JP ch0069_exs_cutin",
+   "JP ch0069_exs_cutin_mesh"
+  ]
+ },
+ "megu": {
+  "file": "10060-d136638b3c4b.glb.gz",
+  "id": "10060",
+  "zh": "惠",
+  "clips": [
+   "JP ch0088_ex1_cutin"
+  ]
+ },
+ "ch0088": {
+  "file": "10060-d136638b3c4b.glb.gz",
+  "id": "10060",
+  "zh": "惠",
+  "clips": [
+   "JP ch0088_ex1_cutin"
+  ]
+ },
+ "sakurako": {
+  "file": "10061-cda6cb34c3f6.glb.gz",
+  "id": "10061",
+  "zh": "樱子",
+  "clips": [
+   "JP sakurako_original_ex1_cutin"
+  ]
+ },
+ "ch0067": {
+  "file": "10061-cda6cb34c3f6.glb.gz",
+  "id": "10061",
+  "zh": "樱子",
+  "clips": [
+   "JP sakurako_original_ex1_cutin"
+  ]
+ },
+ "toki": {
+  "file": "10062-ff1ddb8e5202.glb.gz",
+  "id": "10062",
+  "zh": "时",
+  "clips": [
+   "JP ch0187_ex1_cutin",
+   "JP ch0187_ex2_cutin"
+  ]
+ },
+ "ch0187": {
+  "file": "10062-ff1ddb8e5202.glb.gz",
+  "id": "10062",
+  "zh": "时",
+  "clips": [
+   "JP ch0187_ex1_cutin",
+   "JP ch0187_ex2_cutin"
+  ]
+ },
+ "koyuki": {
+  "file": "10063-c2108d92775a.glb.gz",
+  "id": "10063",
+  "zh": "小雪",
+  "clips": [
+   "JP ch0198_cutin"
+  ]
+ },
+ "ch0198": {
+  "file": "10063-c2108d92775a.glb.gz",
+  "id": "10063",
+  "zh": "小雪",
+  "clips": [
+   "JP ch0198_cutin"
+  ]
+ },
+ "kayoko (new year)": {
+  "file": "10064-404ed10debbb.glb.gz",
+  "id": "10064",
+  "zh": "佳代子（新年）",
+  "clips": [
+   "JP ch0086_cutin"
+  ]
+ },
+ "ch0086": {
+  "file": "10064-404ed10debbb.glb.gz",
+  "id": "10064",
+  "zh": "佳代子（新年）",
+  "clips": [
+   "JP ch0086_cutin"
+  ]
+ },
+ "kaho": {
+  "file": "10065-adea7f4914a7.glb.gz",
+  "id": "10065",
+  "zh": "果穗",
+  "clips": [
+   "JP ch0107_ex01_cutin"
+  ]
+ },
+ "ch0107": {
+  "file": "10065-adea7f4914a7.glb.gz",
+  "id": "10065",
+  "zh": "果穗",
+  "clips": [
+   "JP ch0107_ex01_cutin"
+  ]
+ },
+ "aris (maid)": {
+  "file": "10066-f33ca26293b1.glb.gz",
+  "id": "10066",
+  "zh": "爱丽丝（女仆）",
+  "clips": [
+   "JP ch0200_exs_cutin"
+  ]
+ },
+ "ch0200": {
+  "file": "10066-f33ca26293b1.glb.gz",
+  "id": "10066",
+  "zh": "爱丽丝（女仆）",
+  "clips": [
+   "JP ch0200_exs_cutin"
+  ]
+ },
+ "arisu (maid)": {
+  "file": "10066-f33ca26293b1.glb.gz",
+  "id": "10066",
+  "zh": "爱丽丝（女仆）",
+  "clips": [
+   "JP ch0200_exs_cutin"
+  ]
+ },
+ "toki (bunny)": {
+  "file": "10067-a402733f359f.glb.gz",
+  "id": "10067",
+  "zh": "时（邦妮）",
+  "clips": [
+   "JP ch0211_ex1_cutin"
+  ]
+ },
+ "ch0211": {
+  "file": "10067-a402733f359f.glb.gz",
+  "id": "10067",
+  "zh": "时（邦妮）",
+  "clips": [
+   "JP ch0211_ex1_cutin"
+  ]
+ },
+ "toki (bunny girl)": {
+  "file": "10067-a402733f359f.glb.gz",
+  "id": "10067",
+  "zh": "时（邦妮）",
+  "clips": [
+   "JP ch0211_ex1_cutin"
+  ]
+ },
+ "reisa": {
+  "file": "10068-4a892ea9ff16.glb.gz",
+  "id": "10068",
+  "zh": "玲纱",
+  "clips": [
+   "JP ch0167_cutin",
+   "JP ch0167_cutin_sukeban"
+  ]
+ },
+ "ch0167": {
+  "file": "10068-4a892ea9ff16.glb.gz",
+  "id": "10068",
+  "zh": "玲纱",
+  "clips": [
+   "JP ch0167_cutin",
+   "JP ch0167_cutin_sukeban"
+  ]
+ },
+ "rumi": {
+  "file": "10069-a4c0911c869e.glb.gz",
+  "id": "10069",
+  "zh": "瑠海",
+  "clips": [
+   "JP ch0135_ex01_cutin"
+  ]
+ },
+ "ch0135": {
+  "file": "10069-a4c0911c869e.glb.gz",
+  "id": "10069",
+  "zh": "瑠海",
+  "clips": [
+   "JP ch0135_ex01_cutin"
+  ]
+ },
+ "mina": {
+  "file": "10070-929413a6ca4e.glb.gz",
+  "id": "10070",
+  "zh": "南",
+  "clips": [
+   "JP ch0138_ex1_cutin",
+   "JP ch0138_ex1_cutin_01"
+  ]
+ },
+ "ch0138": {
+  "file": "10070-929413a6ca4e.glb.gz",
+  "id": "10070",
+  "zh": "南",
+  "clips": [
+   "JP ch0138_ex1_cutin",
+   "JP ch0138_ex1_cutin_01"
+  ]
+ },
+ "miyako (swimsuit)": {
+  "file": "10071-5c8d815a57bc.glb.gz",
+  "id": "10071",
+  "zh": "宫子（泳装）",
+  "clips": [
+   "JP ch0215_ex1_cutin",
+   "JP fx_ch0215_ex1_cutin_water_flow_ani"
+  ]
+ },
+ "ch0215": {
+  "file": "10071-5c8d815a57bc.glb.gz",
+  "id": "10071",
+  "zh": "宫子（泳装）",
+  "clips": [
+   "JP ch0215_ex1_cutin",
+   "JP fx_ch0215_ex1_cutin_water_flow_ani"
+  ]
+ },
+ "saki (swimsuit)": {
+  "file": "10072-c0823fbdbbba.glb.gz",
+  "id": "10072",
+  "zh": "咲（泳装）",
+  "clips": [
+   "JP ch0217_cutin",
+   "JP ch0217_cutin_mesh"
+  ]
+ },
+ "ch0217": {
+  "file": "10072-c0823fbdbbba.glb.gz",
+  "id": "10072",
+  "zh": "咲（泳装）",
+  "clips": [
+   "JP ch0217_cutin",
+   "JP ch0217_cutin_mesh"
+  ]
+ },
+ "ui (swimsuit)": {
+  "file": "10073-3644c5ae935c.glb.gz",
+  "id": "10073",
+  "zh": "忧（泳装）",
+  "clips": [
+   "JP ch0204_exs_cutin"
+  ]
+ },
+ "ch0204": {
+  "file": "10073-3644c5ae935c.glb.gz",
+  "id": "10073",
+  "zh": "忧（泳装）",
+  "clips": [
+   "JP ch0204_exs_cutin"
+  ]
+ },
+ "hanako (swimsuit)": {
+  "file": "10074-89710a1d2d52.glb.gz",
+  "id": "10074",
+  "zh": "花子（泳装）",
+  "clips": [
+   "JP ch0209_ex1_cutin",
+   "JP fx_ch0209_ex1_cutin_water_flow_ani"
+  ]
+ },
+ "ch0209": {
+  "file": "10074-89710a1d2d52.glb.gz",
+  "id": "10074",
+  "zh": "花子（泳装）",
+  "clips": [
+   "JP ch0209_ex1_cutin",
+   "JP fx_ch0209_ex1_cutin_water_flow_ani"
+  ]
+ },
+ "meru": {
+  "file": "10075-bc232da0dd0d.glb.gz",
+  "id": "10075",
+  "zh": "芽瑠",
+  "clips": [
+   "JP ch0124_ex01_cutin"
+  ]
+ },
+ "ch0124": {
+  "file": "10075-bc232da0dd0d.glb.gz",
+  "id": "10075",
+  "zh": "芽瑠",
+  "clips": [
+   "JP ch0124_ex01_cutin"
+  ]
+ },
+ "kotori (cheer squad)": {
+  "file": "10076-b5216d13fcb9.glb.gz",
+  "id": "10076",
+  "zh": "琴里（应援团）",
+  "clips": [
+   "JP ch0185_ex_cutin"
+  ]
+ },
+ "ch0185": {
+  "file": "10076-b5216d13fcb9.glb.gz",
+  "id": "10076",
+  "zh": "琴里（应援团）",
+  "clips": [
+   "JP ch0185_ex_cutin"
+  ]
+ },
+ "kotori (cheerleader)": {
+  "file": "10076-b5216d13fcb9.glb.gz",
+  "id": "10076",
+  "zh": "琴里（应援团）",
+  "clips": [
+   "JP ch0185_ex_cutin"
+  ]
+ },
+ "ichika": {
+  "file": "10077-57bf0872eb11.glb.gz",
+  "id": "10077",
+  "zh": "一花",
+  "clips": [
+   "JP ch0071_ex1_cutin",
+   "JP ch0071_ex1_cutin_extra"
+  ]
+ },
+ "ch0071": {
+  "file": "10077-57bf0872eb11.glb.gz",
+  "id": "10077",
+  "zh": "一花",
+  "clips": [
+   "JP ch0071_ex1_cutin",
+   "JP ch0071_ex1_cutin_extra"
+  ]
+ },
+ "kasumi": {
+  "file": "10078-c75356bd286b.glb.gz",
+  "id": "10078",
+  "zh": "霞",
+  "clips": [
+   "JP ch0089_cutin"
+  ]
+ },
+ "ch0089": {
+  "file": "10078-c75356bd286b.glb.gz",
+  "id": "10078",
+  "zh": "霞",
+  "clips": [
+   "JP ch0089_cutin"
+  ]
+ },
+ "misaka mikoto": {
+  "file": "10079-7cc298bc02b5.glb.gz",
+  "id": "10079",
+  "zh": "御坂美琴",
+  "clips": [
+   "JP ch9998_ex1_cutin"
+  ]
+ },
+ "ch9998": {
+  "file": "10079-7cc298bc02b5.glb.gz",
+  "id": "10079",
+  "zh": "御坂美琴",
+  "clips": [
+   "JP ch9998_ex1_cutin"
+  ]
+ },
+ "shokuhou misaki": {
+  "file": "10080-081ea899825c.glb.gz",
+  "id": "10080",
+  "zh": "食蜂操祈",
+  "clips": [
+   "JP ch9997_ex1_cutin",
+   "JP ch9997_ex1_cutin_extra_anim",
+   "JP ch9997_ex1_cutin_extra_last_anim"
+  ]
+ },
+ "ch9997": {
+  "file": "10080-081ea899825c.glb.gz",
+  "id": "10080",
+  "zh": "食蜂操祈",
+  "clips": [
+   "JP ch9997_ex1_cutin",
+   "JP ch9997_ex1_cutin_extra_anim",
+   "JP ch9997_ex1_cutin_extra_last_anim"
+  ]
+ },
+ "yukari": {
+  "file": "10081-267bf644a009.glb.gz",
+  "id": "10081",
+  "zh": "紫",
+  "clips": [
+   "JP ch0161_cutin",
+   "JP ch0161_cutin_ani"
+  ]
+ },
+ "ch0161": {
+  "file": "10081-267bf644a009.glb.gz",
+  "id": "10081",
+  "zh": "紫",
+  "clips": [
+   "JP ch0161_cutin",
+   "JP ch0161_cutin_ani"
+  ]
+ },
+ "renge": {
+  "file": "10082-a32d364dea59.glb.gz",
+  "id": "10082",
+  "zh": "莲华",
+  "clips": [
+   "JP ch0224_ex1_cutin"
+  ]
+ },
+ "ch0224": {
+  "file": "10082-a32d364dea59.glb.gz",
+  "id": "10082",
+  "zh": "莲华",
+  "clips": [
+   "JP ch0224_ex1_cutin"
+  ]
+ },
+ "kikyou": {
+  "file": "10083-8eb3f8097183.glb.gz",
+  "id": "10083",
+  "zh": "桔梗",
+  "clips": [
+   "JP ch0225_ex1_cutin"
+  ]
+ },
+ "ch0225": {
+  "file": "10083-8eb3f8097183.glb.gz",
+  "id": "10083",
+  "zh": "桔梗",
+  "clips": [
+   "JP ch0225_ex1_cutin"
+  ]
+ },
+ "kotama (camp)": {
+  "file": "10084-d3583a21fd30.glb.gz",
+  "id": "10084",
+  "zh": "小玉（露营）",
+  "clips": [
+   "JP ch0232_ex1_cutin"
+  ]
+ },
+ "ch0232": {
+  "file": "10084-d3583a21fd30.glb.gz",
+  "id": "10084",
+  "zh": "小玉（露营）",
+  "clips": [
+   "JP ch0232_ex1_cutin"
+  ]
+ },
+ "kotama (camping)": {
+  "file": "10084-d3583a21fd30.glb.gz",
+  "id": "10084",
+  "zh": "小玉（露营）",
+  "clips": [
+   "JP ch0232_ex1_cutin"
+  ]
+ },
+ "hare (camp)": {
+  "file": "10085-d66f5e78b1fe.glb.gz",
+  "id": "10085",
+  "zh": "晴（露营）",
+  "clips": [
+   "JP ch0233_ex1_cutin",
+   "JP ch0233_ex1_cutin_extra"
+  ]
+ },
+ "ch0233": {
+  "file": "10085-d66f5e78b1fe.glb.gz",
+  "id": "10085",
+  "zh": "晴（露营）",
+  "clips": [
+   "JP ch0233_ex1_cutin",
+   "JP ch0233_ex1_cutin_extra"
+  ]
+ },
+ "hare (camping)": {
+  "file": "10085-d66f5e78b1fe.glb.gz",
+  "id": "10085",
+  "zh": "晴（露营）",
+  "clips": [
+   "JP ch0233_ex1_cutin",
+   "JP ch0233_ex1_cutin_extra"
+  ]
+ },
+ "hina (dress)": {
+  "file": "10086-e335626a394f.glb.gz",
+  "id": "10086",
+  "zh": "日奈（礼服）",
+  "clips": [
+   "JP ch0230_ex1_cutin"
+  ]
+ },
+ "ch0230": {
+  "file": "10086-e335626a394f.glb.gz",
+  "id": "10086",
+  "zh": "日奈（礼服）",
+  "clips": [
+   "JP ch0230_ex1_cutin"
+  ]
+ },
+ "ako (dress)": {
+  "file": "10087-8f62f222ca99.glb.gz",
+  "id": "10087",
+  "zh": "亚子（礼服）",
+  "clips": [
+   "JP ch0231_cutin"
+  ]
+ },
+ "ch0231": {
+  "file": "10087-8f62f222ca99.glb.gz",
+  "id": "10087",
+  "zh": "亚子（礼服）",
+  "clips": [
+   "JP ch0231_cutin"
+  ]
+ },
+ "kayoko (dress)": {
+  "file": "10088-79b4e07fc84b.glb.gz",
+  "id": "10088",
+  "zh": "佳代子（礼服）",
+  "clips": [
+   "JP ch0239_cutin"
+  ]
+ },
+ "ch0239": {
+  "file": "10088-79b4e07fc84b.glb.gz",
+  "id": "10088",
+  "zh": "佳代子（礼服）",
+  "clips": [
+   "JP ch0239_cutin"
+  ]
+ },
+ "aru (dress)": {
+  "file": "10089-18b5b0c40bd9.glb.gz",
+  "id": "10089",
+  "zh": "爱露（礼服）",
+  "clips": [
+   "JP ch0240_ex01_cutin"
+  ]
+ },
+ "ch0240": {
+  "file": "10089-18b5b0c40bd9.glb.gz",
+  "id": "10089",
+  "zh": "爱露（礼服）",
+  "clips": [
+   "JP ch0240_ex01_cutin"
+  ]
+ },
+ "umika": {
+  "file": "10090-738522b9c90d.glb.gz",
+  "id": "10090",
+  "zh": "海香",
+  "clips": [
+   "JP ch0110_ex01_cutin"
+  ]
+ },
+ "ch0110": {
+  "file": "10090-738522b9c90d.glb.gz",
+  "id": "10090",
+  "zh": "海香",
+  "clips": [
+   "JP ch0110_ex01_cutin"
+  ]
+ },
+ "kazusa (band)": {
+  "file": "10091-ae1fe334d0a8.glb.gz",
+  "id": "10091",
+  "zh": "和纱（乐队）",
+  "clips": [
+   "JP ch0250_ex1_cutin"
+  ]
+ },
+ "ch0250": {
+  "file": "10091-ae1fe334d0a8.glb.gz",
+  "id": "10091",
+  "zh": "和纱（乐队）",
+  "clips": [
+   "JP ch0250_ex1_cutin"
+  ]
+ },
+ "yoshimi (band)": {
+  "file": "10092-0c3296038a61.glb.gz",
+  "id": "10092",
+  "zh": "好美（乐队）",
+  "clips": [
+   "JP ch0220_ex_cutin"
+  ]
+ },
+ "ch0220": {
+  "file": "10092-0c3296038a61.glb.gz",
+  "id": "10092",
+  "zh": "好美（乐队）",
+  "clips": [
+   "JP ch0220_ex_cutin"
+  ]
+ },
+ "kirara": {
+  "file": "10093-e725de3eadc0.glb.gz",
+  "id": "10093",
+  "zh": "绮罗罗",
+  "clips": [
+   "JP kirara_original_cutin"
+  ]
+ },
+ "ch0136": {
+  "file": "10093-e725de3eadc0.glb.gz",
+  "id": "10093",
+  "zh": "绮罗罗",
+  "clips": [
+   "JP kirara_original_cutin"
+  ]
+ },
+ "momoi (maid)": {
+  "file": "10094-9a1bc737d23c.glb.gz",
+  "id": "10094",
+  "zh": "桃（女仆）",
+  "clips": [
+   "JP ch0201_cutin",
+   "JP ch0201_cutin_bg_chr_ani"
+  ]
+ },
+ "ch0201": {
+  "file": "10094-9a1bc737d23c.glb.gz",
+  "id": "10094",
+  "zh": "桃（女仆）",
+  "clips": [
+   "JP ch0201_cutin",
+   "JP ch0201_cutin_bg_chr_ani"
+  ]
+ },
+ "midori (maid)": {
+  "file": "10095-8cd6d3df63ac.glb.gz",
+  "id": "10095",
+  "zh": "绿（女仆）",
+  "clips": [
+   "JP ch0202_cutin",
+   "JP ch0202_cutin_bg"
+  ]
+ },
+ "ch0202": {
+  "file": "10095-8cd6d3df63ac.glb.gz",
+  "id": "10095",
+  "zh": "绿（女仆）",
+  "clips": [
+   "JP ch0202_cutin",
+   "JP ch0202_cutin_bg"
+  ]
+ },
+ "kanna (swimsuit)": {
+  "file": "10096-0dd46d72a72a.glb.gz",
+  "id": "10096",
+  "zh": "康娜（泳装）",
+  "clips": [
+   "JP ch0260_ex1_cutin",
+   "JP ch0260_ex1_cutin_extra"
+  ]
+ },
+ "ch0260": {
+  "file": "10096-0dd46d72a72a.glb.gz",
+  "id": "10096",
+  "zh": "康娜（泳装）",
+  "clips": [
+   "JP ch0260_ex1_cutin",
+   "JP ch0260_ex1_cutin_extra"
+  ]
+ },
+ "moe (swimsuit)": {
+  "file": "10097-49b7f9dbd1e4.glb.gz",
+  "id": "10097",
+  "zh": "萌绘（泳装）",
+  "clips": [
+   "JP ch0216_ex1_cutin"
+  ]
+ },
+ "ch0216": {
+  "file": "10097-49b7f9dbd1e4.glb.gz",
+  "id": "10097",
+  "zh": "萌绘（泳装）",
+  "clips": [
+   "JP ch0216_ex1_cutin"
+  ]
+ },
+ "hoshino (armed)": {
+  "file": "10098-27f89aa11e3d.glb.gz",
+  "id": "10098",
+  "zh": "星野（武装）",
+  "clips": [
+   "JP ch0258_02_ex1_cutin"
+  ]
+ },
+ "ch0258_02": {
+  "file": "10098-27f89aa11e3d.glb.gz",
+  "id": "10098",
+  "zh": "星野（武装）",
+  "clips": [
+   "JP ch0258_02_ex1_cutin"
+  ]
+ },
+ "hoshino (battle)": {
+  "file": "10098-27f89aa11e3d.glb.gz",
+  "id": "10098",
+  "zh": "星野（武装）",
+  "clips": [
+   "JP ch0258_02_ex1_cutin"
+  ]
+ },
+ "ch0258_01": {
+  "file": "10099-a8b256428b5b.glb.gz",
+  "id": "10099",
+  "zh": "星野（武装）",
+  "clips": [
+   "JP ch0258_01_ex1_cutin",
+   "JP ch0258_01_ex1_cutin_droid"
+  ]
+ },
+ "hoshino (battle 01)": {
+  "file": "10099-a8b256428b5b.glb.gz",
+  "id": "10099",
+  "zh": "星野（武装）",
+  "clips": [
+   "JP ch0258_01_ex1_cutin",
+   "JP ch0258_01_ex1_cutin_droid"
+  ]
+ },
+ "shiroko*terror": {
+  "file": "10100-646dc2995f92.glb.gz",
+  "id": "10100",
+  "zh": "白子＊恐怖",
+  "clips": [
+   "JP ch0263_cutin1",
+   "JP ch0263_cutin2",
+   "JP ch0263_cutin_chr_ol"
+  ]
+ },
+ "ch0263": {
+  "file": "10100-646dc2995f92.glb.gz",
+  "id": "10100",
+  "zh": "白子＊恐怖",
+  "clips": [
+   "JP ch0263_cutin1",
+   "JP ch0263_cutin2",
+   "JP ch0263_cutin_chr_ol"
+  ]
+ },
+ "saori (swimsuit)": {
+  "file": "10101-aa83fcfa0697.glb.gz",
+  "id": "10101",
+  "zh": "纱织（泳装）",
+  "clips": [
+   "JP ch0266_ex1_cutin"
+  ]
+ },
+ "ch0266": {
+  "file": "10101-aa83fcfa0697.glb.gz",
+  "id": "10101",
+  "zh": "纱织（泳装）",
+  "clips": [
+   "JP ch0266_ex1_cutin"
+  ]
+ },
+ "hiyori (swimsuit)": {
+  "file": "10102-d19a019fe570.glb.gz",
+  "id": "10102",
+  "zh": "日和（泳装）",
+  "clips": [
+   "JP ch0269_ex1_cutin"
+  ]
+ },
+ "ch0269": {
+  "file": "10102-d19a019fe570.glb.gz",
+  "id": "10102",
+  "zh": "日和（泳装）",
+  "clips": [
+   "JP ch0269_ex1_cutin"
+  ]
+ },
+ "marina (qipao)": {
+  "file": "10103-63883305d021.glb.gz",
+  "id": "10103",
+  "zh": "真里奈（旗袍）",
+  "clips": [
+   "JP ch0270_ex1_cutin"
+  ]
+ },
+ "ch0270": {
+  "file": "10103-63883305d021.glb.gz",
+  "id": "10103",
+  "zh": "真里奈（旗袍）",
+  "clips": [
+   "JP ch0270_ex1_cutin"
+  ]
+ },
+ "reijo": {
+  "file": "10104-4ef584ff1281.glb.gz",
+  "id": "10104",
+  "zh": "丽情",
+  "clips": [
+   "JP reizyo_original_new_ex1_cutin",
+   "JP reizyo_original_ex1_cutin"
+  ]
+ },
+ "ch0134": {
+  "file": "10104-4ef584ff1281.glb.gz",
+  "id": "10104",
+  "zh": "丽情",
+  "clips": [
+   "JP reizyo_original_new_ex1_cutin",
+   "JP reizyo_original_ex1_cutin"
+  ]
+ },
+ "mari (pop idol)": {
+  "file": "10105-020f7de04389.glb.gz",
+  "id": "10105",
+  "zh": "玛丽（偶像）",
+  "clips": [
+   "JP ch0273_cutin",
+   "JP ch0273_cutin_chr_mesh"
+  ]
+ },
+ "ch0273": {
+  "file": "10105-020f7de04389.glb.gz",
+  "id": "10105",
+  "zh": "玛丽（偶像）",
+  "clips": [
+   "JP ch0273_cutin",
+   "JP ch0273_cutin_chr_mesh"
+  ]
+ },
+ "mari (idol)": {
+  "file": "10105-020f7de04389.glb.gz",
+  "id": "10105",
+  "zh": "玛丽（偶像）",
+  "clips": [
+   "JP ch0273_cutin",
+   "JP ch0273_cutin_chr_mesh"
+  ]
+ },
+ "sakurako (pop idol)": {
+  "file": "10106-ecc5fc28f323.glb.gz",
+  "id": "10106",
+  "zh": "樱子（偶像）",
+  "clips": [
+   "JP ch0274_ex1_cutin"
+  ]
+ },
+ "ch0274": {
+  "file": "10106-ecc5fc28f323.glb.gz",
+  "id": "10106",
+  "zh": "樱子（偶像）",
+  "clips": [
+   "JP ch0274_ex1_cutin"
+  ]
+ },
+ "sakurako (idol)": {
+  "file": "10106-ecc5fc28f323.glb.gz",
+  "id": "10106",
+  "zh": "樱子（偶像）",
+  "clips": [
+   "JP ch0274_ex1_cutin"
+  ]
+ },
+ "chiaki": {
+  "file": "10107-3ccacd143b17.glb.gz",
+  "id": "10107",
+  "zh": "千明",
+  "clips": [
+   "JP ch0238_cutin",
+   "JP ch0238_cutin_chr"
+  ]
+ },
+ "ch0238": {
+  "file": "10107-3ccacd143b17.glb.gz",
+  "id": "10107",
+  "zh": "千明",
+  "clips": [
+   "JP ch0238_cutin",
+   "JP ch0238_cutin_chr"
+  ]
+ },
+ "yuuka (pajamas)": {
+  "file": "10108-7c52f5e94f89.glb.gz",
+  "id": "10108",
+  "zh": "优香（睡衣）",
+  "clips": [
+   "JP ch0284_ex1_cutin",
+   "JP ch0284_ex1_cutin_extra"
+  ]
+ },
+ "ch0284": {
+  "file": "10108-7c52f5e94f89.glb.gz",
+  "id": "10108",
+  "zh": "优香（睡衣）",
+  "clips": [
+   "JP ch0284_ex1_cutin",
+   "JP ch0284_ex1_cutin_extra"
+  ]
+ },
+ "yuuka (pajama)": {
+  "file": "10108-7c52f5e94f89.glb.gz",
+  "id": "10108",
+  "zh": "优香（睡衣）",
+  "clips": [
+   "JP ch0284_ex1_cutin",
+   "JP ch0284_ex1_cutin_extra"
+  ]
+ },
+ "noa (pajamas)": {
+  "file": "10109-e350edaadaf9.glb.gz",
+  "id": "10109",
+  "zh": "诺亚（睡衣）",
+  "clips": [
+   "JP ch0285_ex1_cutin"
+  ]
+ },
+ "ch0285": {
+  "file": "10109-e350edaadaf9.glb.gz",
+  "id": "10109",
+  "zh": "诺亚（睡衣）",
+  "clips": [
+   "JP ch0285_ex1_cutin"
+  ]
+ },
+ "noa (pajama)": {
+  "file": "10109-e350edaadaf9.glb.gz",
+  "id": "10109",
+  "zh": "诺亚（睡衣）",
+  "clips": [
+   "JP ch0285_ex1_cutin"
+  ]
+ },
+ "seia": {
+  "file": "10110-09ca47e3242b.glb.gz",
+  "id": "10110",
+  "zh": "圣娅",
+  "clips": [
+   "JP ch0070_ex01_cutin"
+  ]
+ },
+ "ch0070": {
+  "file": "10110-09ca47e3242b.glb.gz",
+  "id": "10110",
+  "zh": "圣娅",
+  "clips": [
+   "JP ch0070_ex01_cutin"
+  ]
+ },
+ "neru (school)": {
+  "file": "10111-fbadbb2d4c91.glb.gz",
+  "id": "10111",
+  "zh": "妮露（制服）",
+  "clips": [
+   "JP ch0280_cutin01",
+   "JP ch0280_cutin02"
+  ]
+ },
+ "ch0280": {
+  "file": "10111-fbadbb2d4c91.glb.gz",
+  "id": "10111",
+  "zh": "妮露（制服）",
+  "clips": [
+   "JP ch0280_cutin01",
+   "JP ch0280_cutin02"
+  ]
+ },
+ "neru (school uniform)": {
+  "file": "10111-fbadbb2d4c91.glb.gz",
+  "id": "10111",
+  "zh": "妮露（制服）",
+  "clips": [
+   "JP ch0280_cutin01",
+   "JP ch0280_cutin02"
+  ]
+ },
+ "asuna (school)": {
+  "file": "10112-7b290ff81e30.glb.gz",
+  "id": "10112",
+  "zh": "明日奈（制服）",
+  "clips": [
+   "JP ch0281_ex1_cutin",
+   "JP ch0281_ex1_cutin_extra"
+  ]
+ },
+ "ch0281": {
+  "file": "10112-7b290ff81e30.glb.gz",
+  "id": "10112",
+  "zh": "明日奈（制服）",
+  "clips": [
+   "JP ch0281_ex1_cutin",
+   "JP ch0281_ex1_cutin_extra"
+  ]
+ },
+ "asuna (school uniform)": {
+  "file": "10112-7b290ff81e30.glb.gz",
+  "id": "10112",
+  "zh": "明日奈（制服）",
+  "clips": [
+   "JP ch0281_ex1_cutin",
+   "JP ch0281_ex1_cutin_extra"
+  ]
+ },
+ "sena (casual)": {
+  "file": "10113-14b2d6e07733.glb.gz",
+  "id": "10113",
+  "zh": "濑名（便服）",
+  "clips": [
+   "JP ch0082_ex1_cutin",
+   "JP ch0082_ex1_cutin_ch"
+  ]
+ },
+ "ch0082": {
+  "file": "10113-14b2d6e07733.glb.gz",
+  "id": "10113",
+  "zh": "濑名（便服）",
+  "clips": [
+   "JP ch0082_ex1_cutin",
+   "JP ch0082_ex1_cutin_ch"
+  ]
+ },
+ "juri (part-timer)": {
+  "file": "10114-b1ff38a6272a.glb.gz",
+  "id": "10114",
+  "zh": "朱莉（打工）",
+  "clips": [
+   "JP ch0286_ex01_cutin"
+  ]
+ },
+ "ch0286": {
+  "file": "10114-b1ff38a6272a.glb.gz",
+  "id": "10114",
+  "zh": "朱莉（打工）",
+  "clips": [
+   "JP ch0286_ex01_cutin"
+  ]
+ },
+ "rei": {
+  "file": "10115-47d5c65ed181.glb.gz",
+  "id": "10115",
+  "zh": "丽",
+  "clips": [
+   "JP ch0245_ex1_cutin"
+  ]
+ },
+ "ch0245": {
+  "file": "10115-47d5c65ed181.glb.gz",
+  "id": "10115",
+  "zh": "丽",
+  "clips": [
+   "JP ch0245_ex1_cutin"
+  ]
+ },
+ "saori (dress)": {
+  "file": "10116-6cfa994336a9.glb.gz",
+  "id": "10116",
+  "zh": "纱织（礼服）",
+  "clips": [
+   "JP ch0259_cutin"
+  ]
+ },
+ "ch0259": {
+  "file": "10116-6cfa994336a9.glb.gz",
+  "id": "10116",
+  "zh": "纱织（礼服）",
+  "clips": [
+   "JP ch0259_cutin"
+  ]
+ },
+ "hikari": {
+  "file": "10117-0c6370b7b4a5.glb.gz",
+  "id": "10117",
+  "zh": "光",
+  "clips": [
+   "JP ch0242_ex1_cutin",
+   "JP ch0242_ex1_cutin_extra"
+  ]
+ },
+ "ch0242": {
+  "file": "10117-0c6370b7b4a5.glb.gz",
+  "id": "10117",
+  "zh": "光",
+  "clips": [
+   "JP ch0242_ex1_cutin",
+   "JP ch0242_ex1_cutin_extra"
+  ]
+ },
+ "nozomi": {
+  "file": "10118-4bdd842fcb7e.glb.gz",
+  "id": "10118",
+  "zh": "望",
+  "clips": [
+   "JP ch0243_cutin"
+  ]
+ },
+ "ch0243": {
+  "file": "10118-4bdd842fcb7e.glb.gz",
+  "id": "10118",
+  "zh": "望",
+  "clips": [
+   "JP ch0243_cutin"
+  ]
+ },
+ "nagusa": {
+  "file": "10119-15089bbb9f63.glb.gz",
+  "id": "10119",
+  "zh": "名草",
+  "clips": [
+   "JP ch0222_exs_cutin",
+   "JP ch0222_exs_cutin_arm_ani"
+  ]
+ },
+ "ch0222": {
+  "file": "10119-15089bbb9f63.glb.gz",
+  "id": "10119",
+  "zh": "名草",
+  "clips": [
+   "JP ch0222_exs_cutin",
+   "JP ch0222_exs_cutin_arm_ani"
+  ]
+ },
+ "natsu (band)": {
+  "file": "10120-9052f0be57f4.glb.gz",
+  "id": "10120",
+  "zh": "夏（乐队）",
+  "clips": [
+   "JP ch0221_ex1_cutin",
+   "JP ch0221_ex1_cutin_band_dummy_01"
+  ]
+ },
+ "ch0221": {
+  "file": "10120-9052f0be57f4.glb.gz",
+  "id": "10120",
+  "zh": "夏（乐队）",
+  "clips": [
+   "JP ch0221_ex1_cutin",
+   "JP ch0221_ex1_cutin_band_dummy_01"
+  ]
+ },
+ "yukari (swimsuit)": {
+  "file": "10121-0db0e99dc9f2.glb.gz",
+  "id": "10121",
+  "zh": "紫（泳装）",
+  "clips": [
+   "JP ch0301_cutin"
+  ]
+ },
+ "ch0301": {
+  "file": "10121-0db0e99dc9f2.glb.gz",
+  "id": "10121",
+  "zh": "紫（泳装）",
+  "clips": [
+   "JP ch0301_cutin"
+  ]
+ },
+ "mika (swimsuit)": {
+  "file": "10122-749037ea5325.glb.gz",
+  "id": "10122",
+  "zh": "未花（泳装）",
+  "clips": [
+   "JP ch0294_cutin_01",
+   "JP ch0294_cutin_02"
+  ]
+ },
+ "ch0294": {
+  "file": "10122-749037ea5325.glb.gz",
+  "id": "10122",
+  "zh": "未花（泳装）",
+  "clips": [
+   "JP ch0294_cutin_01",
+   "JP ch0294_cutin_02"
+  ]
+ },
+ "seia (swimsuit)": {
+  "file": "10123-00fa58d54f2d.glb.gz",
+  "id": "10123",
+  "zh": "圣娅（泳装）",
+  "clips": [
+   "JP ch0295_ex1_cutin"
+  ]
+ },
+ "ch0295": {
+  "file": "10123-00fa58d54f2d.glb.gz",
+  "id": "10123",
+  "zh": "圣娅（泳装）",
+  "clips": [
+   "JP ch0295_ex1_cutin"
+  ]
+ },
+ "hasumi (swimsuit)": {
+  "file": "10124-be16163cfa36.glb.gz",
+  "id": "10124",
+  "zh": "莲见（泳装）",
+  "clips": [
+   "JP ch0291_ex1_cutin"
+  ]
+ },
+ "ch0291": {
+  "file": "10124-be16163cfa36.glb.gz",
+  "id": "10124",
+  "zh": "莲见（泳装）",
+  "clips": [
+   "JP ch0291_ex1_cutin"
+  ]
+ },
+ "eri": {
+  "file": "10125-292f2852fd71.glb.gz",
+  "id": "10125",
+  "zh": "绘里",
+  "clips": [
+   "JP ch0304_ex01_motion_cutin01"
+  ]
+ },
+ "ch0304": {
+  "file": "10125-292f2852fd71.glb.gz",
+  "id": "10125",
+  "zh": "绘里",
+  "clips": [
+   "JP ch0304_ex01_motion_cutin01"
+  ]
+ },
+ "kanoe": {
+  "file": "10126-6581bfd796e0.glb.gz",
+  "id": "10126",
+  "zh": "庚",
+  "clips": [
+   "JP ch0306_ex1_cutin",
+   "JP ch0306_ex1_cutin_extra"
+  ]
+ },
+ "ch0306": {
+  "file": "10126-6581bfd796e0.glb.gz",
+  "id": "10126",
+  "zh": "庚",
+  "clips": [
+   "JP ch0306_ex1_cutin",
+   "JP ch0306_ex1_cutin_extra"
+  ]
+ },
+ "miyo": {
+  "file": "10127-36a90597eff9.glb.gz",
+  "id": "10127",
+  "zh": "美代",
+  "clips": [
+   "JP fx_ch0317_ex1_cutin"
+  ]
+ },
+ "ch0317": {
+  "file": "10127-36a90597eff9.glb.gz",
+  "id": "10127",
+  "zh": "美代",
+  "clips": [
+   "JP fx_ch0317_ex1_cutin"
+  ]
+ },
+ "fuyu": {
+  "file": "10128-b593d9fb17e3.glb.gz",
+  "id": "10128",
+  "zh": "冬",
+  "clips": [
+   "JP ch0318_ex1_cutin",
+   "JP ch0318_ex1_cutin_extra"
+  ]
+ },
+ "ch0318": {
+  "file": "10128-b593d9fb17e3.glb.gz",
+  "id": "10128",
+  "zh": "冬",
+  "clips": [
+   "JP ch0318_ex1_cutin",
+   "JP ch0318_ex1_cutin_extra"
+  ]
+ },
+ "suzumi (magical)": {
+  "file": "10129-d918a30eb549.glb.gz",
+  "id": "10129",
+  "zh": "铃美（魔法）",
+  "clips": [
+   "JP ch0325_ex1_cutin"
+  ]
+ },
+ "ch0325": {
+  "file": "10129-d918a30eb549.glb.gz",
+  "id": "10129",
+  "zh": "铃美（魔法）",
+  "clips": [
+   "JP ch0325_ex1_cutin"
+  ]
+ },
+ "subaru": {
+  "file": "10130-711f82d97f33.glb.gz",
+  "id": "10130",
+  "zh": "昴",
+  "clips": [
+   "JP ch0309_ex1_cutin"
+  ]
+ },
+ "ch0309": {
+  "file": "10130-711f82d97f33.glb.gz",
+  "id": "10130",
+  "zh": "昴",
+  "clips": [
+   "JP ch0309_ex1_cutin"
+  ]
+ },
+ "takane": {
+  "file": "10131-4c019e3be03a.glb.gz",
+  "id": "10131",
+  "zh": "贵音",
+  "clips": [
+   "JP ch0229_cutin_01"
+  ]
+ },
+ "ch0229": {
+  "file": "10131-4c019e3be03a.glb.gz",
+  "id": "10131",
+  "zh": "贵音",
+  "clips": [
+   "JP ch0229_cutin_01"
+  ]
+ },
+ "tsukuyo (dress)": {
+  "file": "10132-c015b1cbc5dc.glb.gz",
+  "id": "10132",
+  "zh": "月咏（礼服）",
+  "clips": [
+   "JP ch0297_ex1_cutin"
+  ]
+ },
+ "ch0297": {
+  "file": "10132-c015b1cbc5dc.glb.gz",
+  "id": "10132",
+  "zh": "月咏（礼服）",
+  "clips": [
+   "JP ch0297_ex1_cutin"
+  ]
+ },
+ "rio (armed)": {
+  "file": "10133-9f48b1709e71.glb.gz",
+  "id": "10133",
+  "zh": "莉音（武装）",
+  "clips": [
+   "JP ch0331_excutin"
+  ]
+ },
+ "ch0331": {
+  "file": "10133-9f48b1709e71.glb.gz",
+  "id": "10133",
+  "zh": "莉音（武装）",
+  "clips": [
+   "JP ch0331_excutin"
+  ]
+ },
+ "rio (battle)": {
+  "file": "10133-9f48b1709e71.glb.gz",
+  "id": "10133",
+  "zh": "莉音（武装）",
+  "clips": [
+   "JP ch0331_excutin"
+  ]
+ },
+ "aris (armed)": {
+  "file": "10134-6e2c8114aef4.glb.gz",
+  "id": "10134",
+  "zh": "爱丽丝（武装）",
+  "clips": [
+   "JP ch0334_ex1_cutin",
+   "JP ch0334_ex4_cutin"
+  ]
+ },
+ "ch0334": {
+  "file": "10134-6e2c8114aef4.glb.gz",
+  "id": "10134",
+  "zh": "爱丽丝（武装）",
+  "clips": [
+   "JP ch0334_ex1_cutin",
+   "JP ch0334_ex4_cutin"
+  ]
+ },
+ "arisu (battle)": {
+  "file": "10134-6e2c8114aef4.glb.gz",
+  "id": "10134",
+  "zh": "爱丽丝（武装）",
+  "clips": [
+   "JP ch0334_ex1_cutin",
+   "JP ch0334_ex4_cutin"
+  ]
+ },
+ "kei": {
+  "file": "10135-888920fb25c6.glb.gz",
+  "id": "10135",
+  "zh": "柯伊",
+  "clips": [
+   "JP ch0335_cutin"
+  ]
+ },
+ "ch0335": {
+  "file": "10135-888920fb25c6.glb.gz",
+  "id": "10135",
+  "zh": "柯伊",
+  "clips": [
+   "JP ch0335_cutin"
+  ]
+ },
+ "eimi (armed)": {
+  "file": "10136-2fd236679821.glb.gz",
+  "id": "10136",
+  "zh": "艾米（武装）",
+  "clips": [
+   "JP ch0337_ex1_cutin"
+  ]
+ },
+ "ch0337": {
+  "file": "10136-2fd236679821.glb.gz",
+  "id": "10136",
+  "zh": "艾米（武装）",
+  "clips": [
+   "JP ch0337_ex1_cutin"
+  ]
+ },
+ "eimi (battle)": {
+  "file": "10136-2fd236679821.glb.gz",
+  "id": "10136",
+  "zh": "艾米（武装）",
+  "clips": [
+   "JP ch0337_ex1_cutin"
+  ]
+ },
+ "konoka": {
+  "file": "10137-1b054f046b90.glb.gz",
+  "id": "10137",
+  "zh": "木乃香",
+  "clips": [
+   "JP ch0264_ex01_cutin"
+  ]
+ },
+ "ch0264": {
+  "file": "10137-1b054f046b90.glb.gz",
+  "id": "10137",
+  "zh": "木乃香",
+  "clips": [
+   "JP ch0264_ex01_cutin"
+  ]
+ },
+ "rena": {
+  "file": "10138-1d334d35468d.glb.gz",
+  "id": "10138",
+  "zh": "丽奈",
+  "clips": [
+   "JP ch0305_ex1_cutin"
+  ]
+ },
+ "ch0305": {
+  "file": "10138-1d334d35468d.glb.gz",
+  "id": "10138",
+  "zh": "丽奈",
+  "clips": [
+   "JP ch0305_ex1_cutin"
+  ]
+ },
+ "niko": {
+  "file": "10139-b72f87662873.glb.gz",
+  "id": "10139",
+  "zh": "妮可",
+  "clips": [
+   "JP ch0172_ex01_cutin"
+  ]
+ },
+ "ch0172": {
+  "file": "10139-b72f87662873.glb.gz",
+  "id": "10139",
+  "zh": "妮可",
+  "clips": [
+   "JP ch0172_ex01_cutin"
+  ]
+ },
+ "kurumi": {
+  "file": "10140-61a3aa3f702d.glb.gz",
+  "id": "10140",
+  "zh": "胡桃",
+  "clips": [
+   "JP ch0173_ex_cutin"
+  ]
+ },
+ "ch0173": {
+  "file": "10140-61a3aa3f702d.glb.gz",
+  "id": "10140",
+  "zh": "胡桃",
+  "clips": [
+   "JP ch0173_ex_cutin"
+  ]
+ },
+ "haruka (dress)": {
+  "file": "10141-89316cf6620f.glb.gz",
+  "id": "10141",
+  "zh": "春香（礼服）",
+  "clips": [
+   "JP ch0247_ex_cutin"
+  ]
+ },
+ "ch0247": {
+  "file": "10141-89316cf6620f.glb.gz",
+  "id": "10141",
+  "zh": "春香（礼服）",
+  "clips": [
+   "JP ch0247_ex_cutin"
+  ]
+ },
+ "nagusa (swimsuit)": {
+  "file": "10142-4417e39aaeaa.glb.gz",
+  "id": "10142",
+  "zh": "名草（泳装）",
+  "clips": [
+   "JP ch0303_ex01_cutin"
+  ]
+ },
+ "ch0303": {
+  "file": "10142-4417e39aaeaa.glb.gz",
+  "id": "10142",
+  "zh": "名草（泳装）",
+  "clips": [
+   "JP ch0303_ex01_cutin"
+  ]
+ },
+ "shun (swimsuit)": {
+  "file": "10143-58bad71c9974.glb.gz",
+  "id": "10143",
+  "zh": "瞬（泳装）",
+  "clips": [
+   "JP ch0355_01_ex1_cutin"
+  ]
+ },
+ "ch0355_01": {
+  "file": "10143-58bad71c9974.glb.gz",
+  "id": "10143",
+  "zh": "瞬（泳装）",
+  "clips": [
+   "JP ch0355_01_ex1_cutin"
+  ]
+ },
+ "shunling (swimsuit)": {
+  "file": "10144-f2402f6a17ab.glb.gz",
+  "id": "10144",
+  "zh": "雪玲（泳装）",
+  "clips": [
+   "JP ch0355_02_ex1_cutin"
+  ]
+ },
+ "ch0355_02": {
+  "file": "10144-f2402f6a17ab.glb.gz",
+  "id": "10144",
+  "zh": "雪玲（泳装）",
+  "clips": [
+   "JP ch0355_02_ex1_cutin"
+  ]
+ },
+ "shun (kid) (swimsuit)": {
+  "file": "10144-f2402f6a17ab.glb.gz",
+  "id": "10144",
+  "zh": "雪玲（泳装）",
+  "clips": [
+   "JP ch0355_02_ex1_cutin"
+  ]
+ },
+ "kisaki (swimsuit)": {
+  "file": "10145-3967ed0c8c49.glb.gz",
+  "id": "10145",
+  "zh": "妃咲（泳装）",
+  "clips": [
+   "JP ch0356_ex1_cutin"
+  ]
+ },
+ "ch0356": {
+  "file": "10145-3967ed0c8c49.glb.gz",
+  "id": "10145",
+  "zh": "妃咲（泳装）",
+  "clips": [
+   "JP ch0356_ex1_cutin"
+  ]
+ },
+ "makoto (swimsuit)": {
+  "file": "10146-27a3f1aa5527.glb.gz",
+  "id": "10146",
+  "zh": "真琴（泳装）",
+  "clips": [
+   "JP ch0344_ex1_cutin"
+  ]
+ },
+ "ch0344": {
+  "file": "10146-27a3f1aa5527.glb.gz",
+  "id": "10146",
+  "zh": "真琴（泳装）",
+  "clips": [
+   "JP ch0344_ex1_cutin"
+  ]
+ },
+ "satsuki (swimsuit)": {
+  "file": "10147-93b6e97f48f3.glb.gz",
+  "id": "10147",
+  "zh": "皋月（泳装）",
+  "clips": [
+   "JP ch0345_ex1_cutin"
+  ]
+ },
+ "ch0345": {
+  "file": "10147-93b6e97f48f3.glb.gz",
+  "id": "10147",
+  "zh": "皋月（泳装）",
+  "clips": [
+   "JP ch0345_ex1_cutin"
+  ]
+ },
+ "iroha (swimsuit)": {
+  "file": "10148-a4420d005b42.glb.gz",
+  "id": "10148",
+  "zh": "伊吕波（泳装）",
+  "clips": [
+   "JP ch0346_ex1_cutin"
+  ]
+ },
+ "ch0346": {
+  "file": "10148-a4420d005b42.glb.gz",
+  "id": "10148",
+  "zh": "伊吕波（泳装）",
+  "clips": [
+   "JP ch0346_ex1_cutin"
+  ]
+ },
+ "kokoro": {
+  "file": "10149-ec0dac0105d4.glb.gz",
+  "id": "10149",
+  "zh": "心",
+  "clips": [
+   "JP ch0368_cutin01"
+  ]
+ },
+ "ch0368": {
+  "file": "10149-ec0dac0105d4.glb.gz",
+  "id": "10149",
+  "zh": "心",
+  "clips": [
+   "JP ch0368_cutin01"
+  ]
+ },
+ "kotone": {
+  "file": "10150-b1b816ef3f89.glb.gz",
+  "id": "10150",
+  "zh": "琴音",
+  "clips": [
+   "JP ch0369_cutin_01"
+  ]
+ },
+ "ch0369": {
+  "file": "10150-b1b816ef3f89.glb.gz",
+  "id": "10150",
+  "zh": "琴音",
+  "clips": [
+   "JP ch0369_cutin_01"
+  ]
+ },
+ "anna": {
+  "file": "10151-35ca344f5e39.glb.gz",
+  "id": "10151",
+  "zh": "安娜",
+  "clips": [
+   "JP ch0320_ex01_cutin"
+  ]
+ },
+ "ch0320": {
+  "file": "10151-35ca344f5e39.glb.gz",
+  "id": "10151",
+  "zh": "安娜",
+  "clips": [
+   "JP ch0320_ex01_cutin"
+  ]
+ },
+ "tsumugi": {
+  "file": "10152-6cdc58bb5a81.glb.gz",
+  "id": "10152",
+  "zh": "䌷",
+  "clips": [
+   "JP ch0252_ex1_cutin"
+  ]
+ },
+ "ch0252": {
+  "file": "10152-6cdc58bb5a81.glb.gz",
+  "id": "10152",
+  "zh": "䌷",
+  "clips": [
+   "JP ch0252_ex1_cutin"
+  ]
+ },
+ "hifumi (racing)": {
+  "file": "10153-3900de9919d6.glb.gz",
+  "id": "10153",
+  "zh": "ヒフミ（レーシング）",
+  "clips": [
+   "JP ch0379_ex1_cutin"
+  ]
+ },
+ "ch0379": {
+  "file": "10153-3900de9919d6.glb.gz",
+  "id": "10153",
+  "zh": "ヒフミ（レーシング）",
+  "clips": [
+   "JP ch0379_ex1_cutin"
+  ]
+ },
+ "manami": {
+  "file": "10154-354495696c53.glb.gz",
+  "id": "10154",
+  "zh": "マナミ",
+  "clips": [
+   "JP fx_ch0339_ex1_cutin"
+  ]
+ },
+ "ch0339": {
+  "file": "10154-354495696c53.glb.gz",
+  "id": "10154",
+  "zh": "マナミ",
+  "clips": [
+   "JP fx_ch0339_ex1_cutin"
+  ]
+ },
+ "akane": {
+  "file": "13000-09656e14b61c.glb.gz",
+  "id": "13000",
+  "zh": "茜",
+  "clips": [
+   "JP akane_original_ex1_cutin"
+  ]
+ },
+ "chise": {
+  "file": "13001-0557882ff5db.glb.gz",
+  "id": "13001",
+  "zh": "千世",
+  "clips": [
+   "JP chise_original_ex1_cutin"
+  ]
+ },
+ "akari": {
+  "file": "13002-41dcbec6c1b1.glb.gz",
+  "id": "13002",
+  "zh": "明里",
+  "clips": [
+   "JP akari_original_ex1_cutin"
+  ]
+ },
+ "hasumi": {
+  "file": "13003-0399e3468387.glb.gz",
+  "id": "13003",
+  "zh": "莲见",
+  "clips": [
+   "JP hasumi_original_ex1_cutin"
+  ]
+ },
+ "nonomi": {
+  "file": "13004-9be342d6255a.glb.gz",
+  "id": "13004",
+  "zh": "野宫",
+  "clips": [
+   "JP nonomi_original_ex1_cutin"
+  ]
+ },
+ "kayoko": {
+  "file": "13005-294ba67f2c0e.glb.gz",
+  "id": "13005",
+  "zh": "佳代子",
+  "clips": [
+   "JP kayoko_original_ex1_cutin"
+  ]
+ },
+ "mutsuki": {
+  "file": "13006-4620c3d1b3d7.glb.gz",
+  "id": "13006",
+  "zh": "睦月",
+  "clips": [
+   "JP mutsuki_original_ex1_cutin"
+  ]
+ },
+ "junko": {
+  "file": "13007-ab6c783d2ce2.glb.gz",
+  "id": "13007",
+  "zh": "纯子",
+  "clips": [
+   "JP zunko_original_ex1_cutin"
+  ]
+ },
+ "zunko": {
+  "file": "13007-ab6c783d2ce2.glb.gz",
+  "id": "13007",
+  "zh": "纯子",
+  "clips": [
+   "JP zunko_original_ex1_cutin"
+  ]
+ },
+ "serika": {
+  "file": "13008-2fdc6671cd95.glb.gz",
+  "id": "13008",
+  "zh": "芹香",
+  "clips": [
+   "JP serika_original_ex_cutin"
+  ]
+ },
+ "tsubaki": {
+  "file": "13009-38ccce3fe49c.glb.gz",
+  "id": "13009",
+  "zh": "椿",
+  "clips": [
+   "JP tsubaki_original_ex1_cutin"
+  ]
+ },
+ "yuuka": {
+  "file": "13010-ea61bcaea4df.glb.gz",
+  "id": "13010",
+  "zh": "优香",
+  "clips": [
+   "JP yuuka_original_ex1_cutin"
+  ]
+ },
+ "momoi": {
+  "file": "13011-d1096b077da5.glb.gz",
+  "id": "13011",
+  "zh": "桃",
+  "clips": [
+   "JP momoi_original_ex1_cutin",
+   "JP fx_momoi_original_exs_cutin_midori"
+  ]
+ },
+ "kirino": {
+  "file": "13012-8dbd3043ec0d.glb.gz",
+  "id": "13012",
+  "zh": "桐乃",
+  "clips": [
+   "JP kirino_original_ex1_cutin"
+  ]
+ },
+ "ch0140": {
+  "file": "13012-8dbd3043ec0d.glb.gz",
+  "id": "13012",
+  "zh": "桐乃",
+  "clips": [
+   "JP kirino_original_ex1_cutin"
+  ]
+ },
+ "momiji": {
+  "file": "13013-bc5c3c0e79e1.glb.gz",
+  "id": "13013",
+  "zh": "红叶",
+  "clips": [
+   "JP momiji_original_cutin"
+  ]
+ },
+ "ch0126": {
+  "file": "13013-bc5c3c0e79e1.glb.gz",
+  "id": "13013",
+  "zh": "红叶",
+  "clips": [
+   "JP momiji_original_cutin"
+  ]
+ },
+ "renge (swimsuit)": {
+  "file": "13014-134c8a8eb2d6.glb.gz",
+  "id": "13014",
+  "zh": "莲华（泳装）",
+  "clips": [
+   "JP ch0302_cutin"
+  ]
+ },
+ "ch0302": {
+  "file": "13014-134c8a8eb2d6.glb.gz",
+  "id": "13014",
+  "zh": "莲华（泳装）",
+  "clips": [
+   "JP ch0302_cutin"
+  ]
+ },
+ "haruka": {
+  "file": "16000-fedd9c285a1f.glb.gz",
+  "id": "16000",
+  "zh": "春香",
+  "clips": [
+   "JP haruka_original_ex1_cutin"
+  ]
+ },
+ "asuna": {
+  "file": "16001-ba9c8584a5ba.glb.gz",
+  "id": "16001",
+  "zh": "明日奈",
+  "clips": [
+   "JP asuna_original_ex1_cutin"
+  ]
+ },
+ "kotori": {
+  "file": "16002-768512004136.glb.gz",
+  "id": "16002",
+  "zh": "琴里",
+  "clips": [
+   "JP kotori_original_ex1_cutin"
+  ]
+ },
+ "suzumi": {
+  "file": "16003-dab53a63dbdd.glb.gz",
+  "id": "16003",
+  "zh": "铃美",
+  "clips": [
+   "JP suzumi_original_ex1_cutin"
+  ]
+ },
+ "pina": {
+  "file": "16004-b6150de104ed.glb.gz",
+  "id": "16004",
+  "zh": "菲娜",
+  "clips": [
+   "JP pina_original_ex1_cutin"
+  ]
+ },
+ "tsurugi (swimsuit)": {
+  "file": "16005-81fe433e503e.glb.gz",
+  "id": "16005",
+  "zh": "鹤城（泳装）",
+  "clips": [
+   "JP ch0060_ex1_cutin",
+   "JP ch0060_ex1_cutin_water_flow"
+  ]
+ },
+ "ch0060": {
+  "file": "16005-81fe433e503e.glb.gz",
+  "id": "16005",
+  "zh": "鹤城（泳装）",
+  "clips": [
+   "JP ch0060_ex1_cutin",
+   "JP ch0060_ex1_cutin_water_flow"
+  ]
+ },
+ "izumi (swimsuit)": {
+  "file": "16006-408f73d37a21.glb.gz",
+  "id": "16006",
+  "zh": "泉（泳装）",
+  "clips": [
+   "JP izumi_swimsuit_ex1_cutin"
+  ]
+ },
+ "ch0062": {
+  "file": "16006-408f73d37a21.glb.gz",
+  "id": "16006",
+  "zh": "泉（泳装）",
+  "clips": [
+   "JP izumi_swimsuit_ex1_cutin"
+  ]
+ },
+ "tomoe": {
+  "file": "16007-f4c7f129307f.glb.gz",
+  "id": "16007",
+  "zh": "巴",
+  "clips": [
+   "JP tomoe_original_ex1_cutin"
+  ]
+ },
+ "ch0120": {
+  "file": "16007-f4c7f129307f.glb.gz",
+  "id": "16007",
+  "zh": "巴",
+  "clips": [
+   "JP tomoe_original_ex1_cutin"
+  ]
+ },
+ "fubuki": {
+  "file": "16008-cdf261b9b58c.glb.gz",
+  "id": "16008",
+  "zh": "吹雪",
+  "clips": [
+   "JP ch0141_ex1_cutin"
+  ]
+ },
+ "ch0141": {
+  "file": "16008-cdf261b9b58c.glb.gz",
+  "id": "16008",
+  "zh": "吹雪",
+  "clips": [
+   "JP ch0141_ex1_cutin"
+  ]
+ },
+ "michiru": {
+  "file": "16009-0c1a50f01e5f.glb.gz",
+  "id": "16009",
+  "zh": "满",
+  "clips": [
+   "JP ch0113_ex1_cutin"
+  ]
+ },
+ "ch0113": {
+  "file": "16009-0c1a50f01e5f.glb.gz",
+  "id": "16009",
+  "zh": "满",
+  "clips": [
+   "JP ch0113_ex1_cutin"
+  ]
+ },
+ "hibiki (cheer squad)": {
+  "file": "16010-a513264c63ce.glb.gz",
+  "id": "16010",
+  "zh": "响（应援团）",
+  "clips": [
+   "JP ch0181_ex1_cutin"
+  ]
+ },
+ "ch0181": {
+  "file": "16010-a513264c63ce.glb.gz",
+  "id": "16010",
+  "zh": "响（应援团）",
+  "clips": [
+   "JP ch0181_ex1_cutin"
+  ]
+ },
+ "hibiki (cheerleader)": {
+  "file": "16010-a513264c63ce.glb.gz",
+  "id": "16010",
+  "zh": "响（应援团）",
+  "clips": [
+   "JP ch0181_ex1_cutin"
+  ]
+ },
+ "hasumi (track)": {
+  "file": "16011-1b0a9c3e1ab0.glb.gz",
+  "id": "16011",
+  "zh": "莲见（体操服）",
+  "clips": [
+   "JP ch0190_ex1_cutin"
+  ]
+ },
+ "ch0190": {
+  "file": "16011-1b0a9c3e1ab0.glb.gz",
+  "id": "16011",
+  "zh": "莲见（体操服）",
+  "clips": [
+   "JP ch0190_ex1_cutin"
+  ]
+ },
+ "hasumi (sportswear)": {
+  "file": "16011-1b0a9c3e1ab0.glb.gz",
+  "id": "16011",
+  "zh": "莲见（体操服）",
+  "clips": [
+   "JP ch0190_ex1_cutin"
+  ]
+ },
+ "junko (new year)": {
+  "file": "16012-bf9ac925b5d1.glb.gz",
+  "id": "16012",
+  "zh": "纯子（新年）",
+  "clips": [
+   "JP ch0192_ex1_cutin"
+  ]
+ },
+ "ch0192": {
+  "file": "16012-bf9ac925b5d1.glb.gz",
+  "id": "16012",
+  "zh": "纯子（新年）",
+  "clips": [
+   "JP ch0192_ex1_cutin"
+  ]
+ },
+ "koharu (swimsuit)": {
+  "file": "16013-05591f4908c9.glb.gz",
+  "id": "16013",
+  "zh": "小春（泳装）",
+  "clips": [
+   "JP ch0205_cutin"
+  ]
+ },
+ "ch0205": {
+  "file": "16013-05591f4908c9.glb.gz",
+  "id": "16013",
+  "zh": "小春（泳装）",
+  "clips": [
+   "JP ch0205_cutin"
+  ]
+ },
+ "ibuki": {
+  "file": "16014-f63cdeca2cb6.glb.gz",
+  "id": "16014",
+  "zh": "伊吹",
+  "clips": [
+   "JP ibuki_original_cutin"
+  ]
+ },
+ "ch0077": {
+  "file": "16014-f63cdeca2cb6.glb.gz",
+  "id": "16014",
+  "zh": "伊吹",
+  "clips": [
+   "JP ibuki_original_cutin"
+  ]
+ },
+ "airi (band)": {
+  "file": "16015-da5f0f9b5978.glb.gz",
+  "id": "16015",
+  "zh": "爱理（乐队）",
+  "clips": [
+   "JP ch0251_ex1_cutin",
+   "JP ch0251_ex1_cutin_band_dummy_01"
+  ]
+ },
+ "ch0251": {
+  "file": "16015-da5f0f9b5978.glb.gz",
+  "id": "16015",
+  "zh": "爱理（乐队）",
+  "clips": [
+   "JP ch0251_ex1_cutin",
+   "JP ch0251_ex1_cutin_band_dummy_01"
+  ]
+ },
+ "mine (pop idol)": {
+  "file": "16016-12d2bd7cb805.glb.gz",
+  "id": "16016",
+  "zh": "美祢（偶像）",
+  "clips": [
+   "JP ch0275_cutin"
+  ]
+ },
+ "ch0275": {
+  "file": "16016-12d2bd7cb805.glb.gz",
+  "id": "16016",
+  "zh": "美祢（偶像）",
+  "clips": [
+   "JP ch0275_cutin"
+  ]
+ },
+ "mine (idol)": {
+  "file": "16016-12d2bd7cb805.glb.gz",
+  "id": "16016",
+  "zh": "美祢（偶像）",
+  "clips": [
+   "JP ch0275_cutin"
+  ]
+ },
+ "aoba": {
+  "file": "16017-3d588b7dfb55.glb.gz",
+  "id": "16017",
+  "zh": "青叶",
+  "clips": [
+   "JP ch0288_ex1_cutin"
+  ]
+ },
+ "ch0288": {
+  "file": "16017-3d588b7dfb55.glb.gz",
+  "id": "16017",
+  "zh": "青叶",
+  "clips": [
+   "JP ch0288_ex1_cutin"
+  ]
+ },
+ "rabu": {
+  "file": "16018-bd49e9e105ff.glb.gz",
+  "id": "16018",
+  "zh": "兰舞",
+  "clips": [
+   "JP ch0166_ex1_cutin",
+   "JP ch0166_ex2_cutin"
+  ]
+ },
+ "ch0166": {
+  "file": "16018-bd49e9e105ff.glb.gz",
+  "id": "16018",
+  "zh": "兰舞",
+  "clips": [
+   "JP ch0166_ex1_cutin",
+   "JP ch0166_ex2_cutin"
+  ]
+ },
+ "toki (armed)": {
+  "file": "16019-17296ecc17c3.glb.gz",
+  "id": "16019",
+  "zh": "时（武装）",
+  "clips": [
+   "JP ch0333_cutin"
+  ]
+ },
+ "ch0333": {
+  "file": "16019-17296ecc17c3.glb.gz",
+  "id": "16019",
+  "zh": "时（武装）",
+  "clips": [
+   "JP ch0333_cutin"
+  ]
+ },
+ "toki (battle)": {
+  "file": "16019-17296ecc17c3.glb.gz",
+  "id": "16019",
+  "zh": "时（武装）",
+  "clips": [
+   "JP ch0333_cutin"
+  ]
+ },
+ "otogi": {
+  "file": "16020-511daefac463.glb.gz",
+  "id": "16020",
+  "zh": "御伽",
+  "clips": [
+   "JP ch0174_ex1_cutin"
+  ]
+ },
+ "ch0174": {
+  "file": "16020-511daefac463.glb.gz",
+  "id": "16020",
+  "zh": "御伽",
+  "clips": [
+   "JP ch0174_ex1_cutin"
+  ]
+ },
+ "hibiki": {
+  "file": "20000-f50378564288.glb.gz",
+  "id": "20000",
+  "zh": "响",
+  "clips": [
+   "JP hibiki_original_ex1_cutin"
+  ]
+ },
+ "karin": {
+  "file": "20001-355d1dfcba75.glb.gz",
+  "id": "20001",
+  "zh": "花凛",
+  "clips": [
+   "JP karin_original_ex1_cutin"
+  ]
+ },
+ "saya": {
+  "file": "20002-c8c15452468c.glb.gz",
+  "id": "20002",
+  "zh": "纱绫",
+  "clips": [
+   "JP saya_original_ex1_cutin"
+  ]
+ },
+ "mashiro": {
+  "file": "20003-85d28048a39f.glb.gz",
+  "id": "20003",
+  "zh": "真白",
+  "clips": [
+   "JP mashiro_original_ex1_cutin"
+  ]
+ },
+ "mashiro (swimsuit)": {
+  "file": "20004-81bc6ea6a4e4.glb.gz",
+  "id": "20004",
+  "zh": "真白（泳装）",
+  "clips": [
+   "JP ch0061_ex01_cutin"
+  ]
+ },
+ "ch0061": {
+  "file": "20004-81bc6ea6a4e4.glb.gz",
+  "id": "20004",
+  "zh": "真白（泳装）",
+  "clips": [
+   "JP ch0061_ex01_cutin"
+  ]
+ },
+ "hifumi (swimsuit)": {
+  "file": "20005-b3d1426b0c8b.glb.gz",
+  "id": "20005",
+  "zh": "日富美（泳装）",
+  "clips": [
+   "JP ex_ch0058_ex1_cutin"
+  ]
+ },
+ "ch0058": {
+  "file": "20005-b3d1426b0c8b.glb.gz",
+  "id": "20005",
+  "zh": "日富美（泳装）",
+  "clips": [
+   "JP ex_ch0058_ex1_cutin"
+  ]
+ },
+ "saya (casual)": {
+  "file": "20006-1fd14f67a73a.glb.gz",
+  "id": "20006",
+  "zh": "纱绫（便服）",
+  "clips": [
+   "JP saya_casual_ex1_cutin"
+  ]
+ },
+ "ch0133": {
+  "file": "20006-1fd14f67a73a.glb.gz",
+  "id": "20006",
+  "zh": "纱绫（便服）",
+  "clips": [
+   "JP saya_casual_ex1_cutin"
+  ]
+ },
+ "hatsune miku": {
+  "file": "20007-1b954f635abd.glb.gz",
+  "id": "20007",
+  "zh": "初音未来",
+  "clips": [
+   "JP ch9999_ex1_cutin"
+  ]
+ },
+ "ch9999": {
+  "file": "20007-1b954f635abd.glb.gz",
+  "id": "20007",
+  "zh": "初音未来",
+  "clips": [
+   "JP ch9999_ex1_cutin"
+  ]
+ },
+ "ako": {
+  "file": "20008-b91dc5ad2337.glb.gz",
+  "id": "20008",
+  "zh": "亚子",
+  "clips": [
+   "JP ako_original_ex1_cutin"
+  ]
+ },
+ "ch0083": {
+  "file": "20008-b91dc5ad2337.glb.gz",
+  "id": "20008",
+  "zh": "亚子",
+  "clips": [
+   "JP ako_original_ex1_cutin"
+  ]
+ },
+ "cherino (hot spring)": {
+  "file": "20009-4d2904e2b1e5.glb.gz",
+  "id": "20009",
+  "zh": "切里诺（温泉）",
+  "clips": [
+   "JP ch0164_ex1_cutin"
+  ]
+ },
+ "ch0164": {
+  "file": "20009-4d2904e2b1e5.glb.gz",
+  "id": "20009",
+  "zh": "切里诺（温泉）",
+  "clips": [
+   "JP ch0164_ex1_cutin"
+  ]
+ },
+ "nodoka (hot spring)": {
+  "file": "20010-1450d94b35ea.glb.gz",
+  "id": "20010",
+  "zh": "和香（温泉）",
+  "clips": [
+   "JP ch0165_ex1_cutin"
+  ]
+ },
+ "ch0165": {
+  "file": "20010-1450d94b35ea.glb.gz",
+  "id": "20010",
+  "zh": "和香（温泉）",
+  "clips": [
+   "JP ch0165_ex1_cutin"
+  ]
+ },
+ "serika (new year)": {
+  "file": "20011-4c38c7db7e2e.glb.gz",
+  "id": "20011",
+  "zh": "芹香（新年）",
+  "clips": [
+   "JP serika_newyear_ex1_cutin"
+  ]
+ },
+ "ch0090": {
+  "file": "20011-4c38c7db7e2e.glb.gz",
+  "id": "20011",
+  "zh": "芹香（新年）",
+  "clips": [
+   "JP serika_newyear_ex1_cutin"
+  ]
+ },
+ "sena": {
+  "file": "20012-92054e8108e6.glb.gz",
+  "id": "20012",
+  "zh": "濑名",
+  "clips": [
+   "JP ch0081_ex1_cutin"
+  ]
+ },
+ "ch0081": {
+  "file": "20012-92054e8108e6.glb.gz",
+  "id": "20012",
+  "zh": "濑名",
+  "clips": [
+   "JP ch0081_ex1_cutin"
+  ]
+ },
+ "chihiro": {
+  "file": "20013-bb391f1c1a70.glb.gz",
+  "id": "20013",
+  "zh": "千寻",
+  "clips": [
+   "JP ch0160_ex1_cutin"
+  ]
+ },
+ "ch0160": {
+  "file": "20013-bb391f1c1a70.glb.gz",
+  "id": "20013",
+  "zh": "千寻",
+  "clips": [
+   "JP ch0160_ex1_cutin"
+  ]
+ },
+ "saki": {
+  "file": "20014-11e847791bec.glb.gz",
+  "id": "20014",
+  "zh": "咲",
+  "clips": [
+   "JP ch0144_ex1_cutin"
+  ]
+ },
+ "ch0144": {
+  "file": "20014-11e847791bec.glb.gz",
+  "id": "20014",
+  "zh": "咲",
+  "clips": [
+   "JP ch0144_ex1_cutin"
+  ]
+ },
+ "kaede": {
+  "file": "20015-08ed5d43ed2f.glb.gz",
+  "id": "20015",
+  "zh": "枫",
+  "clips": [
+   "JP kaede_original_ex1_cutin"
+  ]
+ },
+ "ch0116": {
+  "file": "20015-08ed5d43ed2f.glb.gz",
+  "id": "20015",
+  "zh": "枫",
+  "clips": [
+   "JP kaede_original_ex1_cutin"
+  ]
+ },
+ "iroha": {
+  "file": "20016-c2c5b2bf8aa0.glb.gz",
+  "id": "20016",
+  "zh": "伊吕波",
+  "clips": [
+   "JP ch0156_ex1_cutin"
+  ]
+ },
+ "ch0156": {
+  "file": "20016-c2c5b2bf8aa0.glb.gz",
+  "id": "20016",
+  "zh": "伊吕波",
+  "clips": [
+   "JP ch0156_ex1_cutin"
+  ]
+ },
+ "hiyori": {
+  "file": "20017-010e49dd496a.glb.gz",
+  "id": "20017",
+  "zh": "日和",
+  "clips": [
+   "JP hiyori_original_ex1_cutin"
+  ]
+ },
+ "ch0106": {
+  "file": "20017-010e49dd496a.glb.gz",
+  "id": "20017",
+  "zh": "日和",
+  "clips": [
+   "JP hiyori_original_ex1_cutin"
+  ]
+ },
+ "moe": {
+  "file": "20018-dbe805ada2eb.glb.gz",
+  "id": "20018",
+  "zh": "萌绘",
+  "clips": [
+   "JP moe_ex1_cutin"
+  ]
+ },
+ "ch0143": {
+  "file": "20018-dbe805ada2eb.glb.gz",
+  "id": "20018",
+  "zh": "萌绘",
+  "clips": [
+   "JP moe_ex1_cutin"
+  ]
+ },
+ "akane (bunny)": {
+  "file": "20019-072e3e979261.glb.gz",
+  "id": "20019",
+  "zh": "茜（邦妮）",
+  "clips": [
+   "JP ch0099_cutin"
+  ]
+ },
+ "ch0099": {
+  "file": "20019-072e3e979261.glb.gz",
+  "id": "20019",
+  "zh": "茜（邦妮）",
+  "clips": [
+   "JP ch0099_cutin"
+  ]
+ },
+ "akane (bunny girl)": {
+  "file": "20019-072e3e979261.glb.gz",
+  "id": "20019",
+  "zh": "茜（邦妮）",
+  "clips": [
+   "JP ch0099_cutin"
+  ]
+ },
+ "himari": {
+  "file": "20020-c1b2818b7bf6.glb.gz",
+  "id": "20020",
+  "zh": "日鞠",
+  "clips": [
+   "JP ch0159_cutin"
+  ]
+ },
+ "ch0159": {
+  "file": "20020-c1b2818b7bf6.glb.gz",
+  "id": "20020",
+  "zh": "日鞠",
+  "clips": [
+   "JP ch0159_cutin"
+  ]
+ },
+ "hanae (christmas)": {
+  "file": "20021-1493516e3778.glb.gz",
+  "id": "20021",
+  "zh": "花江（圣诞）",
+  "clips": [
+   "JP ch0195_ex1_cutin"
+  ]
+ },
+ "ch0195": {
+  "file": "20021-1493516e3778.glb.gz",
+  "id": "20021",
+  "zh": "花江（圣诞）",
+  "clips": [
+   "JP ch0195_ex1_cutin"
+  ]
+ },
+ "fuuka (new year)": {
+  "file": "20022-7b2e23a57857.glb.gz",
+  "id": "20022",
+  "zh": "风香（新年）",
+  "clips": [
+   "JP ch0177_ex1_cutin"
+  ]
+ },
+ "ch0177": {
+  "file": "20022-7b2e23a57857.glb.gz",
+  "id": "20022",
+  "zh": "风香（新年）",
+  "clips": [
+   "JP ch0177_ex1_cutin"
+  ]
+ },
+ "kanna": {
+  "file": "20023-f157867a2417.glb.gz",
+  "id": "20023",
+  "zh": "康娜",
+  "clips": [
+   "JP ch0170_cutin"
+  ]
+ },
+ "ch0170": {
+  "file": "20023-f157867a2417.glb.gz",
+  "id": "20023",
+  "zh": "康娜",
+  "clips": [
+   "JP ch0170_cutin"
+  ]
+ },
+ "nagisa": {
+  "file": "20024-bd6ea85a7a12.glb.gz",
+  "id": "20024",
+  "zh": "渚",
+  "clips": [
+   "JP nagisa_original_ex1_cutin"
+  ]
+ },
+ "ch0068": {
+  "file": "20024-bd6ea85a7a12.glb.gz",
+  "id": "20024",
+  "zh": "渚",
+  "clips": [
+   "JP nagisa_original_ex1_cutin"
+  ]
+ },
+ "haruka (new year)": {
+  "file": "20025-2f0ce3b6f64f.glb.gz",
+  "id": "20025",
+  "zh": "春香（新年）",
+  "clips": [
+   "JP ch0087_ex1_cutin"
+  ]
+ },
+ "ch0087": {
+  "file": "20025-2f0ce3b6f64f.glb.gz",
+  "id": "20025",
+  "zh": "春香（新年）",
+  "clips": [
+   "JP ch0087_ex1_cutin"
+  ]
+ },
+ "minori": {
+  "file": "20026-a817508ea9aa.glb.gz",
+  "id": "20026",
+  "zh": "实梨",
+  "clips": [
+   "JP ch0214_ex01_cutin",
+   "JP ch0214_ex01_cutin_cutinprop_flag"
+  ]
+ },
+ "ch0214": {
+  "file": "20026-a817508ea9aa.glb.gz",
+  "id": "20026",
+  "zh": "实梨",
+  "clips": [
+   "JP ch0214_ex01_cutin",
+   "JP ch0214_ex01_cutin_cutinprop_flag"
+  ]
+ },
+ "shiroko (swimsuit)": {
+  "file": "20027-4d8d1bfe48ad.glb.gz",
+  "id": "20027",
+  "zh": "白子（泳装）",
+  "clips": [
+   "JP ch0188_ex1_cutin"
+  ]
+ },
+ "ch0188": {
+  "file": "20027-4d8d1bfe48ad.glb.gz",
+  "id": "20027",
+  "zh": "白子（泳装）",
+  "clips": [
+   "JP ch0188_ex1_cutin"
+  ]
+ },
+ "hinata (swimsuit)": {
+  "file": "20028-9c7b81280b67.glb.gz",
+  "id": "20028",
+  "zh": "日向（泳装）",
+  "clips": [
+   "JP ch0210_ex01_cutin"
+  ]
+ },
+ "ch0210": {
+  "file": "20028-9c7b81280b67.glb.gz",
+  "id": "20028",
+  "zh": "日向（泳装）",
+  "clips": [
+   "JP ch0210_ex01_cutin"
+  ]
+ },
+ "mimori (swimsuit)": {
+  "file": "20029-0db7637ae59a.glb.gz",
+  "id": "20029",
+  "zh": "三森（泳装）",
+  "clips": [
+   "JP ch0183_ex01_cutin"
+  ]
+ },
+ "ch0183": {
+  "file": "20029-0db7637ae59a.glb.gz",
+  "id": "20029",
+  "zh": "三森（泳装）",
+  "clips": [
+   "JP ch0183_ex01_cutin"
+  ]
+ },
+ "haruna (track)": {
+  "file": "20030-28013507c1d1.glb.gz",
+  "id": "20030",
+  "zh": "晴奈（体操服）",
+  "clips": [
+   "JP ch0193_cutin",
+   "JP ch0193_cutin_prop_edit"
+  ]
+ },
+ "ch0193": {
+  "file": "20030-28013507c1d1.glb.gz",
+  "id": "20030",
+  "zh": "晴奈（体操服）",
+  "clips": [
+   "JP ch0193_cutin",
+   "JP ch0193_cutin_prop_edit"
+  ]
+ },
+ "haruna (sportswear)": {
+  "file": "20030-28013507c1d1.glb.gz",
+  "id": "20030",
+  "zh": "晴奈（体操服）",
+  "clips": [
+   "JP ch0193_cutin",
+   "JP ch0193_cutin_prop_edit"
+  ]
+ },
+ "shigure (hot spring)": {
+  "file": "20031-610f91b2482a.glb.gz",
+  "id": "20031",
+  "zh": "时雨（温泉）",
+  "clips": [
+   "JP ch0123_ex01_cutin"
+  ]
+ },
+ "ch0123": {
+  "file": "20031-610f91b2482a.glb.gz",
+  "id": "20031",
+  "zh": "时雨（温泉）",
+  "clips": [
+   "JP ch0123_ex01_cutin"
+  ]
+ },
+ "eimi (swimsuit)": {
+  "file": "20032-87911b3daf65.glb.gz",
+  "id": "20032",
+  "zh": "艾米（泳装）",
+  "clips": [
+   "JP ch0219_ex01_cutin"
+  ]
+ },
+ "ch0219": {
+  "file": "20032-87911b3daf65.glb.gz",
+  "id": "20032",
+  "zh": "艾米（泳装）",
+  "clips": [
+   "JP ch0219_ex01_cutin"
+  ]
+ },
+ "makoto": {
+  "file": "20033-7eeaa8715d64.glb.gz",
+  "id": "20033",
+  "zh": "真琴",
+  "clips": [
+   "JP ch0079_ex1_cutin",
+   "JP ch0079_ex1_cutin_mesh"
+  ]
+ },
+ "ch0079": {
+  "file": "20033-7eeaa8715d64.glb.gz",
+  "id": "20033",
+  "zh": "真琴",
+  "clips": [
+   "JP ch0079_ex1_cutin",
+   "JP ch0079_ex1_cutin_mesh"
+  ]
+ },
+ "akari (new year)": {
+  "file": "20034-1e0ed2684a25.glb.gz",
+  "id": "20034",
+  "zh": "明里（新年）",
+  "clips": [
+   "JP ch0196_ex1_cutin"
+  ]
+ },
+ "ch0196": {
+  "file": "20034-1e0ed2684a25.glb.gz",
+  "id": "20034",
+  "zh": "明里（新年）",
+  "clips": [
+   "JP ch0196_ex1_cutin"
+  ]
+ },
+ "tsubaki (guide)": {
+  "file": "20035-e823a0a503c9.glb.gz",
+  "id": "20035",
+  "zh": "椿（导游）",
+  "clips": [
+   "JP ch0255_ex1_cutin",
+   "JP ch0255_ex1_cutin_extra"
+  ]
+ },
+ "ch0255": {
+  "file": "20035-e823a0a503c9.glb.gz",
+  "id": "20035",
+  "zh": "椿（导游）",
+  "clips": [
+   "JP ch0255_ex1_cutin",
+   "JP ch0255_ex1_cutin_extra"
+  ]
+ },
+ "serika (swimsuit)": {
+  "file": "20036-e1b5617ab5a0.glb.gz",
+  "id": "20036",
+  "zh": "芹香（泳装）",
+  "clips": [
+   "JP ch0189_ex1_cutin"
+  ]
+ },
+ "ch0189": {
+  "file": "20036-e1b5617ab5a0.glb.gz",
+  "id": "20036",
+  "zh": "芹香（泳装）",
+  "clips": [
+   "JP ch0189_ex1_cutin"
+  ]
+ },
+ "fubuki (swimsuit)": {
+  "file": "20037-5378188664b2.glb.gz",
+  "id": "20037",
+  "zh": "吹雪（泳装）",
+  "clips": [
+   "JP ch0261_cutin"
+  ]
+ },
+ "ch0261": {
+  "file": "20037-5378188664b2.glb.gz",
+  "id": "20037",
+  "zh": "吹雪（泳装）",
+  "clips": [
+   "JP ch0261_cutin"
+  ]
+ },
+ "tomoe (qipao)": {
+  "file": "20038-59dd604b7fd1.glb.gz",
+  "id": "20038",
+  "zh": "巴（旗袍）",
+  "clips": [
+   "JP ch0271_cutin"
+  ]
+ },
+ "ch0271": {
+  "file": "20038-59dd604b7fd1.glb.gz",
+  "id": "20038",
+  "zh": "巴（旗袍）",
+  "clips": [
+   "JP ch0271_cutin"
+  ]
+ },
+ "kisaki": {
+  "file": "20039-66e18420bcbc.glb.gz",
+  "id": "20039",
+  "zh": "妃咲",
+  "clips": [
+   "JP ch0139_cutin"
+  ]
+ },
+ "ch0139": {
+  "file": "20039-66e18420bcbc.glb.gz",
+  "id": "20039",
+  "zh": "妃咲",
+  "clips": [
+   "JP ch0139_cutin"
+  ]
+ },
+ "satsuki": {
+  "file": "20040-c74db021e26d.glb.gz",
+  "id": "20040",
+  "zh": "皋月",
+  "clips": [
+   "JP ch0080_ex1_cutin"
+  ]
+ },
+ "ch0080": {
+  "file": "20040-c74db021e26d.glb.gz",
+  "id": "20040",
+  "zh": "皋月",
+  "clips": [
+   "JP ch0080_ex1_cutin"
+  ]
+ },
+ "rio": {
+  "file": "20041-c5d68f012c6b.glb.gz",
+  "id": "20041",
+  "zh": "莉音",
+  "clips": [
+   "JP ch0158_ex1_cutin"
+  ]
+ },
+ "ch0158": {
+  "file": "20041-c5d68f012c6b.glb.gz",
+  "id": "20041",
+  "zh": "莉音",
+  "clips": [
+   "JP ch0158_ex1_cutin"
+  ]
+ },
+ "maki (camp)": {
+  "file": "20042-4f75fa84c268.glb.gz",
+  "id": "20042",
+  "zh": "真纪（露营）",
+  "clips": [
+   "JP ch0235_cutin"
+  ]
+ },
+ "ch0235": {
+  "file": "20042-4f75fa84c268.glb.gz",
+  "id": "20042",
+  "zh": "真纪（露营）",
+  "clips": [
+   "JP ch0235_cutin"
+  ]
+ },
+ "maki (camping)": {
+  "file": "20042-4f75fa84c268.glb.gz",
+  "id": "20042",
+  "zh": "真纪（露营）",
+  "clips": [
+   "JP ch0235_cutin"
+  ]
+ },
+ "izumi (new year)": {
+  "file": "20043-f5db5f86adae.glb.gz",
+  "id": "20043",
+  "zh": "泉（正月）",
+  "clips": [
+   "JP ch0197_cutin"
+  ]
+ },
+ "ch0197": {
+  "file": "20043-f5db5f86adae.glb.gz",
+  "id": "20043",
+  "zh": "泉（正月）",
+  "clips": [
+   "JP ch0197_cutin"
+  ]
+ },
+ "sumire (part-timer)": {
+  "file": "20044-060161e241d1.glb.gz",
+  "id": "20044",
+  "zh": "堇（打工）",
+  "clips": [
+   "JP ch0287_ex01_cutin",
+   "JP ch0287_ex01_cutin_extra"
+  ]
+ },
+ "ch0287": {
+  "file": "20044-060161e241d1.glb.gz",
+  "id": "20044",
+  "zh": "堇（打工）",
+  "clips": [
+   "JP ch0287_ex01_cutin",
+   "JP ch0287_ex01_cutin_extra"
+  ]
+ },
+ "pina (guide)": {
+  "file": "20045-47b12ea02a2d.glb.gz",
+  "id": "20045",
+  "zh": "菲娜（导游）",
+  "clips": [
+   "JP ch0257_ex01_cutin",
+   "JP ch0257_ex01_cutin_extra"
+  ]
+ },
+ "ch0257": {
+  "file": "20045-47b12ea02a2d.glb.gz",
+  "id": "20045",
+  "zh": "菲娜（导游）",
+  "clips": [
+   "JP ch0257_ex01_cutin",
+   "JP ch0257_ex01_cutin_extra"
+  ]
+ },
+ "niya": {
+  "file": "20046-0614ef08d315.glb.gz",
+  "id": "20046",
+  "zh": "尼娅",
+  "clips": [
+   "JP ch0109_ex1_cutin"
+  ]
+ },
+ "ch0109": {
+  "file": "20046-0614ef08d315.glb.gz",
+  "id": "20046",
+  "zh": "尼娅",
+  "clips": [
+   "JP ch0109_ex1_cutin"
+  ]
+ },
+ "kikyou (swimsuit)": {
+  "file": "20047-87286221ec36.glb.gz",
+  "id": "20047",
+  "zh": "桔梗（泳装）",
+  "clips": [
+   "JP ch0300_ex1_cutin"
+  ]
+ },
+ "ch0300": {
+  "file": "20047-87286221ec36.glb.gz",
+  "id": "20047",
+  "zh": "桔梗（泳装）",
+  "clips": [
+   "JP ch0300_ex1_cutin"
+  ]
+ },
+ "nagisa (swimsuit)": {
+  "file": "20048-e0a70385a06a.glb.gz",
+  "id": "20048",
+  "zh": "渚（泳装）",
+  "clips": [
+   "JP ch0293_ex1_cutin"
+  ]
+ },
+ "ch0293": {
+  "file": "20048-e0a70385a06a.glb.gz",
+  "id": "20048",
+  "zh": "渚（泳装）",
+  "clips": [
+   "JP ch0293_ex1_cutin"
+  ]
+ },
+ "misaki (swimsuit)": {
+  "file": "20049-e45f041a89e4.glb.gz",
+  "id": "20049",
+  "zh": "美咲（泳装）",
+  "clips": [
+   "JP ch0268_ex1_cutin"
+  ]
+ },
+ "ch0268": {
+  "file": "20049-e45f041a89e4.glb.gz",
+  "id": "20049",
+  "zh": "美咲（泳装）",
+  "clips": [
+   "JP ch0268_ex1_cutin"
+  ]
+ },
+ "ritsu": {
+  "file": "20050-3cff00586ae3.glb.gz",
+  "id": "20050",
+  "zh": "律",
+  "clips": [
+   "JP ch0319_ex1_cutin"
+  ]
+ },
+ "ch0319": {
+  "file": "20050-3cff00586ae3.glb.gz",
+  "id": "20050",
+  "zh": "律",
+  "clips": [
+   "JP ch0319_ex1_cutin"
+  ]
+ },
+ "reisa (magical)": {
+  "file": "20051-2ba7583fd8d5.glb.gz",
+  "id": "20051",
+  "zh": "玲纱（魔法）",
+  "clips": [
+   "JP ch0326_ex1_cutin"
+  ]
+ },
+ "ch0326": {
+  "file": "20051-2ba7583fd8d5.glb.gz",
+  "id": "20051",
+  "zh": "玲纱（魔法）",
+  "clips": [
+   "JP ch0326_ex1_cutin"
+  ]
+ },
+ "yakumo": {
+  "file": "20052-d45af790571b.glb.gz",
+  "id": "20052",
+  "zh": "八云",
+  "clips": [
+   "JP ch0228_ex1_cutin"
+  ]
+ },
+ "ch0228": {
+  "file": "20052-d45af790571b.glb.gz",
+  "id": "20052",
+  "zh": "八云",
+  "clips": [
+   "JP ch0228_ex1_cutin"
+  ]
+ },
+ "michiru (dress)": {
+  "file": "20053-f7430582f069.glb.gz",
+  "id": "20053",
+  "zh": "满（礼服）",
+  "clips": [
+   "JP ch0296_cutin_01"
+  ]
+ },
+ "ch0296": {
+  "file": "20053-f7430582f069.glb.gz",
+  "id": "20053",
+  "zh": "满（礼服）",
+  "clips": [
+   "JP ch0296_cutin_01"
+  ]
+ },
+ "himari (armed)": {
+  "file": "20054-0d29b434b0bc.glb.gz",
+  "id": "20054",
+  "zh": "日鞠（武装）",
+  "clips": [
+   "JP ch0332_cutin"
+  ]
+ },
+ "ch0332": {
+  "file": "20054-0d29b434b0bc.glb.gz",
+  "id": "20054",
+  "zh": "日鞠（武装）",
+  "clips": [
+   "JP ch0332_cutin"
+  ]
+ },
+ "himari (battle)": {
+  "file": "20054-0d29b434b0bc.glb.gz",
+  "id": "20054",
+  "zh": "日鞠（武装）",
+  "clips": [
+   "JP ch0332_cutin"
+  ]
+ },
+ "yuzu (armed)": {
+  "file": "20055-98afb7f940a4.glb.gz",
+  "id": "20055",
+  "zh": "柚子（武装）",
+  "clips": [
+   "JP ch0336_ex01_cutin"
+  ]
+ },
+ "ch0336": {
+  "file": "20055-98afb7f940a4.glb.gz",
+  "id": "20055",
+  "zh": "柚子（武装）",
+  "clips": [
+   "JP ch0336_ex01_cutin"
+  ]
+ },
+ "yuzu (battle)": {
+  "file": "20055-98afb7f940a4.glb.gz",
+  "id": "20055",
+  "zh": "柚子（武装）",
+  "clips": [
+   "JP ch0336_ex01_cutin"
+  ]
+ },
+ "koyuki (pajamas)": {
+  "file": "20056-33467dda499e.glb.gz",
+  "id": "20056",
+  "zh": "小雪（睡衣）",
+  "clips": [
+   "JP ch0310_ex1_cutin"
+  ]
+ },
+ "ch0310": {
+  "file": "20056-33467dda499e.glb.gz",
+  "id": "20056",
+  "zh": "小雪（睡衣）",
+  "clips": [
+   "JP ch0310_ex1_cutin"
+  ]
+ },
+ "koyuki (pajama)": {
+  "file": "20056-33467dda499e.glb.gz",
+  "id": "20056",
+  "zh": "小雪（睡衣）",
+  "clips": [
+   "JP ch0310_ex1_cutin"
+  ]
+ },
+ "akane (school)": {
+  "file": "20057-ae6b8f4c57c8.glb.gz",
+  "id": "20057",
+  "zh": "茜（制服）",
+  "clips": [
+   "JP ch0307_ex1_cutin"
+  ]
+ },
+ "ch0307": {
+  "file": "20057-ae6b8f4c57c8.glb.gz",
+  "id": "20057",
+  "zh": "茜（制服）",
+  "clips": [
+   "JP ch0307_ex1_cutin"
+  ]
+ },
+ "akane (school uniform)": {
+  "file": "20057-ae6b8f4c57c8.glb.gz",
+  "id": "20057",
+  "zh": "茜（制服）",
+  "clips": [
+   "JP ch0307_ex1_cutin"
+  ]
+ },
+ "erika": {
+  "file": "20058-16b29f5826e9.glb.gz",
+  "id": "20058",
+  "zh": "绘梨香",
+  "clips": [
+   "JP ch0076_ex1_cutin"
+  ]
+ },
+ "ch0076": {
+  "file": "20058-16b29f5826e9.glb.gz",
+  "id": "20058",
+  "zh": "绘梨香",
+  "clips": [
+   "JP ch0076_ex1_cutin"
+  ]
+ },
+ "mutsuki (dress)": {
+  "file": "20059-51f1575dcd22.glb.gz",
+  "id": "20059",
+  "zh": "睦月（礼服）",
+  "clips": [
+   "JP ch0246_ex01_cutin"
+  ]
+ },
+ "ch0246": {
+  "file": "20059-51f1575dcd22.glb.gz",
+  "id": "20059",
+  "zh": "睦月（礼服）",
+  "clips": [
+   "JP ch0246_ex01_cutin"
+  ]
+ },
+ "ibuki (swimsuit)": {
+  "file": "20060-2ea8b20573b6.glb.gz",
+  "id": "20060",
+  "zh": "伊吹（泳装）",
+  "clips": [
+   "JP ch0347_ex02_cutin",
+   "JP ch0347_ex03_cutin"
+  ]
+ },
+ "ch0347": {
+  "file": "20060-2ea8b20573b6.glb.gz",
+  "id": "20060",
+  "zh": "伊吹（泳装）",
+  "clips": [
+   "JP ch0347_ex02_cutin",
+   "JP ch0347_ex03_cutin"
+  ]
+ },
+ "kasumi (swimsuit)": {
+  "file": "20061-fcf3be950dd2.glb.gz",
+  "id": "20061",
+  "zh": "霞（泳装）",
+  "clips": [
+   "JP ch0328_ex1_cutin"
+  ]
+ },
+ "ch0328": {
+  "file": "20061-fcf3be950dd2.glb.gz",
+  "id": "20061",
+  "zh": "霞（泳装）",
+  "clips": [
+   "JP ch0328_ex1_cutin"
+  ]
+ },
+ "erina": {
+  "file": "20062-ff61c372da1b.glb.gz",
+  "id": "20062",
+  "zh": "艾莉娜",
+  "clips": [
+   "JP ch0321_ex1_cutin"
+  ]
+ },
+ "ch0321": {
+  "file": "20062-ff61c372da1b.glb.gz",
+  "id": "20062",
+  "zh": "艾莉娜",
+  "clips": [
+   "JP ch0321_ex1_cutin"
+  ]
+ },
+ "azusa (racing)": {
+  "file": "20063-6bcbc1852de2.glb.gz",
+  "id": "20063",
+  "zh": "アズサ（レーシング）",
+  "clips": [
+   "JP ch0380_ex1_cutin"
+  ]
+ },
+ "ch0380": {
+  "file": "20063-6bcbc1852de2.glb.gz",
+  "id": "20063",
+  "zh": "アズサ（レーシング）",
+  "clips": [
+   "JP ch0380_ex1_cutin"
+  ]
+ },
+ "urara": {
+  "file": "20064-a0b8f39c1eb0.glb.gz",
+  "id": "20064",
+  "zh": "ウララ",
+  "clips": [
+   "JP ch0340_ex01_cutin"
+  ]
+ },
+ "ch0340": {
+  "file": "20064-a0b8f39c1eb0.glb.gz",
+  "id": "20064",
+  "zh": "ウララ",
+  "clips": [
+   "JP ch0340_ex01_cutin"
+  ]
+ },
+ "airi": {
+  "file": "23000-8fba14528e9f.glb.gz",
+  "id": "23000",
+  "zh": "爱理",
+  "clips": [
+   "JP airi_original_ex1_cutin"
+  ]
+ },
+ "fuuka": {
+  "file": "23001-10addab3bf1a.glb.gz",
+  "id": "23001",
+  "zh": "风香",
+  "clips": [
+   "JP fuuka_original_ex1_cutin"
+  ]
+ },
+ "hanae": {
+  "file": "23002-c38513d22d0f.glb.gz",
+  "id": "23002",
+  "zh": "花江",
+  "clips": [
+   "JP hanae_original_ex1_cutin"
+  ]
+ },
+ "hare": {
+  "file": "23003-86b83d7394a5.glb.gz",
+  "id": "23003",
+  "zh": "晴",
+  "clips": [
+   "JP hare_original_ex1_cutin"
+  ]
+ },
+ "utaha": {
+  "file": "23004-b52a384cf106.glb.gz",
+  "id": "23004",
+  "zh": "歌原",
+  "clips": [
+   "JP utaha_original_ex1_cutin"
+  ]
+ },
+ "ayane": {
+  "file": "23005-955b9a633d8c.glb.gz",
+  "id": "23005",
+  "zh": "绫音",
+  "clips": [
+   "JP ayane_original_ex1_cutin"
+  ]
+ },
+ "shizuko": {
+  "file": "23006-5c14d73e5fad.glb.gz",
+  "id": "23006",
+  "zh": "静子",
+  "clips": [
+   "JP shizuko_original_ex1_cutin"
+  ]
+ },
+ "hanako": {
+  "file": "23007-5d519b1919da.glb.gz",
+  "id": "23007",
+  "zh": "花子",
+  "clips": [
+   "JP hanako_original_ex1_cutin"
+  ]
+ },
+ "ch0055": {
+  "file": "23007-5d519b1919da.glb.gz",
+  "id": "23007",
+  "zh": "花子",
+  "clips": [
+   "JP hanako_original_ex1_cutin"
+  ]
+ },
+ "mari": {
+  "file": "23008-b8d5067d93da.glb.gz",
+  "id": "23008",
+  "zh": "玛丽",
+  "clips": [
+   "JP mari_original_ex1_cutin"
+  ]
+ },
+ "ch0072": {
+  "file": "23008-b8d5067d93da.glb.gz",
+  "id": "23008",
+  "zh": "玛丽",
+  "clips": [
+   "JP mari_original_ex1_cutin"
+  ]
+ },
+ "chinatsu": {
+  "file": "26000-89a1a8a17456.glb.gz",
+  "id": "26000",
+  "zh": "千夏",
+  "clips": [
+   "JP chinatsu_original_ex1_cutin"
+  ]
+ },
+ "kotama": {
+  "file": "26001-72d999d24c2b.glb.gz",
+  "id": "26001",
+  "zh": "小玉",
+  "clips": [
+   "JP kotama_original_ex1_cutin"
+  ]
+ },
+ "juri": {
+  "file": "26002-4288f298fb74.glb.gz",
+  "id": "26002",
+  "zh": "朱莉",
+  "clips": [
+   "JP juri_original_ex1_cutin"
+  ]
+ },
+ "serina": {
+  "file": "26003-b9096fdce272.glb.gz",
+  "id": "26003",
+  "zh": "芹娜",
+  "clips": [
+   "JP serina_original_ex1_cutin"
+  ]
+ },
+ "shimiko": {
+  "file": "26004-83c028f8edc1.glb.gz",
+  "id": "26004",
+  "zh": "志美子",
+  "clips": [
+   "JP shimiko_original_ex1_cutin"
+  ]
+ },
+ "yoshimi": {
+  "file": "26005-9e9d0809b27f.glb.gz",
+  "id": "26005",
+  "zh": "好美",
+  "clips": [
+   "JP yoshimi_original_ex1_cutin"
+  ]
+ },
+ "nodoka": {
+  "file": "26006-7a91fc87e666.glb.gz",
+  "id": "26006",
+  "zh": "和香",
+  "clips": [
+   "JP nodoka_original_ex1_cutin"
+  ]
+ },
+ "ayane (swimsuit)": {
+  "file": "26007-d2f2850391d6.glb.gz",
+  "id": "26007",
+  "zh": "绫音（泳装）",
+  "clips": [
+   "JP ch0176_ex1_cutin"
+  ]
+ },
+ "ch0176": {
+  "file": "26007-d2f2850391d6.glb.gz",
+  "id": "26007",
+  "zh": "绫音（泳装）",
+  "clips": [
+   "JP ch0176_ex1_cutin"
+  ]
+ },
+ "shizuko (swimsuit)": {
+  "file": "26008-9b8a96993ad0.glb.gz",
+  "id": "26008",
+  "zh": "静子（泳装）",
+  "clips": [
+   "JP ch0180_ex1_cutin",
+   "JP ch0180_ex1_cutin_bingsu"
+  ]
+ },
+ "ch0180": {
+  "file": "26008-9b8a96993ad0.glb.gz",
+  "id": "26008",
+  "zh": "静子（泳装）",
+  "clips": [
+   "JP ch0180_ex1_cutin",
+   "JP ch0180_ex1_cutin_bingsu"
+  ]
+ },
+ "yuzu (maid)": {
+  "file": "26009-ed709d44bdcd.glb.gz",
+  "id": "26009",
+  "zh": "柚子（女仆）",
+  "clips": [
+   "JP ch0203_ex01_cutin",
+   "JP ch0203_ex01_cutin_extra"
+  ]
+ },
+ "ch0203": {
+  "file": "26009-ed709d44bdcd.glb.gz",
+  "id": "26009",
+  "zh": "柚子（女仆）",
+  "clips": [
+   "JP ch0203_ex01_cutin",
+   "JP ch0203_ex01_cutin_extra"
+  ]
+ },
+ "miyu (swimsuit)": {
+  "file": "26010-ea8062d1263b.glb.gz",
+  "id": "26010",
+  "zh": "美游（泳装）",
+  "clips": [
+   "JP ch0218_ex_cutin"
+  ]
+ },
+ "ch0218": {
+  "file": "26010-ea8062d1263b.glb.gz",
+  "id": "26010",
+  "zh": "美游（泳装）",
+  "clips": [
+   "JP ch0218_ex_cutin"
+  ]
+ },
+ "saten ruiko": {
+  "file": "26011-407d7c5e7150.glb.gz",
+  "id": "26011",
+  "zh": "佐天泪子",
+  "clips": [
+   "JP ch9996_ex1_cutin"
+  ]
+ },
+ "ch9996": {
+  "file": "26011-407d7c5e7150.glb.gz",
+  "id": "26011",
+  "zh": "佐天泪子",
+  "clips": [
+   "JP ch9996_ex1_cutin"
+  ]
+ },
+ "kirino (swimsuit)": {
+  "file": "26012-f9b3dcfcd7df.glb.gz",
+  "id": "26012",
+  "zh": "桐乃（泳装）",
+  "clips": [
+   "JP ch0262_ex01_cutin"
+  ]
+ },
+ "ch0262": {
+  "file": "26012-f9b3dcfcd7df.glb.gz",
+  "id": "26012",
+  "zh": "桐乃（泳装）",
+  "clips": [
+   "JP ch0262_ex01_cutin"
+  ]
+ },
+ "atsuko (swimsuit)": {
+  "file": "26013-bd0f50c9d2c3.glb.gz",
+  "id": "26013",
+  "zh": "亚津子（泳装）",
+  "clips": [
+   "JP ch0267_ex1_cutin"
+  ]
+ },
+ "ch0267": {
+  "file": "26013-bd0f50c9d2c3.glb.gz",
+  "id": "26013",
+  "zh": "亚津子（泳装）",
+  "clips": [
+   "JP ch0267_ex1_cutin"
+  ]
+ },
+ "karin (school)": {
+  "file": "26014-6caa51c4b896.glb.gz",
+  "id": "26014",
+  "zh": "花凛（制服）",
+  "clips": [
+   "JP ch0282_ex1_cutin"
+  ]
+ },
+ "ch0282": {
+  "file": "26014-6caa51c4b896.glb.gz",
+  "id": "26014",
+  "zh": "花凛（制服）",
+  "clips": [
+   "JP ch0282_ex1_cutin"
+  ]
+ },
+ "karin (school uniform)": {
+  "file": "26014-6caa51c4b896.glb.gz",
+  "id": "26014",
+  "zh": "花凛（制服）",
+  "clips": [
+   "JP ch0282_ex1_cutin"
+  ]
+ },
+ "ichika (swimsuit)": {
+  "file": "26015-2325651cb65f.glb.gz",
+  "id": "26015",
+  "zh": "一花（泳装）",
+  "clips": [
+   "JP ch0292_ex1_cutin"
+  ]
+ },
+ "ch0292": {
+  "file": "26015-2325651cb65f.glb.gz",
+  "id": "26015",
+  "zh": "一花（泳装）",
+  "clips": [
+   "JP ch0292_ex1_cutin"
+  ]
+ },
+ "chiaki (swimsuit)": {
+  "file": "26016-b458a1ab17bb.glb.gz",
+  "id": "26016",
+  "zh": "千明（泳装）",
+  "clips": [
+   "JP ch0348_ex1_cutin",
+   "JP ch0348_ex1_cutin_extra"
+  ]
+ },
+ "ch0348": {
+  "file": "26016-b458a1ab17bb.glb.gz",
+  "id": "26016",
+  "zh": "千明（泳装）",
+  "clips": [
+   "JP ch0348_ex1_cutin",
+   "JP ch0348_ex1_cutin_extra"
+  ]
+ },
+ "rana": {
+  "file": "26017-7dd5e5f25226.glb.gz",
+  "id": "26017",
+  "zh": "ラナ",
+  "clips": [
+   "JP sm032201_ch0322_motion_cutin"
+  ]
+ },
+ "ch0322": {
+  "file": "26017-7dd5e5f25226.glb.gz",
+  "id": "26017",
+  "zh": "ラナ",
+  "clips": [
+   "JP sm032201_ch0322_motion_cutin"
+  ]
+ }
+}
